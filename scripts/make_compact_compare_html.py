@@ -182,7 +182,7 @@ def main():
                    "Per-voice numbers on 24 texts are noisy; listen to the A/B clips for the final judgement.</p>")
     out.append("</section>")
     out.append("<footer>Synthetic speech — please disclose to listeners. Parent models: Suarify Kucing TTS / Kecil TTS; compact model trained by this project (Paradee-1.3 init + Tatoeba/Wikipedia/template text + teacher shards). "
-               "Compact-only samples: <a href='../../samples/compact/index.html'>samples/compact</a>. See <a href='../README.md'>compact/README.md</a>, <a href='../../README.md'>main README</a>, <a href='../../NOTICE'>NOTICE</a> and <a href='../../licenses/'>licenses/</a>.</footer>")
+               "Compact-only samples: <a href='../../samples/compact/index.html'>samples/compact</a>. See <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/compact/README.md'>compact/README.md</a>, <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/PACKAGE_README.md'>main README</a>, <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/NOTICE'>NOTICE</a> and <a href='https://github.com/siva-sub/paradee-malay-mv/tree/main/licenses'>licenses/</a>.</footer>")
     out.append(f"<script>{JS}</script></body></html>")
     (OUT / "index.html").write_text("\n".join(out), encoding="utf-8")
     print("wrote", OUT / "index.html")

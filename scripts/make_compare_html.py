@@ -192,8 +192,8 @@ def main():
         out.append("</div></details>")
     out.append("</section>")
 
-    out.append("<footer>Synthetic speech — please disclose to listeners. Parent models: Suarify Kucing TTS / Kecil TTS; see <a href='../../NOTICE'>NOTICE</a> and <a href='../../licenses/'>licenses/</a>. "
-               "Full model documentation: <a href='../../README.md'>README.md</a> · fidelity data: <a href='../../bench/validation.json'>bench/validation.json</a> · ASR: <a href='../../bench/whisper_results.json'>bench/whisper_results.json</a> · listening page: <a href='../index.html'>samples/index.html</a>.</footer>")
+    out.append("<footer>Synthetic speech — please disclose to listeners. Parent models: Suarify Kucing TTS / Kecil TTS; see <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/NOTICE'>NOTICE</a> and <a href='https://github.com/siva-sub/paradee-malay-mv/tree/main/licenses'>licenses/</a>. "
+               "Full model documentation: <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/PACKAGE_README.md'>README.md</a> · fidelity data: <a href='../../bench/validation.json'>bench/validation.json</a> · ASR: <a href='../../bench/whisper_results.json'>bench/whisper_results.json</a> · listening page: <a href='../index.html'>samples/index.html</a>.</footer>")
     out.append(f"<script>{JS}</script></body></html>")
     (OUT / "index.html").write_text("\n".join(out), encoding="utf-8")
     print("wrote", OUT / "index.html")

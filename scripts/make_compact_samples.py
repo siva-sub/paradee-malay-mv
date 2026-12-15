@@ -56,7 +56,7 @@ audio{width:100%;height:34px} .small{font-size:.75rem;color:#5b6675}
          "Each card has 3 samples; the same sentence spoken by the parent Suarify model is on the <a href='../../compact/compare/index.html'>parent-vs-compact A/B page</a>.</p>",
          "<div class='note'>Samples were rendered by the compact ONNX model with <code>RandomNormalLike.seed=1234</code> pinned and a fresh session per clip; "
          "they are the compact side of the A/B pairs. No <code>f0_scale</code>/<code>energy</code>/tone presets in this model — use the merged model for those. "
-         "See <a href='../../compact/README.md'>compact/README.md</a> for metrics and limitations.</div>",
+         "See <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/compact/README.md'>compact/README.md</a> for metrics and limitations.</div>",
          "<div class='row'><label>All 14</label><audio controls preload='none' src='all_voices_T2.wav'></audio></div>",
          "<p class='small'>All 14 compact voices in order (Elena → Sean), sentence T2.</p>",
          "<div class='grid'>"]
@@ -70,7 +70,7 @@ audio{width:100%;height:34px} .small{font-size:.75rem;color:#5b6675}
         h.append("</div>")
     h.append("</div>")
     h.append("<p class='small'>Synthetic speech — please disclose to listeners. Text prompts: T1 “Selamat pagi, apa khabar? Saya mahu makan nasi lemak.”; T2 “Hari ini cuaca sangat panas, jadi kita pergi ke pantai.”; T3 “Kontrak sewa perlu ditandatangani sebelum hari Jumaat.” · "
-             "<a href='../../compact/README.md'>compact model card</a> · <a href='../index.html'>merged-model samples</a> · <a href='../../NOTICE'>NOTICE</a></p>")
+             "<a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/compact/README.md'>compact model card</a> · <a href='../index.html'>merged-model samples</a> · <a href='https://github.com/siva-sub/paradee-malay-mv/blob/main/NOTICE'>NOTICE</a></p>")
     h.append("</body></html>")
     (OUT / "index.html").write_text("\n".join(h), encoding="utf-8")
     print("wrote", OUT, "manifest + index.html")
