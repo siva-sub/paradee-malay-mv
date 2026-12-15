@@ -1,0 +1,1161 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-Y9I97kK6j9bBeod7Q6lRqq
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/scripts/modal_compact_eval.py
+└── ✓ Created Function score.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cuda:0
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+ASR elena     E0  parent=0.000 compact=0.000 same=True
+ASR elena     E1  parent=0.000 compact=0.019 same=False
+ASR elena     E2  parent=0.000 compact=0.000 same=True
+ASR elena     E3  parent=0.083 compact=0.083 same=False
+ASR elena     E4  parent=0.000 compact=0.000 same=True
+ASR elena     E5  parent=0.079 compact=0.026 same=False
+ASR elena     E6  parent=0.226 compact=0.000 same=False
+ASR elena     E7  parent=0.074 compact=0.042 same=False
+ASR elena     H0  parent=0.120 compact=0.120 same=False
+ASR elena     H1  parent=0.000 compact=0.000 same=True
+ASR elena     H2  parent=0.000 compact=0.000 same=True
+ASR elena     H3  parent=0.000 compact=0.021 same=False
+ASR elena     H4  parent=0.333 compact=0.208 same=False
+ASR elena     H5  parent=0.000 compact=0.000 same=True
+ASR elena     H6  parent=0.000 compact=0.000 same=True
+ASR elena     H7  parent=0.056 compact=0.000 same=False
+ASR elena     H8  parent=0.200 compact=0.057 same=False
+ASR elena     H9  parent=0.154 compact=0.154 same=False
+ASR elena     H10 parent=0.083 compact=0.208 same=False
+ASR elena     H11 parent=0.000 compact=0.000 same=True
+ASR elena     H12 parent=0.075 compact=0.075 same=False
+ASR elena     H13 parent=0.241 compact=0.026 same=False
+ASR elena     H14 parent=0.069 compact=0.103 same=False
+ASR elena     H15 parent=0.038 compact=0.077 same=False
+ASR omar      E0  parent=0.000 compact=0.100 same=False
+ASR omar      E1  parent=0.000 compact=0.019 same=False
+ASR omar      E2  parent=0.044 compact=0.022 same=False
+ASR omar      E3  parent=0.208 compact=0.021 same=False
+ASR omar      E4  parent=0.000 compact=0.000 same=True
+ASR omar      E5  parent=0.158 compact=0.105 same=False
+ASR omar      E6  parent=0.207 compact=0.000 same=False
+ASR omar      E7  parent=0.105 compact=0.053 same=False
+ASR omar      H0  parent=0.160 compact=0.120 same=False
+ASR omar      H1  parent=0.125 compact=0.000 same=False
+ASR omar      H2  parent=0.057 compact=0.000 same=False
+ASR omar      H3  parent=0.000 compact=0.000 same=True
+ASR omar      H4  parent=0.312 compact=0.271 same=False
+ASR omar      H5  parent=0.000 compact=0.000 same=True
+ASR omar      H6  parent=0.000 compact=0.000 same=True
+ASR omar      H7  parent=0.194 compact=0.028 same=False
+ASR omar      H8  parent=0.257 compact=0.000 same=False
+ASR omar      H9  parent=0.077 compact=0.108 same=False
+ASR omar      H10 parent=0.167 compact=0.271 same=False
+ASR omar      H11 parent=0.000 compact=0.000 same=True
+ASR omar      H12 parent=0.175 compact=0.050 same=False
+ASR omar      H13 parent=0.215 compact=0.017 same=False
+ASR omar      H14 parent=0.155 compact=0.069 same=False
+ASR omar      H15 parent=0.067 compact=0.067 same=False
+ASR gary      E0  parent=0.000 compact=0.100 same=False
+ASR gary      E1  parent=0.207 compact=0.019 same=False
+ASR gary      E2  parent=0.044 compact=0.067 same=False
+ASR gary      E3  parent=0.208 compact=0.083 same=False
+ASR gary      E4  parent=0.017 compact=0.000 same=False
+ASR gary      E5  parent=0.210 compact=0.105 same=False
+ASR gary      E6  parent=0.302 compact=0.000 same=False
+ASR gary      E7  parent=0.126 compact=0.179 same=False
+ASR gary      H0  parent=0.120 compact=0.200 same=False
+ASR gary      H1  parent=0.000 compact=0.000 same=True
+ASR gary      H2  parent=0.057 compact=0.019 same=False
+ASR gary      H3  parent=0.000 compact=0.062 same=False
+ASR gary      H4  parent=0.125 compact=0.083 same=False
+ASR gary      H5  parent=0.000 compact=0.000 same=True
+ASR gary      H6  parent=0.000 compact=0.071 same=False
+ASR gary      H7  parent=24.083 compact=0.056 same=False
+ASR gary      H8  parent=0.429 compact=0.000 same=False
+ASR gary      H9  parent=0.215 compact=0.185 same=False
+ASR gary      H10 parent=0.500 compact=0.375 same=False
+ASR gary      H11 parent=0.000 compact=0.000 same=True
+ASR gary      H12 parent=0.175 compact=0.087 same=False
+ASR gary      H13 parent=0.241 compact=0.026 same=False
+ASR gary      H14 parent=0.172 compact=0.069 same=False
+ASR gary      H15 parent=0.000 compact=0.029 same=False
+ASR eda       E0  parent=0.000 compact=0.080 same=False
+ASR eda       E1  parent=0.000 compact=0.019 same=False
+ASR eda       E2  parent=0.000 compact=0.000 same=True
+ASR eda       E3  parent=0.000 compact=0.021 same=False
+ASR eda       E4  parent=0.000 compact=0.000 same=True
+ASR eda       E5  parent=0.000 compact=0.000 same=True
+ASR eda       E6  parent=0.151 compact=0.000 same=False
+ASR eda       E7  parent=0.274 compact=0.158 same=False
+ASR eda       H0  parent=0.160 compact=0.120 same=False
+ASR eda       H1  parent=0.050 compact=0.000 same=False
+ASR eda       H2  parent=0.132 compact=0.000 same=False
+ASR eda       H3  parent=0.000 compact=0.000 same=True
+ASR eda       H4  parent=0.208 compact=0.208 same=True
+ASR eda       H5  parent=0.000 compact=0.000 same=True
+ASR eda       H6  parent=0.000 compact=0.000 same=True
+ASR eda       H7  parent=0.222 compact=0.000 same=False
+ASR eda       H8  parent=0.229 compact=0.000 same=False
+ASR eda       H9  parent=0.108 compact=0.154 same=False
+ASR eda       H10 parent=0.250 compact=0.312 same=False
+ASR eda       H11 parent=0.000 compact=0.000 same=True
+ASR eda       H12 parent=0.100 compact=0.075 same=False
+ASR eda       H13 parent=0.155 compact=0.026 same=False
+ASR eda       H14 parent=0.017 compact=0.017 same=True
+ASR eda       H15 parent=0.077 compact=0.000 same=False
+ASR gita      E0  parent=0.000 compact=0.100 same=False
+ASR gita      E1  parent=0.000 compact=0.019 same=False
+ASR gita      E2  parent=0.000 compact=0.067 same=False
+ASR gita      E3  parent=0.167 compact=0.062 same=False
+ASR gita      E4  parent=0.000 compact=0.067 same=False
+ASR gita      E5  parent=0.000 compact=0.026 same=False
+ASR gita      E6  parent=0.264 compact=0.000 same=False
+ASR gita      E7  parent=0.147 compact=0.084 same=False
+ASR gita      H0  parent=0.080 compact=0.040 same=False
+ASR gita      H1  parent=0.100 compact=0.000 same=False
+ASR gita      H2  parent=0.057 compact=0.057 same=True
+ASR gita      H3  parent=0.000 compact=0.083 same=False
+ASR gita      H4  parent=0.208 compact=0.271 same=False
+ASR gita      H5  parent=0.057 compact=0.000 same=False
+ASR gita      H6  parent=0.000 compact=0.000 same=True
+ASR gita      H7  parent=0.167 compact=0.000 same=False
+ASR gita      H8  parent=0.200 compact=0.000 same=False
+ASR gita      H9  parent=0.154 compact=0.015 same=False
+ASR gita      H10 parent=0.354 compact=0.229 same=False
+ASR gita      H11 parent=0.000 compact=0.000 same=True
+ASR gita      H12 parent=0.150 compact=0.087 same=False
+ASR gita      H13 parent=0.121 compact=0.026 same=False
+ASR gita      H14 parent=0.121 compact=0.035 same=False
+ASR gita      H15 parent=0.106 compact=0.144 same=False
+ASR danial    E0  parent=0.000 compact=0.080 same=False
+ASR danial    E1  parent=0.000 compact=0.019 same=False
+ASR danial    E2  parent=0.000 compact=0.000 same=True
+ASR danial    E3  parent=0.062 compact=0.083 same=False
+ASR danial    E4  parent=0.100 compact=0.000 same=False
+ASR danial    E5  parent=0.000 compact=0.000 same=True
+ASR danial    E6  parent=0.000 compact=0.000 same=True
+ASR danial    E7  parent=0.084 compact=0.074 same=False
+ASR danial    H0  parent=0.120 compact=0.120 same=True
+ASR danial    H1  parent=0.000 compact=0.000 same=True
+ASR danial    H2  parent=0.000 compact=0.000 same=True
+ASR danial    H3  parent=0.083 compact=0.000 same=False
+ASR danial    H4  parent=0.208 compact=0.208 same=True
+ASR danial    H5  parent=0.000 compact=0.000 same=True
+ASR danial    H6  parent=0.000 compact=0.000 same=True
+ASR danial    H7  parent=0.139 compact=0.000 same=False
+ASR danial    H8  parent=0.143 compact=0.000 same=False
+ASR danial    H9  parent=0.077 compact=0.077 same=False
+ASR danial    H10 parent=0.146 compact=0.312 same=False
+ASR danial    H11 parent=0.000 compact=0.020 same=False
+ASR danial    H12 parent=0.125 compact=0.062 same=False
+ASR danial    H13 parent=0.181 compact=0.035 same=False
+ASR danial    H14 parent=0.121 compact=0.069 same=False
+ASR danial    H15 parent=0.048 compact=0.086 same=False
+ASR arif      E0  parent=0.000 compact=0.000 same=True
+ASR arif      E1  parent=0.000 compact=0.019 same=False
+ASR arif      E2  parent=0.000 compact=0.067 same=False
+ASR arif      E3  parent=0.083 compact=0.021 same=False
+ASR arif      E4  parent=0.000 compact=0.000 same=True
+ASR arif      E5  parent=0.132 compact=0.000 same=False
+ASR arif      E6  parent=0.094 compact=0.000 same=False
+ASR arif      E7  parent=0.084 compact=0.074 same=False
+ASR arif      H0  parent=0.120 compact=0.120 same=True
+ASR arif      H1  parent=0.000 compact=0.000 same=True
+ASR arif      H2  parent=0.000 compact=0.000 same=True
+ASR arif      H3  parent=0.000 compact=0.062 same=False
+ASR arif      H4  parent=0.271 compact=0.208 same=False
+ASR arif      H5  parent=0.000 compact=0.000 same=True
+ASR arif      H6  parent=0.000 compact=0.000 same=True
+ASR arif      H7  parent=0.083 compact=0.000 same=False
+ASR arif      H8  parent=0.086 compact=0.000 same=False
+ASR arif      H9  parent=0.169 compact=0.077 same=False
+ASR arif      H10 parent=0.083 compact=0.208 same=False
+ASR arif      H11 parent=0.000 compact=0.082 same=False
+ASR arif      H12 parent=0.300 compact=0.075 same=False
+ASR arif      H13 parent=0.138 compact=0.009 same=False
+ASR arif      H14 parent=0.086 compact=0.017 same=False
+ASR arif      H15 parent=0.048 compact=0.106 same=False
+ASR seri      E0  parent=0.040 compact=0.080 same=False
+ASR seri      E1  parent=0.000 compact=0.019 same=False
+ASR seri      E2  parent=0.022 compact=0.022 same=True
+ASR seri      E3  parent=0.146 compact=0.083 same=False
+ASR seri      E4  parent=0.000 compact=0.000 same=True
+ASR seri      E5  parent=0.000 compact=0.053 same=False
+ASR seri      E6  parent=0.207 compact=0.000 same=False
+ASR seri      E7  parent=0.074 compact=0.095 same=False
+ASR seri      H0  parent=0.120 compact=0.040 same=False
+ASR seri      H1  parent=0.000 compact=0.000 same=True
+ASR seri      H2  parent=0.057 compact=0.057 same=True
+ASR seri      H3  parent=0.000 compact=0.021 same=False
+ASR seri      H4  parent=0.229 compact=0.208 same=False
+ASR seri      H5  parent=0.000 compact=0.000 same=True
+ASR seri      H6  parent=0.000 compact=0.000 same=True
+ASR seri      H7  parent=0.139 compact=0.000 same=False
+ASR seri      H8  parent=0.200 compact=0.057 same=False
+ASR seri      H9  parent=0.169 compact=0.077 same=False
+ASR seri      H10 parent=0.167 compact=0.208 same=False
+ASR seri      H11 parent=0.000 compact=0.041 same=False
+ASR seri      H12 parent=0.113 compact=0.062 same=False
+ASR seri      H13 parent=0.172 compact=0.009 same=False
+ASR seri      H14 parent=0.138 compact=0.035 same=False
+ASR seri      H15 parent=0.048 compact=0.077 same=False
+ASR michael   E0  parent=0.000 compact=0.000 same=True
+ASR michael   E1  parent=0.075 compact=0.094 same=False
+ASR michael   E2  parent=0.000 compact=0.000 same=True
+ASR michael   E3  parent=0.021 compact=0.000 same=False
+ASR michael   E4  parent=0.000 compact=0.000 same=True
+ASR michael   E5  parent=0.000 compact=0.158 same=False
+ASR michael   E6  parent=0.000 compact=0.000 same=True
+ASR michael   E7  parent=0.021 compact=0.032 same=False
+ASR michael   H0  parent=0.160 compact=0.040 same=False
+ASR michael   H1  parent=0.000 compact=0.000 same=True
+ASR michael   H2  parent=0.038 compact=0.057 same=False
+ASR michael   H3  parent=0.062 compact=0.000 same=False
+ASR michael   H4  parent=0.271 compact=0.208 same=False
+ASR michael   H5  parent=0.000 compact=0.000 same=True
+ASR michael   H6  parent=0.000 compact=0.000 same=True
+ASR michael   H7  parent=0.028 compact=0.000 same=False
+ASR michael   H8  parent=0.029 compact=0.000 same=False
+ASR michael   H9  parent=0.292 compact=0.046 same=False
+ASR michael   H10 parent=0.229 compact=0.146 same=False
+ASR michael   H11 parent=0.041 compact=0.000 same=False
+ASR michael   H12 parent=0.050 compact=0.050 same=False
+ASR michael   H13 parent=0.164 compact=0.069 same=False
+ASR michael   H14 parent=0.138 compact=0.052 same=False
+ASR michael   H15 parent=0.096 compact=0.211 same=False
+ASR yati      E0  parent=0.000 compact=0.060 same=False
+ASR yati      E1  parent=0.019 compact=0.113 same=False
+ASR yati      E2  parent=0.067 compact=0.000 same=False
+ASR yati      E3  parent=0.083 compact=0.021 same=False
+ASR yati      E4  parent=0.067 compact=0.000 same=False
+ASR yati      E5  parent=0.105 compact=0.053 same=False
+ASR yati      E6  parent=0.000 compact=0.000 same=True
+ASR yati      E7  parent=0.063 compact=0.063 same=False
+ASR yati      H0  parent=0.000 compact=0.000 same=True
+ASR yati      H1  parent=0.000 compact=0.000 same=True
+ASR yati      H2  parent=0.000 compact=0.057 same=False
+ASR yati      H3  parent=0.000 compact=0.000 same=True
+ASR yati      H4  parent=0.250 compact=0.250 same=True
+ASR yati      H5  parent=0.029 compact=0.000 same=False
+ASR yati      H6  parent=0.000 compact=0.000 same=True
+ASR yati      H7  parent=0.000 compact=0.000 same=True
+ASR yati      H8  parent=0.143 compact=0.000 same=False
+ASR yati      H9  parent=0.108 compact=0.077 same=False
+ASR yati      H10 parent=0.292 compact=0.167 same=False
+ASR yati      H11 parent=0.000 compact=0.000 same=True
+ASR yati      H12 parent=0.050 compact=0.062 same=False
+ASR yati      H13 parent=0.147 compact=0.112 same=False
+ASR yati      H14 parent=0.069 compact=0.000 same=False
+ASR yati      H15 parent=0.019 compact=0.058 same=False
+ASR yati_v05  E0  parent=0.060 compact=0.060 same=False
+ASR yati_v05  E1  parent=0.019 compact=0.094 same=False
+ASR yati_v05  E2  parent=0.067 compact=0.000 same=False
+ASR yati_v05  E3  parent=0.021 compact=0.042 same=False
+ASR yati_v05  E4  parent=0.100 compact=0.000 same=False
+ASR yati_v05  E5  parent=0.000 compact=0.000 same=True
+ASR yati_v05  E6  parent=0.170 compact=0.000 same=False
+ASR yati_v05  E7  parent=0.063 compact=0.053 same=False
+ASR yati_v05  H0  parent=0.000 compact=0.000 same=True
+ASR yati_v05  H1  parent=0.050 compact=0.075 same=False
+ASR yati_v05  H2  parent=0.038 compact=0.038 same=True
+ASR yati_v05  H3  parent=0.000 compact=0.042 same=False
+ASR yati_v05  H4  parent=0.250 compact=0.208 same=False
+ASR yati_v05  H5  parent=0.171 compact=0.000 same=False
+ASR yati_v05  H6  parent=0.000 compact=0.000 same=True
+ASR yati_v05  H7  parent=0.000 compact=0.000 same=True
+ASR yati_v05  H8  parent=0.000 compact=0.000 same=True
+ASR yati_v05  H9  parent=0.262 compact=0.185 same=False
+ASR yati_v05  H10 parent=0.146 compact=0.083 same=False
+ASR yati_v05  H11 parent=0.000 compact=0.000 same=True
+ASR yati_v05  H12 parent=0.050 compact=0.037 same=False
+ASR yati_v05  H13 parent=0.224 compact=0.026 same=False
+ASR yati_v05  H14 parent=0.121 compact=0.069 same=False
+ASR yati_v05  H15 parent=0.096 compact=0.240 same=False
+ASR nicole    E0  parent=0.060 compact=0.060 same=True
+ASR nicole    E1  parent=0.038 compact=0.000 same=False
+ASR nicole    E2  parent=0.022 compact=0.022 same=True
+ASR nicole    E3  parent=0.000 compact=0.042 same=False
+ASR nicole    E4  parent=0.000 compact=0.000 same=True
+ASR nicole    E5  parent=0.105 compact=0.053 same=False
+ASR nicole    E6  parent=0.000 compact=0.019 same=False
+ASR nicole    E7  parent=0.084 compact=0.042 same=False
+ASR nicole    H0  parent=0.080 compact=0.000 same=False
+ASR nicole    H1  parent=0.000 compact=0.000 same=True
+ASR nicole    H2  parent=0.057 compact=0.057 same=True
+ASR nicole    H3  parent=0.021 compact=0.000 same=False
+ASR nicole    H4  parent=0.271 compact=0.208 same=False
+ASR nicole    H5  parent=0.086 compact=0.000 same=False
+ASR nicole    H6  parent=0.000 compact=0.000 same=True
+ASR nicole    H7  parent=0.028 compact=0.000 same=False
+ASR nicole    H8  parent=0.000 compact=0.000 same=True
+ASR nicole    H9  parent=0.061 compact=0.015 same=False
+ASR nicole    H10 parent=0.104 compact=0.083 same=False
+ASR nicole    H11 parent=0.082 compact=0.000 same=False
+ASR nicole    H12 parent=0.037 compact=0.000 same=False
+ASR nicole    H13 parent=0.052 compact=0.026 same=False
+ASR nicole    H14 parent=0.035 compact=0.000 same=False
+ASR nicole    H15 parent=0.048 compact=0.067 same=False
+ASR firdaus   E0  parent=0.220 compact=0.060 same=False
+ASR firdaus   E1  parent=0.132 compact=0.132 same=False
+ASR firdaus   E2  parent=0.178 compact=0.000 same=False
+ASR firdaus   E3  parent=0.062 compact=0.042 same=False
+ASR firdaus   E4  parent=0.000 compact=0.000 same=True
+ASR firdaus   E5  parent=0.000 compact=0.105 same=False
+ASR firdaus   E6  parent=0.075 compact=0.019 same=False
+ASR firdaus   E7  parent=0.032 compact=0.042 same=False
+ASR firdaus   H0  parent=0.000 compact=0.000 same=True
+ASR firdaus   H1  parent=0.000 compact=0.000 same=True
+ASR firdaus   H2  parent=0.038 compact=0.038 same=True
+ASR firdaus   H3  parent=0.000 compact=0.104 same=False
+ASR firdaus   H4  parent=0.208 compact=0.208 same=True
+ASR firdaus   H5  parent=0.086 compact=0.000 same=False
+ASR firdaus   H6  parent=0.000 compact=0.000 same=True
+ASR firdaus   H7  parent=0.000 compact=0.028 same=False
+ASR firdaus   H8  parent=0.000 compact=0.000 same=True
+ASR firdaus   H9  parent=0.031 compact=0.000 same=False
+ASR firdaus   H10 parent=0.125 compact=0.146 same=False
+ASR firdaus   H11 parent=0.000 compact=0.122 same=False
+ASR firdaus   H12 parent=0.013 compact=0.000 same=False
+ASR firdaus   H13 parent=0.155 compact=0.017 same=False
+ASR firdaus   H14 parent=0.103 compact=0.052 same=False
+ASR firdaus   H15 parent=0.058 compact=0.115 same=False
+ASR sean      E0  parent=0.000 compact=0.000 same=True
+ASR sean      E1  parent=0.000 compact=0.019 same=False
+ASR sean      E2  parent=0.000 compact=0.000 same=True
+ASR sean      E3  parent=0.000 compact=0.021 same=False
+ASR sean      E4  parent=0.083 compact=0.000 same=False
+ASR sean      E5  parent=0.026 compact=0.053 same=False
+ASR sean      E6  parent=0.019 compact=0.000 same=False
+ASR sean      E7  parent=0.126 compact=0.032 same=False
+ASR sean      H0  parent=0.000 compact=0.000 same=True
+ASR sean      H1  parent=0.000 compact=0.000 same=True
+ASR sean      H2  parent=0.000 compact=0.000 same=True
+ASR sean      H3  parent=0.042 compact=0.000 same=False
+ASR sean      H4  parent=0.271 compact=0.208 same=False
+ASR sean      H5  parent=0.057 compact=0.000 same=False
+ASR sean      H6  parent=0.000 compact=0.000 same=True
+ASR sean      H7  parent=0.000 compact=0.000 same=True
+ASR sean      H8  parent=0.000 compact=0.029 same=False
+ASR sean      H9  parent=0.154 compact=0.092 same=False
+ASR sean      H10 parent=0.125 compact=0.167 same=False
+ASR sean      H11 parent=0.000 compact=0.000 same=True
+ASR sean      H12 parent=0.013 compact=0.050 same=False
+ASR sean      H13 parent=0.078 compact=0.017 same=False
+ASR sean      H14 parent=0.017 compact=0.000 same=False
+ASR sean      H15 parent=0.000 compact=0.000 same=True
+Downloading: "https://github.com/tarepan/SpeechMOS/zipball/v1.2.0" to /root/.cache/torch/hub/v1.2.0.zip
+/usr/local/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Downloading: "https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt" to /root/.cache/torch/hub/checkpoints/utmos22_strong_step7459_v1.pt
+
+[1A  0%|          | 0.00/392M [00:00<?, ?B/s]
+[1A  2%|▏         | 8.12M/392M [00:00<00:04, 84.4MB/s]
+[1A  5%|▌         | 21.2M/392M [00:00<00:03, 115MB/s] 
+[1A  9%|▊         | 34.1M/392M [00:00<00:03, 124MB/s]
+[1A 12%|█▏        | 46.0M/392M [00:00<00:03, 120MB/s]
+[1A 15%|█▍        | 58.0M/392M [00:00<00:02, 122MB/s]
+[1A 18%|█▊        | 69.6M/392M [00:00<00:03, 109MB/s]
+[1A 20%|██        | 80.2M/392M [00:00<00:03, 106MB/s]
+[1A 23%|██▎       | 90.5M/392M [00:00<00:03, 100MB/s]
+[1A 26%|██▌       | 100M/392M [00:00<00:03, 97.7MB/s]
+[1A 28%|██▊       | 110M/392M [00:01<00:03, 95.6MB/s]
+[1A 30%|███       | 119M/392M [00:01<00:03, 87.1MB/s]
+[1A 33%|███▎      | 128M/392M [00:01<00:03, 79.8MB/s]
+[1A 35%|███▍      | 135M/392M [00:01<00:03, 74.6MB/s]
+[1A 36%|███▋      | 143M/392M [00:01<00:03, 72.7MB/s]
+[1A 38%|███▊      | 150M/392M [00:01<00:03, 71.4MB/s]
+[1A 40%|███▉      | 156M/392M [00:01<00:03, 70.8MB/s]
+[1A 42%|████▏     | 163M/392M [00:01<00:03, 70.3MB/s]
+[1A 43%|████▎     | 170M/392M [00:02<00:03, 70.2MB/s]
+[1A 45%|████▌     | 177M/392M [00:02<00:03, 70.7MB/s]
+[1A 47%|████▋     | 184M/392M [00:02<00:03, 70.9MB/s]
+[1A 49%|████▊     | 191M/392M [00:02<00:03, 69.9MB/s]
+[1A 50%|█████     | 198M/392M [00:02<00:03, 62.7MB/s]
+[1A 52%|█████▏    | 204M/392M [00:02<00:03, 59.3MB/s]
+[1A 53%|█████▎    | 210M/392M [00:02<00:03, 55.6MB/s]
+[1A 55%|█████▍    | 215M/392M [00:02<00:03, 49.1MB/s]
+[1A 56%|█████▌    | 220M/392M [00:03<00:03, 45.8MB/s]
+[1A 57%|█████▋    | 224M/392M [00:03<00:04, 43.6MB/s]
+[1A 58%|█████▊    | 229M/392M [00:03<00:04, 42.7MB/s]
+[1A 59%|█████▉    | 233M/392M [00:03<00:03, 41.9MB/s]
+[1A 60%|██████    | 237M/392M [00:03<00:03, 41.8MB/s]
+[1A 61%|██████▏   | 241M/392M [00:03<00:03, 42.0MB/s]
+[1A 63%|██████▎   | 245M/392M [00:03<00:03, 41.8MB/s]
+[1A 64%|██████▎   | 249M/392M [00:03<00:03, 42.2MB/s]
+[1A 65%|██████▍   | 254M/392M [00:03<00:03, 42.6MB/s]
+[1A 66%|██████▌   | 258M/392M [00:03<00:03, 43.3MB/s]
+[1A 67%|██████▋   | 262M/392M [00:04<00:03, 43.8MB/s]
+[1A 68%|██████▊   | 267M/392M [00:04<00:02, 44.4MB/s]
+[1A 69%|██████▉   | 271M/392M [00:04<00:02, 44.9MB/s]
+[1A 70%|███████   | 276M/392M [00:04<00:02, 45.4MB/s]
+[1A 72%|███████▏  | 280M/392M [00:04<00:02, 46.4MB/s]
+[1A 73%|███████▎  | 285M/392M [00:04<00:02, 47.0MB/s]
+[1A 74%|███████▍  | 290M/392M [00:04<00:02, 47.7MB/s]
+[1A 75%|███████▌  | 295M/392M [00:04<00:02, 48.5MB/s]
+[1A 76%|███████▋  | 299M/392M [00:04<00:01, 48.8MB/s]
+[1A 78%|███████▊  | 304M/392M [00:04<00:01, 49.4MB/s]
+[1A 79%|███████▉  | 309M/392M [00:05<00:01, 50.1MB/s]
+[1A 80%|████████  | 314M/392M [00:05<00:01, 50.6MB/s]
+[1A 81%|████████▏ | 320M/392M [00:05<00:01, 51.3MB/s]
+[1A 83%|████████▎ | 325M/392M [00:05<00:01, 52.0MB/s]
+[1A 84%|████████▍ | 330M/392M [00:05<00:01, 52.7MB/s]
+[1A 85%|████████▌ | 335M/392M [00:05<00:01, 53.1MB/s]
+[1A 87%|████████▋ | 341M/392M [00:05<00:00, 54.0MB/s]
+[1A 88%|████████▊ | 346M/392M [00:05<00:00, 53.8MB/s]
+[1A 90%|████████▉ | 351M/392M [00:05<00:00, 54.0MB/s]
+[1A 91%|█████████ | 357M/392M [00:06<00:00, 54.7MB/s]
+[1A 92%|█████████▏| 362M/392M [00:06<00:00, 55.4MB/s]
+[1A 94%|█████████▍| 368M/392M [00:06<00:00, 56.4MB/s]
+[1A 95%|█████████▌| 374M/392M [00:06<00:00, 57.3MB/s]
+[1A 97%|█████████▋| 380M/392M [00:06<00:00, 58.3MB/s]
+[1A 98%|█████████▊| 385M/392M [00:06<00:00, 58.8MB/s]
+[1A100%|█████████▉| 391M/392M [00:06<00:00, 59.2MB/s]100%|██████████| 392M/392M [00:06<00:00, 61.9MB/s]
+UTMOS parent: mean 2.241 (n=336)
+UTMOS compact: mean 2.318 (n=336)
+{
+ "overall_cer_parent": 0.151,
+ "overall_cer_compact": 0.0497,
+ "asr_agreement": 0.283,
+ "utmos": {
+  "parent": 2.241,
+  "compact": 2.318,
+  "per_voice": {
+   "arif": {
+    "parent": 2.591,
+    "compact": 2.736
+   },
+   "danial": {
+    "parent": 2.534,
+    "compact": 2.673
+   },
+   "eda": {
+    "parent": 2.533,
+    "compact": 2.675
+   },
+   "elena": {
+    "parent": 2.604,
+    "compact": 2.626
+   },
+   "firdaus": {
+    "parent": 1.855,
+    "compact": 2.155
+   },
+   "gary": {
+    "parent": 1.958,
+    "compact": 2.163
+   },
+   "gita": {
+    "parent": 2.488,
+    "compact": 2.762
+   },
+   "michael": {
+    "parent": 1.897,
+    "compact": 1.498
+   },
+   "nicole": {
+    "parent": 1.977,
+    "compact": 1.958
+   },
+   "omar": {
+    "parent": 2.718,
+    "compact": 2.726
+   },
+   "sean": {
+    "parent": 1.431,
+    "compact": 1.327
+   },
+   "seri": {
+    "parent": 2.253,
+    "compact": 2.403
+   },
+   "yati": {
+    "parent": 2.244,
+    "compact": 2.323
+   },
+   "yati_v05": {
+    "parent": 2.292,
+    "compact": 2.43
+   }
+  },
+  "per_clip": {
+   "parent": [
+    2.341,
+    2.691,
+    3.346,
+    2.994,
+    2.596,
+    2.6,
+    2.585,
+    2.252,
+    3.062,
+    2.496,
+    2.682,
+    2.472,
+    2.21,
+    2.915,
+    2.946,
+    2.63,
+    2.32,
+    2.576,
+    2.521,
+    3.086,
+    2.358,
+    1.958,
+    2.467,
+    2.388,
+    2.835,
+    2.786,
+    3.012,
+    2.866,
+    2.848,
+    2.752,
+    2.671,
+    2.528,
+    3.262,
+    2.703,
+    2.897,
+    2.709,
+    2.162,
+    2.816,
+    3.295,
+    2.56,
+    2.307,
+    2.631,
+    2.557,
+    2.858,
+    2.663,
+    2.342,
+    2.608,
+    2.568,
+    1.937,
+    2.181,
+    2.165,
+    1.957,
+    2.014,
+    1.673,
+    1.851,
+    1.647,
+    2.029,
+    2.007,
+    2.111,
+    1.852,
+    1.45,
+    2.594,
+    2.162,
+    2.14,
+    1.837,
+    1.984,
+    1.924,
+    2.167,
+    2.035,
+    1.783,
+    1.909,
+    1.592,
+    2.424,
+    2.52,
+    3.394,
+    2.621,
+    2.688,
+    2.336,
+    2.438,
+    2.0,
+    3.432,
+    2.827,
+    2.282,
+    2.422,
+    2.115,
+    2.95,
+    3.009,
+    2.55,
+    2.372,
+    2.248,
+    2.221,
+    3.032,
+    2.383,
+    1.973,
+    2.269,
+    2.287,
+    2.545,
+    2.554,
+    3.178,
+    2.488,
+    2.521,
+    2.696,
+    2.454,
+    2.022,
+    3.312,
+    2.61,
+    2.604,
+    2.117,
+    1.909,
+    3.068,
+    2.478,
+    2.652,
+    2.344,
+    2.127,
+    2.492,
+    2.761,
+    2.162,
+    2.028,
+    2.322,
+    2.267,
+    2.93,
+    2.267,
+    3.397,
+    2.384,
+    2.531,
+    2.657,
+    2.614,
+    1.956,
+    3.299,
+    2.73,
+    2.556,
+    2.385,
+    1.979,
+    3.058,
+    3.132,
+    2.688,
+    2.276,
+    2.386,
+    2.247,
+    2.892,
+    2.213,
+    1.959,
+    2.132,
+    2.16,
+    2.724,
+    2.65,
+    3.156,
+    2.584,
+    2.532,
+    2.502,
+    2.512,
+    2.418,
+    2.769,
+    2.734,
+    2.843,
+    2.214,
+    2.094,
+    2.791,
+    2.9,
+    2.688,
+    2.287,
+    2.553,
+    2.588,
+    2.947,
+    2.301,
+    2.332,
+    2.294,
+    2.759,
+    2.302,
+    2.383,
+    2.801,
+    2.545,
+    2.451,
+    2.07,
+    2.269,
+    1.826,
+    2.815,
+    2.482,
+    2.09,
+    1.889,
+    1.732,
+    2.634,
+    2.626,
+    2.402,
+    1.929,
+    2.267,
+    2.015,
+    2.714,
+    1.775,
+    1.804,
+    2.231,
+    2.026,
+    1.784,
+    2.027,
+    1.766,
+    2.26,
+    2.167,
+    1.525,
+    1.884,
+    1.526,
+    2.376,
+    1.859,
+    1.606,
+    1.672,
+    1.732,
+    2.408,
+    1.874,
+    2.633,
+    1.583,
+    2.127,
+    1.578,
+    2.51,
+    1.903,
+    1.434,
+    1.805,
+    1.492,
+    2.431,
+    2.435,
+    2.286,
+    2.582,
+    2.039,
+    2.344,
+    2.472,
+    2.081,
+    2.563,
+    2.594,
+    2.408,
+    1.749,
+    2.069,
+    2.395,
+    2.807,
+    2.209,
+    1.761,
+    2.254,
+    1.872,
+    2.617,
+    1.764,
+    1.643,
+    2.528,
+    1.961,
+    2.491,
+    2.47,
+    2.442,
+    2.478,
+    2.364,
+    2.091,
+    2.547,
+    2.202,
+    2.52,
+    2.473,
+    2.177,
+    2.034,
+    2.378,
+    2.597,
+    2.705,
+    2.208,
+    1.958,
+    2.079,
+    2.09,
+    2.491,
+    2.163,
+    1.486,
+    2.467,
+    2.096,
+    2.218,
+    2.341,
+    2.093,
+    1.963,
+    2.043,
+    1.611,
+    2.354,
+    1.621,
+    2.649,
+    2.173,
+    1.723,
+    1.656,
+    1.993,
+    2.661,
+    2.2,
+    2.037,
+    1.619,
+    1.816,
+    1.503,
+    2.179,
+    1.781,
+    1.468,
+    2.29,
+    1.466,
+    2.058,
+    2.452,
+    1.448,
+    2.225,
+    1.801,
+    1.592,
+    2.196,
+    1.532,
+    2.146,
+    2.104,
+    1.596,
+    1.417,
+    1.672,
+    1.688,
+    2.276,
+    1.899,
+    1.442,
+    2.025,
+    1.871,
+    1.858,
+    2.101,
+    1.65,
+    1.988,
+    1.494,
+    1.429,
+    1.396,
+    1.403,
+    1.374,
+    1.398,
+    1.381,
+    1.452,
+    1.412,
+    1.747,
+    1.474,
+    1.33,
+    1.397,
+    1.487,
+    1.466,
+    1.685,
+    1.577,
+    1.412,
+    1.36,
+    1.331,
+    1.357,
+    1.387,
+    1.348,
+    1.391,
+    1.343
+   ],
+   "compact": [
+    2.441,
+    2.926,
+    2.994,
+    3.13,
+    2.351,
+    2.641,
+    2.782,
+    2.41,
+    3.074,
+    2.735,
+    2.652,
+    2.472,
+    2.61,
+    3.233,
+    2.816,
+    2.471,
+    2.059,
+    2.659,
+    2.44,
+    2.798,
+    2.44,
+    2.076,
+    2.205,
+    2.618,
+    2.744,
+    3.248,
+    2.975,
+    2.622,
+    2.693,
+    2.749,
+    2.686,
+    2.388,
+    2.818,
+    2.828,
+    2.847,
+    2.602,
+    2.565,
+    2.925,
+    2.945,
+    2.83,
+    2.826,
+    2.779,
+    2.421,
+    2.737,
+    2.559,
+    2.403,
+    2.573,
+    2.657,
+    2.146,
+    2.524,
+    2.599,
+    2.203,
+    2.127,
+    1.683,
+    2.042,
+    1.794,
+    2.328,
+    2.17,
+    2.345,
+    1.852,
+    1.847,
+    2.603,
+    2.427,
+    2.497,
+    2.212,
+    2.247,
+    1.988,
+    2.203,
+    2.253,
+    1.807,
+    2.053,
+    1.969,
+    2.547,
+    2.706,
+    2.823,
+    3.112,
+    2.702,
+    2.397,
+    2.938,
+    2.222,
+    3.338,
+    3.041,
+    2.754,
+    2.073,
+    2.498,
+    3.113,
+    3.297,
+    2.826,
+    2.432,
+    2.828,
+    2.274,
+    2.876,
+    2.381,
+    2.261,
+    2.239,
+    2.513,
+    3.087,
+    3.282,
+    2.988,
+    2.861,
+    2.458,
+    2.723,
+    2.666,
+    2.271,
+    3.289,
+    2.813,
+    2.951,
+    2.355,
+    2.5,
+    3.29,
+    3.244,
+    3.016,
+    2.464,
+    2.802,
+    2.505,
+    2.882,
+    2.469,
+    2.281,
+    2.444,
+    2.645,
+    3.085,
+    2.853,
+    2.961,
+    2.835,
+    2.441,
+    2.528,
+    3.106,
+    2.159,
+    2.995,
+    2.716,
+    2.816,
+    2.291,
+    2.307,
+    3.337,
+    3.085,
+    2.762,
+    2.442,
+    2.73,
+    2.315,
+    2.851,
+    2.489,
+    2.165,
+    2.277,
+    2.596,
+    2.825,
+    2.992,
+    2.938,
+    2.609,
+    2.627,
+    2.819,
+    2.77,
+    2.424,
+    3.134,
+    2.819,
+    2.795,
+    2.609,
+    2.693,
+    2.875,
+    2.992,
+    2.683,
+    2.518,
+    2.641,
+    2.562,
+    3.039,
+    2.646,
+    2.369,
+    2.34,
+    2.939,
+    2.526,
+    2.842,
+    2.693,
+    2.624,
+    2.341,
+    2.376,
+    2.497,
+    2.222,
+    2.799,
+    2.532,
+    2.235,
+    1.967,
+    2.421,
+    2.774,
+    2.574,
+    2.416,
+    1.932,
+    2.371,
+    2.237,
+    2.609,
+    2.113,
+    2.021,
+    2.2,
+    2.354,
+    1.414,
+    1.467,
+    1.378,
+    1.538,
+    1.467,
+    1.397,
+    1.596,
+    1.333,
+    2.321,
+    1.56,
+    1.381,
+    1.427,
+    1.94,
+    1.5,
+    1.443,
+    1.399,
+    1.395,
+    1.57,
+    1.346,
+    1.512,
+    1.44,
+    1.352,
+    1.43,
+    1.348,
+    2.206,
+    2.291,
+    2.506,
+    2.391,
+    2.416,
+    2.132,
+    2.17,
+    2.369,
+    2.969,
+    2.724,
+    2.348,
+    2.224,
+    2.312,
+    2.529,
+    2.715,
+    2.353,
+    1.993,
+    2.129,
+    2.043,
+    2.777,
+    2.212,
+    1.768,
+    2.266,
+    1.897,
+    2.54,
+    2.538,
+    2.593,
+    2.522,
+    2.291,
+    2.033,
+    2.39,
+    1.992,
+    3.115,
+    2.585,
+    2.464,
+    2.17,
+    2.625,
+    2.876,
+    3.111,
+    2.332,
+    2.169,
+    2.62,
+    2.268,
+    2.63,
+    2.319,
+    1.858,
+    2.499,
+    1.774,
+    1.825,
+    2.29,
+    1.955,
+    2.177,
+    1.919,
+    1.777,
+    2.129,
+    1.716,
+    2.588,
+    2.401,
+    1.592,
+    1.914,
+    1.94,
+    2.339,
+    2.418,
+    1.969,
+    1.503,
+    2.06,
+    1.636,
+    2.116,
+    1.839,
+    1.438,
+    2.015,
+    1.437,
+    2.87,
+    2.711,
+    2.113,
+    2.458,
+    1.812,
+    2.161,
+    2.167,
+    1.928,
+    2.989,
+    2.022,
+    1.718,
+    1.822,
+    2.065,
+    2.28,
+    2.584,
+    2.203,
+    1.571,
+    2.379,
+    2.021,
+    2.277,
+    2.435,
+    1.658,
+    1.964,
+    1.499,
+    1.32,
+    1.322,
+    1.347,
+    1.307,
+    1.415,
+    1.319,
+    1.299,
+    1.309,
+    1.433,
+    1.346,
+    1.278,
+    1.342,
+    1.359,
+    1.361,
+    1.355,
+    1.309,
+    1.296,
+    1.295,
+    1.265,
+    1.343,
+    1.284,
+    1.278,
+    1.377,
+    1.297
+   ]
+  }
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-Y9I97kK6j9bBeod7Q6lRqq

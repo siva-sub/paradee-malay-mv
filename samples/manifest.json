@@ -1,0 +1,434 @@
+[
+ {
+  "file": "elena_01.wav",
+  "voice": "elena",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0242,
+  "peak": 0.179,
+  "style": null
+ },
+ {
+  "file": "elena_02.wav",
+  "voice": "elena",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0197,
+  "peak": 0.1,
+  "style": null
+ },
+ {
+  "file": "elena_03.wav",
+  "voice": "elena",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0175,
+  "peak": 0.109,
+  "style": null
+ },
+ {
+  "file": "omar_01.wav",
+  "voice": "omar",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0448,
+  "peak": 0.416,
+  "style": null
+ },
+ {
+  "file": "omar_02.wav",
+  "voice": "omar",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0371,
+  "peak": 0.279,
+  "style": null
+ },
+ {
+  "file": "omar_03.wav",
+  "voice": "omar",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0329,
+  "peak": 0.296,
+  "style": null
+ },
+ {
+  "file": "gary_01.wav",
+  "voice": "gary",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0352,
+  "peak": 0.219,
+  "style": null
+ },
+ {
+  "file": "gary_02.wav",
+  "voice": "gary",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0324,
+  "peak": 0.197,
+  "style": null
+ },
+ {
+  "file": "gary_03.wav",
+  "voice": "gary",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0273,
+  "peak": 0.199,
+  "style": null
+ },
+ {
+  "file": "eda_01.wav",
+  "voice": "eda",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0442,
+  "peak": 0.323,
+  "style": null
+ },
+ {
+  "file": "eda_02.wav",
+  "voice": "eda",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0371,
+  "peak": 0.191,
+  "style": null
+ },
+ {
+  "file": "eda_03.wav",
+  "voice": "eda",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0329,
+  "peak": 0.201,
+  "style": null
+ },
+ {
+  "file": "gita_01.wav",
+  "voice": "gita",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0609,
+  "peak": 0.645,
+  "style": null
+ },
+ {
+  "file": "gita_02.wav",
+  "voice": "gita",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0545,
+  "peak": 0.339,
+  "style": null
+ },
+ {
+  "file": "gita_03.wav",
+  "voice": "gita",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0481,
+  "peak": 0.334,
+  "style": null
+ },
+ {
+  "file": "danial_01.wav",
+  "voice": "danial",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0786,
+  "peak": 0.66,
+  "style": null
+ },
+ {
+  "file": "danial_02.wav",
+  "voice": "danial",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0711,
+  "peak": 0.394,
+  "style": null
+ },
+ {
+  "file": "danial_03.wav",
+  "voice": "danial",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0584,
+  "peak": 0.399,
+  "style": null
+ },
+ {
+  "file": "arif_01.wav",
+  "voice": "arif",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.075,
+  "peak": 0.609,
+  "style": null
+ },
+ {
+  "file": "arif_02.wav",
+  "voice": "arif",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0643,
+  "peak": 0.374,
+  "style": null
+ },
+ {
+  "file": "arif_03.wav",
+  "voice": "arif",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0545,
+  "peak": 0.376,
+  "style": null
+ },
+ {
+  "file": "seri_01.wav",
+  "voice": "seri",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.095,
+  "rms": 0.0425,
+  "peak": 0.276,
+  "style": null
+ },
+ {
+  "file": "seri_02.wav",
+  "voice": "seri",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.17,
+  "rms": 0.0381,
+  "peak": 0.205,
+  "style": null
+ },
+ {
+  "file": "seri_03.wav",
+  "voice": "seri",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0325,
+  "peak": 0.181,
+  "style": null
+ },
+ {
+  "file": "michael_01.wav",
+  "voice": "michael",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.12,
+  "rms": 0.0327,
+  "peak": 0.244,
+  "style": null
+ },
+ {
+  "file": "michael_02.wav",
+  "voice": "michael",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.345,
+  "rms": 0.035,
+  "peak": 0.349,
+  "style": null
+ },
+ {
+  "file": "michael_03.wav",
+  "voice": "michael",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.27,
+  "rms": 0.0248,
+  "peak": 0.174,
+  "style": null
+ },
+ {
+  "file": "yati_01.wav",
+  "voice": "yati",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.345,
+  "rms": 0.0512,
+  "peak": 0.465,
+  "style": null
+ },
+ {
+  "file": "yati_02.wav",
+  "voice": "yati",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.47,
+  "rms": 0.0483,
+  "peak": 0.234,
+  "style": null
+ },
+ {
+  "file": "yati_03.wav",
+  "voice": "yati",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.22,
+  "rms": 0.0563,
+  "peak": 0.312,
+  "style": null
+ },
+ {
+  "file": "yati_v05_01.wav",
+  "voice": "yati_v05",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.22,
+  "rms": 0.046,
+  "peak": 0.248,
+  "style": null
+ },
+ {
+  "file": "yati_v05_02.wav",
+  "voice": "yati_v05",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.245,
+  "rms": 0.0481,
+  "peak": 0.273,
+  "style": null
+ },
+ {
+  "file": "yati_v05_03.wav",
+  "voice": "yati_v05",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 7.145,
+  "rms": 0.0451,
+  "peak": 0.302,
+  "style": null
+ },
+ {
+  "file": "nicole_01.wav",
+  "voice": "nicole",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 3.995,
+  "rms": 0.0658,
+  "peak": 0.365,
+  "style": null
+ },
+ {
+  "file": "nicole_02.wav",
+  "voice": "nicole",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 6.995,
+  "rms": 0.0694,
+  "peak": 0.376,
+  "style": null
+ },
+ {
+  "file": "nicole_03.wav",
+  "voice": "nicole",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 6.92,
+  "rms": 0.0647,
+  "peak": 0.409,
+  "style": null
+ },
+ {
+  "file": "firdaus_01.wav",
+  "voice": "firdaus",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 4.12,
+  "rms": 0.0588,
+  "peak": 0.805,
+  "style": null
+ },
+ {
+  "file": "firdaus_02.wav",
+  "voice": "firdaus",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 6.795,
+  "rms": 0.0592,
+  "peak": 0.53,
+  "style": null
+ },
+ {
+  "file": "firdaus_03.wav",
+  "voice": "firdaus",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 6.87,
+  "rms": 0.0607,
+  "peak": 0.632,
+  "style": null
+ },
+ {
+  "file": "sean_01.wav",
+  "voice": "sean",
+  "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "seconds": 3.77,
+  "rms": 0.026,
+  "peak": 0.168,
+  "style": null
+ },
+ {
+  "file": "sean_02.wav",
+  "voice": "sean",
+  "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+  "seconds": 7.07,
+  "rms": 0.0341,
+  "peak": 0.248,
+  "style": null
+ },
+ {
+  "file": "sean_03.wav",
+  "voice": "sean",
+  "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+  "seconds": 5.795,
+  "rms": 0.0312,
+  "peak": 0.225,
+  "style": null
+ },
+ {
+  "file": "expression/elena_gembira.wav",
+  "voice": "elena",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 3.825,
+  "rms": 0.022,
+  "peak": 0.154,
+  "style": "gembira"
+ },
+ {
+  "file": "expression/elena_sedih.wav",
+  "voice": "elena",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 4.25,
+  "rms": 0.0182,
+  "peak": 0.13,
+  "style": "sedih"
+ },
+ {
+  "file": "expression/seri_gembira.wav",
+  "voice": "seri",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 3.825,
+  "rms": 0.0427,
+  "peak": 0.218,
+  "style": "gembira"
+ },
+ {
+  "file": "expression/seri_sedih.wav",
+  "voice": "seri",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 4.25,
+  "rms": 0.0319,
+  "peak": 0.219,
+  "style": "sedih"
+ },
+ {
+  "file": "expression/omar_marah.wav",
+  "voice": "omar",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 3.875,
+  "rms": 0.0522,
+  "peak": 0.492,
+  "style": "marah"
+ },
+ {
+  "file": "expression/arif_tenang.wav",
+  "voice": "arif",
+  "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "seconds": 4.35,
+  "rms": 0.0583,
+  "peak": 0.377,
+  "style": "tenang"
+ }
+]

@@ -1,0 +1,194 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-OmmgfYAbxDGnVwo1Tz7Ggu
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train/modal_compact.py
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/g2p
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train
+├── ✓ Created Function prepare_init.
+├── ✓ Created Function extract_voice.
+├── ✓ Created Function train_text.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function export_compact.
+└── ✓ Created Function status.
++ /usr/local/bin/python /app/train/scripts/train_text_ml.py s+mlp --steps 8000 --bs 32 --lr 0.0005 --tag _ml --n-voices 14 --init-from /data/malay/init/text_side.pt --data-dir /data/malay/teacher/train --held-dir /data/malay/teacher/held --eval-every 2000 --device cuda
+45346 train / 2394 held rows from /data/malay/teacher/train
+initialised from /data/malay/init/text_side.pt (style table expanded to 14 voices)
+text student s+mlp: 4.23M params, 45346 rows, device cuda
+step 50 loss 2.9955 dur 0.2755 f0 0.7897 n 1.8746 asr 0.0557 0.12s/step
+step 100 loss 2.1275 dur 0.1547 f0 0.5654 n 1.3584 asr 0.0490 0.10s/step
+step 150 loss 1.9701 dur 0.1494 f0 0.4512 n 1.3250 asr 0.0445 0.10s/step
+step 200 loss 1.8632 dur 0.1213 f0 0.4745 n 1.2288 asr 0.0387 0.10s/step
+step 250 loss 1.8073 dur 0.1159 f0 0.4022 n 1.2510 asr 0.0382 0.10s/step
+step 300 loss 1.7089 dur 0.1186 f0 0.3612 n 1.1944 asr 0.0346 0.10s/step
+step 350 loss 1.6336 dur 0.1142 f0 0.3326 n 1.1543 asr 0.0326 0.10s/step
+step 400 loss 1.6139 dur 0.1199 f0 0.3560 n 1.1078 asr 0.0302 0.10s/step
+step 450 loss 1.4990 dur 0.1126 f0 0.3038 n 1.0541 asr 0.0285 0.10s/step
+step 500 loss 1.5467 dur 0.1088 f0 0.3075 n 1.1036 asr 0.0268 0.10s/step
+step 550 loss 1.5396 dur 0.1061 f0 0.3017 n 1.1057 asr 0.0260 0.10s/step
+step 600 loss 1.5177 dur 0.1053 f0 0.3047 n 1.0831 asr 0.0246 0.10s/step
+step 650 loss 1.3874 dur 0.1055 f0 0.2538 n 1.0049 asr 0.0233 0.10s/step
+step 700 loss 1.4280 dur 0.1151 f0 0.2655 n 1.0254 asr 0.0220 0.10s/step
+step 750 loss 1.3514 dur 0.0956 f0 0.2682 n 0.9660 asr 0.0216 0.10s/step
+step 800 loss 1.3548 dur 0.1066 f0 0.2711 n 0.9548 asr 0.0223 0.10s/step
+step 850 loss 1.4239 dur 0.0998 f0 0.2639 n 1.0400 asr 0.0202 0.10s/step
+step 900 loss 1.3223 dur 0.1009 f0 0.2719 n 0.9281 asr 0.0214 0.09s/step
+step 950 loss 1.2757 dur 0.1097 f0 0.2529 n 0.8931 asr 0.0200 0.09s/step
+step 1000 loss 1.3811 dur 0.1048 f0 0.2591 n 0.9974 asr 0.0197 0.09s/step
+step 1050 loss 1.2297 dur 0.0991 f0 0.2374 n 0.8745 asr 0.0187 0.09s/step
+step 1100 loss 1.3194 dur 0.1031 f0 0.2538 n 0.9434 asr 0.0191 0.09s/step
+step 1150 loss 1.3148 dur 0.1026 f0 0.2591 n 0.9336 asr 0.0195 0.09s/step
+step 1200 loss 1.2643 dur 0.1108 f0 0.2444 n 0.8904 asr 0.0187 0.09s/step
+step 1250 loss 1.2173 dur 0.1033 f0 0.2294 n 0.8675 asr 0.0171 0.09s/step
+step 1300 loss 1.2528 dur 0.1034 f0 0.2553 n 0.8760 asr 0.0180 0.09s/step
+step 1350 loss 1.1575 dur 0.0980 f0 0.2439 n 0.7975 asr 0.0181 0.09s/step
+step 1400 loss 1.2228 dur 0.1014 f0 0.2537 n 0.8491 asr 0.0185 0.09s/step
+step 1450 loss 1.2174 dur 0.0932 f0 0.2382 n 0.8688 asr 0.0172 0.09s/step
+step 1500 loss 1.2044 dur 0.0979 f0 0.2210 n 0.8680 asr 0.0175 0.09s/step
+step 1550 loss 1.2207 dur 0.0935 f0 0.2483 n 0.8620 asr 0.0170 0.09s/step
+step 1600 loss 1.2042 dur 0.0960 f0 0.2355 n 0.8557 asr 0.0170 0.09s/step
+step 1650 loss 1.2326 dur 0.1075 f0 0.2469 n 0.8626 asr 0.0155 0.09s/step
+step 1700 loss 1.1519 dur 0.0926 f0 0.2337 n 0.8087 asr 0.0168 0.09s/step
+step 1750 loss 1.2567 dur 0.0887 f0 0.2415 n 0.9093 asr 0.0172 0.09s/step
+step 1800 loss 1.1180 dur 0.0903 f0 0.2143 n 0.7972 asr 0.0163 0.09s/step
+step 1850 loss 1.0760 dur 0.1020 f0 0.2175 n 0.7402 asr 0.0164 0.09s/step
+step 1900 loss 1.2020 dur 0.1054 f0 0.2246 n 0.8564 asr 0.0156 0.09s/step
+step 1950 loss 1.2335 dur 0.0944 f0 0.2417 n 0.8804 asr 0.0169 0.09s/step
+step 2000 loss 1.1994 dur 0.0957 f0 0.2110 n 0.8753 asr 0.0173 0.09s/step
+EVAL {"step": 2000, "l_dur": 0.09879, "l_f0": 0.24276, "l_n": 0.89261, "l_asr": 0.01351, "dur_mae_frames": 0.261, "f0_rmse_hz": 39.03, "held_rows": 2394, "params_m": 4.23}
+step 2050 loss 1.1274 dur 0.0934 f0 0.2344 n 0.7836 asr 0.0161 0.10s/step
+step 2100 loss 1.1590 dur 0.0922 f0 0.2328 n 0.8177 asr 0.0163 0.10s/step
+step 2150 loss 1.1444 dur 0.0926 f0 0.2345 n 0.8020 asr 0.0153 0.10s/step
+step 2200 loss 1.0697 dur 0.0884 f0 0.2198 n 0.7467 asr 0.0147 0.10s/step
+step 2250 loss 1.1640 dur 0.0887 f0 0.2336 n 0.8259 asr 0.0157 0.10s/step
+step 2300 loss 1.0719 dur 0.0942 f0 0.2255 n 0.7374 asr 0.0148 0.10s/step
+step 2350 loss 1.1192 dur 0.0946 f0 0.2199 n 0.7899 asr 0.0149 0.10s/step
+step 2400 loss 1.0958 dur 0.0873 f0 0.2311 n 0.7623 asr 0.0152 0.10s/step
+step 2450 loss 1.0515 dur 0.0915 f0 0.2313 n 0.7142 asr 0.0145 0.10s/step
+step 2500 loss 1.0815 dur 0.0939 f0 0.2232 n 0.7504 asr 0.0140 0.10s/step
+step 2550 loss 1.1331 dur 0.0927 f0 0.2322 n 0.7939 asr 0.0143 0.10s/step
+step 2600 loss 1.0922 dur 0.0902 f0 0.2168 n 0.7706 asr 0.0146 0.10s/step
+step 2650 loss 1.0587 dur 0.0936 f0 0.2180 n 0.7326 asr 0.0145 0.10s/step
+step 2700 loss 1.0585 dur 0.0946 f0 0.2097 n 0.7399 asr 0.0143 0.10s/step
+step 2750 loss 1.0787 dur 0.0959 f0 0.1903 n 0.7785 asr 0.0139 0.10s/step
+step 2800 loss 1.0911 dur 0.0937 f0 0.2149 n 0.7680 asr 0.0145 0.10s/step
+step 2850 loss 1.0170 dur 0.0879 f0 0.2152 n 0.6997 asr 0.0141 0.10s/step
+step 2900 loss 1.0347 dur 0.0860 f0 0.2101 n 0.7232 asr 0.0154 0.10s/step
+step 2950 loss 1.0105 dur 0.0917 f0 0.1848 n 0.7204 asr 0.0137 0.10s/step
+step 3000 loss 0.9973 dur 0.0897 f0 0.1768 n 0.7165 asr 0.0142 0.10s/step
+step 3050 loss 1.0250 dur 0.0897 f0 0.2146 n 0.7057 asr 0.0149 0.10s/step
+step 3100 loss 1.0444 dur 0.0850 f0 0.2187 n 0.7264 asr 0.0142 0.10s/step
+step 3150 loss 0.9776 dur 0.0814 f0 0.2057 n 0.6771 asr 0.0133 0.10s/step
+step 3200 loss 0.9242 dur 0.0801 f0 0.1988 n 0.6314 asr 0.0140 0.10s/step
+step 3250 loss 0.9783 dur 0.0899 f0 0.1870 n 0.6874 asr 0.0140 0.10s/step
+step 3300 loss 1.0030 dur 0.0909 f0 0.1991 n 0.6995 asr 0.0136 0.10s/step
+step 3350 loss 0.9789 dur 0.0954 f0 0.2029 n 0.6657 asr 0.0149 0.10s/step
+step 3400 loss 1.0460 dur 0.0879 f0 0.1942 n 0.7495 asr 0.0144 0.10s/step
+step 3450 loss 0.9376 dur 0.0922 f0 0.2083 n 0.6243 asr 0.0128 0.10s/step
+step 3500 loss 0.9785 dur 0.0805 f0 0.1970 n 0.6870 asr 0.0140 0.10s/step
+step 3550 loss 1.0117 dur 0.0834 f0 0.1937 n 0.7199 asr 0.0147 0.10s/step
+step 3600 loss 0.9910 dur 0.0853 f0 0.1911 n 0.7006 asr 0.0141 0.10s/step
+step 3650 loss 1.0347 dur 0.0804 f0 0.2057 n 0.7336 asr 0.0149 0.10s/step
+step 3700 loss 1.0657 dur 0.0846 f0 0.2128 n 0.7527 asr 0.0155 0.10s/step
+step 3750 loss 0.9371 dur 0.0794 f0 0.1886 n 0.6543 asr 0.0148 0.09s/step
+step 3800 loss 0.9969 dur 0.0867 f0 0.2074 n 0.6883 asr 0.0144 0.09s/step
+step 3850 loss 0.9112 dur 0.0797 f0 0.2012 n 0.6171 asr 0.0133 0.09s/step
+step 3900 loss 1.0549 dur 0.0808 f0 0.1993 n 0.7600 asr 0.0148 0.09s/step
+step 3950 loss 0.9742 dur 0.0809 f0 0.1820 n 0.6968 asr 0.0144 0.09s/step
+step 4000 loss 0.9276 dur 0.0859 f0 0.1868 n 0.6406 asr 0.0143 0.09s/step
+EVAL {"step": 4000, "l_dur": 0.09467, "l_f0": 0.22983, "l_n": 0.85494, "l_asr": 0.01188, "dur_mae_frames": 0.2491, "f0_rmse_hz": 40.18, "held_rows": 2394, "params_m": 4.23}
+step 4050 loss 0.8940 dur 0.0818 f0 0.1830 n 0.6168 asr 0.0123 0.10s/step
+step 4100 loss 1.0175 dur 0.0834 f0 0.1961 n 0.7221 asr 0.0159 0.10s/step
+step 4150 loss 0.9522 dur 0.0811 f0 0.1867 n 0.6697 asr 0.0147 0.10s/step
+step 4200 loss 0.9273 dur 0.0838 f0 0.1705 n 0.6595 asr 0.0135 0.10s/step
+step 4250 loss 0.9884 dur 0.0755 f0 0.1841 n 0.7134 asr 0.0154 0.10s/step
+step 4300 loss 0.9248 dur 0.0861 f0 0.1875 n 0.6369 asr 0.0143 0.10s/step
+step 4350 loss 0.9812 dur 0.0812 f0 0.2021 n 0.6830 asr 0.0150 0.10s/step
+step 4400 loss 0.8875 dur 0.0827 f0 0.1972 n 0.5953 asr 0.0123 0.10s/step
+step 4450 loss 1.0292 dur 0.0828 f0 0.1910 n 0.7410 asr 0.0144 0.10s/step
+step 4500 loss 0.9283 dur 0.0798 f0 0.1876 n 0.6477 asr 0.0133 0.10s/step
+step 4550 loss 0.9710 dur 0.0881 f0 0.1794 n 0.6884 asr 0.0151 0.10s/step
+step 4600 loss 1.0191 dur 0.0883 f0 0.1899 n 0.7260 asr 0.0150 0.10s/step
+step 4650 loss 0.9285 dur 0.0890 f0 0.1864 n 0.6404 asr 0.0127 0.10s/step
+step 4700 loss 0.8656 dur 0.0739 f0 0.1771 n 0.6012 asr 0.0134 0.10s/step
+step 4750 loss 0.9763 dur 0.0779 f0 0.1993 n 0.6839 asr 0.0152 0.10s/step
+step 4800 loss 0.8672 dur 0.0783 f0 0.1757 n 0.5988 asr 0.0143 0.10s/step
+step 4850 loss 0.9019 dur 0.0752 f0 0.1818 n 0.6315 asr 0.0135 0.10s/step
+step 4900 loss 0.8661 dur 0.0830 f0 0.1936 n 0.5773 asr 0.0123 0.10s/step
+step 4950 loss 1.0019 dur 0.0817 f0 0.2037 n 0.7008 asr 0.0157 0.10s/step
+step 5000 loss 0.8460 dur 0.0760 f0 0.1635 n 0.5939 asr 0.0125 0.10s/step
+step 5050 loss 0.9487 dur 0.0740 f0 0.1889 n 0.6710 asr 0.0147 0.10s/step
+step 5100 loss 0.8960 dur 0.0828 f0 0.1895 n 0.6103 asr 0.0134 0.10s/step
+step 5150 loss 0.7911 dur 0.0717 f0 0.1689 n 0.5377 asr 0.0129 0.10s/step
+step 5200 loss 0.7987 dur 0.0769 f0 0.1675 n 0.5409 asr 0.0133 0.10s/step
+step 5250 loss 0.9436 dur 0.0815 f0 0.1877 n 0.6597 asr 0.0147 0.10s/step
+step 5300 loss 0.7854 dur 0.0800 f0 0.1729 n 0.5200 asr 0.0124 0.10s/step
+step 5350 loss 0.8725 dur 0.0823 f0 0.1682 n 0.6092 asr 0.0128 0.10s/step
+step 5400 loss 0.8916 dur 0.0697 f0 0.1721 n 0.6360 asr 0.0138 0.10s/step
+step 5450 loss 0.8268 dur 0.0838 f0 0.1787 n 0.5513 asr 0.0130 0.10s/step
+step 5500 loss 0.8768 dur 0.0807 f0 0.1821 n 0.5995 asr 0.0145 0.10s/step
+step 5550 loss 0.7802 dur 0.0744 f0 0.1559 n 0.5374 asr 0.0125 0.10s/step
+step 5600 loss 0.7554 dur 0.0783 f0 0.1647 n 0.5002 asr 0.0121 0.10s/step
+step 5650 loss 0.8175 dur 0.0795 f0 0.1463 n 0.5782 asr 0.0135 0.10s/step
+step 5700 loss 0.8233 dur 0.0772 f0 0.1735 n 0.5592 asr 0.0135 0.10s/step
+step 5750 loss 0.9294 dur 0.0792 f0 0.1816 n 0.6528 asr 0.0157 0.10s/step
+step 5800 loss 0.7941 dur 0.0725 f0 0.1686 n 0.5398 asr 0.0132 0.10s/step
+step 5850 loss 0.8953 dur 0.0737 f0 0.1882 n 0.6189 asr 0.0145 0.10s/step
+step 5900 loss 0.9012 dur 0.0846 f0 0.1970 n 0.6058 asr 0.0138 0.10s/step
+step 5950 loss 0.8803 dur 0.0794 f0 0.1701 n 0.6175 asr 0.0134 0.10s/step
+step 6000 loss 0.8460 dur 0.0759 f0 0.1716 n 0.5846 asr 0.0140 0.10s/step
+EVAL {"step": 6000, "l_dur": 0.09404, "l_f0": 0.22735, "l_n": 0.8513, "l_asr": 0.01132, "dur_mae_frames": 0.2475, "f0_rmse_hz": 39.51, "held_rows": 2394, "params_m": 4.23}
+step 6050 loss 0.8121 dur 0.0815 f0 0.1656 n 0.5513 asr 0.0137 0.10s/step
+step 6100 loss 0.8601 dur 0.0767 f0 0.1711 n 0.5985 asr 0.0138 0.10s/step
+step 6150 loss 0.7723 dur 0.0727 f0 0.1641 n 0.5218 asr 0.0137 0.10s/step
+step 6200 loss 0.9935 dur 0.0822 f0 0.2046 n 0.6910 asr 0.0157 0.10s/step
+step 6250 loss 0.8202 dur 0.0781 f0 0.1660 n 0.5627 asr 0.0133 0.10s/step
+step 6300 loss 0.7841 dur 0.0713 f0 0.1561 n 0.5441 asr 0.0126 0.10s/step
+step 6350 loss 0.8488 dur 0.0727 f0 0.1771 n 0.5846 asr 0.0144 0.10s/step
+step 6400 loss 0.9205 dur 0.0781 f0 0.1932 n 0.6345 asr 0.0147 0.10s/step
+step 6450 loss 0.7847 dur 0.0726 f0 0.1653 n 0.5333 asr 0.0134 0.10s/step
+step 6500 loss 0.8369 dur 0.0753 f0 0.1670 n 0.5812 asr 0.0134 0.10s/step
+step 6550 loss 0.8789 dur 0.0774 f0 0.1760 n 0.6113 asr 0.0142 0.10s/step
+step 6600 loss 0.7507 dur 0.0789 f0 0.1777 n 0.4814 asr 0.0127 0.10s/step
+step 6650 loss 0.7426 dur 0.0721 f0 0.1626 n 0.4955 asr 0.0124 0.10s/step
+step 6700 loss 0.7820 dur 0.0716 f0 0.1730 n 0.5238 asr 0.0136 0.10s/step
+step 6750 loss 0.8354 dur 0.0702 f0 0.1718 n 0.5797 asr 0.0137 0.10s/step
+step 6800 loss 0.7482 dur 0.0707 f0 0.1497 n 0.5147 asr 0.0131 0.10s/step
+step 6850 loss 0.8657 dur 0.0773 f0 0.1635 n 0.6106 asr 0.0143 0.10s/step
+step 6900 loss 0.7338 dur 0.0768 f0 0.1601 n 0.4840 asr 0.0130 0.10s/step
+step 6950 loss 0.7778 dur 0.0746 f0 0.1574 n 0.5337 asr 0.0121 0.10s/step
+step 7000 loss 0.9468 dur 0.0882 f0 0.1849 n 0.6593 asr 0.0145 0.10s/step
+step 7050 loss 0.7266 dur 0.0666 f0 0.1540 n 0.4940 asr 0.0121 0.10s/step
+step 7100 loss 0.9027 dur 0.0753 f0 0.1815 n 0.6312 asr 0.0147 0.10s/step
+step 7150 loss 0.8054 dur 0.0748 f0 0.1711 n 0.5459 asr 0.0136 0.10s/step
+step 7200 loss 0.8238 dur 0.0799 f0 0.1566 n 0.5730 asr 0.0144 0.10s/step
+step 7250 loss 0.7578 dur 0.0755 f0 0.1473 n 0.5219 asr 0.0132 0.10s/step
+step 7300 loss 0.8113 dur 0.0775 f0 0.1693 n 0.5512 asr 0.0133 0.10s/step
+step 7350 loss 0.8048 dur 0.0749 f0 0.1737 n 0.5431 asr 0.0132 0.10s/step
+step 7400 loss 0.7862 dur 0.0724 f0 0.1618 n 0.5394 asr 0.0127 0.10s/step
+step 7450 loss 0.8120 dur 0.0728 f0 0.1659 n 0.5606 asr 0.0126 0.10s/step
+step 7500 loss 0.7759 dur 0.0715 f0 0.1691 n 0.5217 asr 0.0136 0.10s/step
+step 7550 loss 0.8195 dur 0.0731 f0 0.1773 n 0.5548 asr 0.0143 0.10s/step
+step 7600 loss 0.8717 dur 0.0817 f0 0.1724 n 0.6043 asr 0.0132 0.10s/step
+step 7650 loss 0.7920 dur 0.0718 f0 0.1820 n 0.5253 asr 0.0130 0.10s/step
+step 7700 loss 1.0288 dur 0.0744 f0 0.1956 n 0.7426 asr 0.0161 0.10s/step
+step 7750 loss 0.7792 dur 0.0779 f0 0.1639 n 0.5250 asr 0.0124 0.10s/step
+step 7800 loss 0.8071 dur 0.0746 f0 0.1725 n 0.5469 asr 0.0130 0.10s/step
+step 7850 loss 0.8219 dur 0.0762 f0 0.1636 n 0.5684 asr 0.0138 0.10s/step
+step 7900 loss 0.7313 dur 0.0806 f0 0.1567 n 0.4818 asr 0.0122 0.10s/step
+step 7950 loss 0.7773 dur 0.0706 f0 0.1654 n 0.5280 asr 0.0133 0.10s/step
+step 8000 loss 0.7642 dur 0.0682 f0 0.1403 n 0.5426 asr 0.0131 0.10s/step
+EVAL {"step": 8000, "l_dur": 0.09419, "l_f0": 0.2282, "l_n": 0.85128, "l_asr": 0.01116, "dur_mae_frames": 0.2487, "f0_rmse_hz": 39.97, "held_rows": 2394, "params_m": 4.23}
+done
+{
+ "stage": "train_text",
+ "checkpoints": {
+  "last.pt": "43.97MB",
+  "log.jsonl": "0.00MB",
+  "held_1_v0_student.wav": "0.18MB",
+  "held_2_v10_student.wav": "0.18MB",
+  "step20.pt": "14.65MB"
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-OmmgfYAbxDGnVwo1Tz7Ggu

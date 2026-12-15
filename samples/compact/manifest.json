@@ -1,0 +1,347 @@
+{
+ "model": "compact/paradee_int8.onnx",
+ "texts": {
+  "T1": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+  "T2": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+  "T3": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat."
+ },
+ "note": "seed-pinned compact renders; parent audio + A/B pairs are in compact/bench_eval/compare/",
+ "files": [
+  {
+   "voice": "elena",
+   "text_id": "T1",
+   "file": "elena_01.wav",
+   "seconds": 4.045,
+   "rms": 0.0217,
+   "peak": 0.137
+  },
+  {
+   "voice": "elena",
+   "text_id": "T2",
+   "file": "elena_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0192,
+   "peak": 0.125
+  },
+  {
+   "voice": "elena",
+   "text_id": "T3",
+   "file": "elena_03.wav",
+   "seconds": 3.475,
+   "rms": 0.0191,
+   "peak": 0.094
+  },
+  {
+   "voice": "omar",
+   "text_id": "T1",
+   "file": "omar_01.wav",
+   "seconds": 4.095,
+   "rms": 0.041,
+   "peak": 0.38
+  },
+  {
+   "voice": "omar",
+   "text_id": "T2",
+   "file": "omar_02.wav",
+   "seconds": 3.95,
+   "rms": 0.036,
+   "peak": 0.286
+  },
+  {
+   "voice": "omar",
+   "text_id": "T3",
+   "file": "omar_03.wav",
+   "seconds": 3.475,
+   "rms": 0.0354,
+   "peak": 0.3
+  },
+  {
+   "voice": "gary",
+   "text_id": "T1",
+   "file": "gary_01.wav",
+   "seconds": 4.02,
+   "rms": 0.0334,
+   "peak": 0.266
+  },
+  {
+   "voice": "gary",
+   "text_id": "T2",
+   "file": "gary_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0316,
+   "peak": 0.203
+  },
+  {
+   "voice": "gary",
+   "text_id": "T3",
+   "file": "gary_03.wav",
+   "seconds": 3.45,
+   "rms": 0.0315,
+   "peak": 0.22
+  },
+  {
+   "voice": "eda",
+   "text_id": "T1",
+   "file": "eda_01.wav",
+   "seconds": 4.02,
+   "rms": 0.0406,
+   "peak": 0.257
+  },
+  {
+   "voice": "eda",
+   "text_id": "T2",
+   "file": "eda_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0384,
+   "peak": 0.472
+  },
+  {
+   "voice": "eda",
+   "text_id": "T3",
+   "file": "eda_03.wav",
+   "seconds": 3.45,
+   "rms": 0.0358,
+   "peak": 0.257
+  },
+  {
+   "voice": "gita",
+   "text_id": "T1",
+   "file": "gita_01.wav",
+   "seconds": 4.045,
+   "rms": 0.0578,
+   "peak": 0.474
+  },
+  {
+   "voice": "gita",
+   "text_id": "T2",
+   "file": "gita_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0541,
+   "peak": 0.455
+  },
+  {
+   "voice": "gita",
+   "text_id": "T3",
+   "file": "gita_03.wav",
+   "seconds": 3.475,
+   "rms": 0.0531,
+   "peak": 0.36
+  },
+  {
+   "voice": "danial",
+   "text_id": "T1",
+   "file": "danial_01.wav",
+   "seconds": 4.02,
+   "rms": 0.0752,
+   "peak": 0.547
+  },
+  {
+   "voice": "danial",
+   "text_id": "T2",
+   "file": "danial_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0711,
+   "peak": 0.618
+  },
+  {
+   "voice": "danial",
+   "text_id": "T3",
+   "file": "danial_03.wav",
+   "seconds": 3.475,
+   "rms": 0.0654,
+   "peak": 0.508
+  },
+  {
+   "voice": "arif",
+   "text_id": "T1",
+   "file": "arif_01.wav",
+   "seconds": 4.07,
+   "rms": 0.0671,
+   "peak": 0.551
+  },
+  {
+   "voice": "arif",
+   "text_id": "T2",
+   "file": "arif_02.wav",
+   "seconds": 3.95,
+   "rms": 0.0611,
+   "peak": 0.427
+  },
+  {
+   "voice": "arif",
+   "text_id": "T3",
+   "file": "arif_03.wav",
+   "seconds": 3.45,
+   "rms": 0.0592,
+   "peak": 0.489
+  },
+  {
+   "voice": "seri",
+   "text_id": "T1",
+   "file": "seri_01.wav",
+   "seconds": 4.045,
+   "rms": 0.0406,
+   "peak": 0.25
+  },
+  {
+   "voice": "seri",
+   "text_id": "T2",
+   "file": "seri_02.wav",
+   "seconds": 3.975,
+   "rms": 0.0361,
+   "peak": 0.217
+  },
+  {
+   "voice": "seri",
+   "text_id": "T3",
+   "file": "seri_03.wav",
+   "seconds": 3.475,
+   "rms": 0.0378,
+   "peak": 0.227
+  },
+  {
+   "voice": "michael",
+   "text_id": "T1",
+   "file": "michael_01.wav",
+   "seconds": 3.945,
+   "rms": 0.0335,
+   "peak": 0.239
+  },
+  {
+   "voice": "michael",
+   "text_id": "T2",
+   "file": "michael_02.wav",
+   "seconds": 3.85,
+   "rms": 0.0273,
+   "peak": 0.186
+  },
+  {
+   "voice": "michael",
+   "text_id": "T3",
+   "file": "michael_03.wav",
+   "seconds": 3.425,
+   "rms": 0.0302,
+   "peak": 0.189
+  },
+  {
+   "voice": "yati",
+   "text_id": "T1",
+   "file": "yati_01.wav",
+   "seconds": 3.995,
+   "rms": 0.0509,
+   "peak": 0.257
+  },
+  {
+   "voice": "yati",
+   "text_id": "T2",
+   "file": "yati_02.wav",
+   "seconds": 3.875,
+   "rms": 0.0412,
+   "peak": 0.223
+  },
+  {
+   "voice": "yati",
+   "text_id": "T3",
+   "file": "yati_03.wav",
+   "seconds": 3.375,
+   "rms": 0.0443,
+   "peak": 0.223
+  },
+  {
+   "voice": "yati_v05",
+   "text_id": "T1",
+   "file": "yati_v05_01.wav",
+   "seconds": 4.02,
+   "rms": 0.0483,
+   "peak": 0.274
+  },
+  {
+   "voice": "yati_v05",
+   "text_id": "T2",
+   "file": "yati_v05_02.wav",
+   "seconds": 3.875,
+   "rms": 0.0395,
+   "peak": 0.228
+  },
+  {
+   "voice": "yati_v05",
+   "text_id": "T3",
+   "file": "yati_v05_03.wav",
+   "seconds": 3.35,
+   "rms": 0.0414,
+   "peak": 0.232
+  },
+  {
+   "voice": "nicole",
+   "text_id": "T1",
+   "file": "nicole_01.wav",
+   "seconds": 3.945,
+   "rms": 0.0665,
+   "peak": 0.37
+  },
+  {
+   "voice": "nicole",
+   "text_id": "T2",
+   "file": "nicole_02.wav",
+   "seconds": 3.8,
+   "rms": 0.0578,
+   "peak": 0.299
+  },
+  {
+   "voice": "nicole",
+   "text_id": "T3",
+   "file": "nicole_03.wav",
+   "seconds": 3.35,
+   "rms": 0.067,
+   "peak": 0.311
+  },
+  {
+   "voice": "firdaus",
+   "text_id": "T1",
+   "file": "firdaus_01.wav",
+   "seconds": 3.795,
+   "rms": 0.0688,
+   "peak": 0.781
+  },
+  {
+   "voice": "firdaus",
+   "text_id": "T2",
+   "file": "firdaus_02.wav",
+   "seconds": 3.675,
+   "rms": 0.0545,
+   "peak": 0.688
+  },
+  {
+   "voice": "firdaus",
+   "text_id": "T3",
+   "file": "firdaus_03.wav",
+   "seconds": 3.3,
+   "rms": 0.0579,
+   "peak": 0.387
+  },
+  {
+   "voice": "sean",
+   "text_id": "T1",
+   "file": "sean_01.wav",
+   "seconds": 3.695,
+   "rms": 0.0343,
+   "peak": 0.244
+  },
+  {
+   "voice": "sean",
+   "text_id": "T2",
+   "file": "sean_02.wav",
+   "seconds": 3.65,
+   "rms": 0.0305,
+   "peak": 0.177
+  },
+  {
+   "voice": "sean",
+   "text_id": "T3",
+   "file": "sean_03.wav",
+   "seconds": 3.275,
+   "rms": 0.0308,
+   "peak": 0.167
+  }
+ ]
+}

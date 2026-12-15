@@ -1,0 +1,36 @@
+{
+ "clip": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+ "method": "3 runs after warm-up, CPUExecutionProvider, threads shown",
+ "results": {
+  "compact_1th": {
+   "x_realtime": 27.12,
+   "seconds_per_clip": 0.256,
+   "clip_seconds": 6.95
+  },
+  "compact_4th": {
+   "x_realtime": 53.57,
+   "seconds_per_clip": 0.13,
+   "clip_seconds": 6.95
+  },
+  "merged_1th": {
+   "x_realtime": 12.44,
+   "seconds_per_clip": 0.576,
+   "clip_seconds": 7.17
+  },
+  "merged_4th": {
+   "x_realtime": 18.38,
+   "seconds_per_clip": 0.39,
+   "clip_seconds": 7.17
+  },
+  "parent_elena_1th": {
+   "x_realtime": 25.63,
+   "seconds_per_clip": 0.28,
+   "clip_seconds": 7.17
+  },
+  "parent_elena_4th": {
+   "x_realtime": 46.21,
+   "seconds_per_clip": 0.155,
+   "clip_seconds": 7.17
+  }
+ }
+}

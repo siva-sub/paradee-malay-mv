@@ -1,0 +1,290 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Compact 14-voice model vs parent — audible A/B</title>
+<style>
+:root{--ink:#1d2430;--mut:#5b6675;--line:#dce3ec;--bg:#f6f8fb;--card:#fff;--blue:#1b4f9c;--green:#1d6b42;--orange:#8a4a00}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:1120px;margin:2rem auto;padding:0 1rem;color:var(--ink);background:var(--bg);line-height:1.45}
+a{color:var(--blue)}
+h1{font-size:1.55rem;margin:0 0 .25rem} h2{font-size:1.15rem;margin:2rem 0 .4rem}
+.sub{color:var(--mut);margin:.1rem 0 .8rem}
+.note{background:#eef6ff;border:1px solid #b9d7f5;border-radius:9px;padding:.8rem 1rem;font-size:.88rem;margin:1rem 0}
+.note.warn{background:#fff7e6;border-color:#f0d48a}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.chip{font-size:.78rem;background:#e8f0fe;color:#173f80;border-radius:99px;padding:.22rem .65rem}
+.chip.g{background:#e6f4ec;color:var(--green)} .chip.o{background:#fff1dc;color:var(--orange)}
+nav.toc{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0 1.2rem}
+nav.toc a{font-size:.78rem;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.2rem .6rem}
+details.voice{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:.7rem 0;box-shadow:0 1px 3px rgba(20,30,50,.04);overflow:hidden}
+details.voice>summary{cursor:pointer;padding:.75rem 1rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-weight:600;list-style:none}
+details.voice>summary::-webkit-details-marker{display:none}
+details.voice>summary:before{content:"▸";color:var(--mut);font-size:.85rem;transition:transform .15s}
+details.voice[open]>summary:before{transform:rotate(90deg)}
+details.voice .body{padding:.1rem 1rem 1rem}
+.meta{font-size:.8rem;color:var(--mut);font-weight:400;margin-left:.2rem}
+.pair{border-top:1px solid #eef2f7;padding:.6rem 0 .35rem}
+.ptext{font-size:.86rem;margin-bottom:.35rem} .ptext .tid{font-weight:700;color:var(--blue);margin-right:.35rem}
+.abgrid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;align-items:end}
+.side{min-width:0} .lab{font-size:.74rem;color:var(--mut);margin-bottom:.15rem}
+audio{width:100%;height:36px}
+.abbtn{grid-column:1 / -1;justify-self:start;background:#173f80;color:#fff;border:0;border-radius:7px;padding:.35rem .7rem;font-size:.8rem;cursor:pointer}
+.abbtn:hover{background:#0f2f61}
+.metrics{font-size:.75rem;color:var(--mut);margin-top:.35rem}
+.metrics b{font-weight:600;color:#3c4858}
+table{border-collapse:collapse;font-size:.8rem;width:100%;background:#fff} th,td{border:1px solid #dce3ec;padding:.3rem .45rem;text-align:right} th:first-child,td:first-child{text-align:left} th{background:#eef2f7}
+section.overview img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;padding:.3rem}
+footer{font-size:.78rem;color:var(--mut);margin:2rem 0 1rem;border-top:1px solid var(--line);padding-top:.8rem}
+@media(max-width:700px){.abgrid{grid-template-columns:1fr}}
+</style></head><body>
+<h1>Compact 14-voice model vs parent — audible A/B</h1>
+<p class='sub'><b>A = parent</b> (Suarify single-voice base model) · <b>B = compact</b> (this package's 8.49 MB int8 14-voice model). Same texts, same G2P/chunking, <code>RandomNormalLike.seed=1234</code> pinned in both so the comparison is reproducible. The compact model is <b>retrained/distilled</b>, not a weight merge, so A and B are not expected to be bit-identical: listen for intelligibility, voice identity, timing and timbre.</p>
+<div class='chips'><span class='chip g'>8.49 MB int8 · 14 voices · 8M params</span><span class='chip'>same 14 voice names/order as the merged model</span><span class='chip'>F0 medians within a few Hz of parent</span><span class='chip'>duration ratio 0.98–0.99</span><span class='chip g'>voice ID by DTW: 14 / 14 correct (mean margin 0.32)</span><span class='chip'>Whisper median CER 2.1% vs parent 5.7%</span><span class='chip'>Whisper mean CER 5.0% vs parent 15.1% (one parent outlier)</span><span class='chip'>UTMOS 2.32 vs parent 2.24</span></div>
+<div class='note'><b>How to listen:</b> press <b>▶ Play A → B</b> in any row to hear the parent clip immediately followed by the compact clip. The compact model has no <code>f0_scale</code>/<code>energy</code> inputs (unlike the merged model), so there is no tone-preset section here. A doesn't have to match sample-for-sample; the compact model should sound like the same voice reading the same sentence. Metrics below are from <code>bench_eval</code> (24 texts × 14 voices: 8 eval sentences + 16 held-out corpus sentences); per-voice DTW/F0/RMS/duration use all 24, ASR/UTMOS use the same 24 when present.</div>
+<nav class='toc'><b style='font-size:.78rem;margin-right:.2rem'>Jump:</b><a href='#v-elena'>Elena</a><a href='#v-omar'>Omar</a><a href='#v-gary'>Gary</a><a href='#v-eda'>Eda</a><a href='#v-gita'>Gita</a><a href='#v-danial'>Danial</a><a href='#v-arif'>Arif</a><a href='#v-seri'>Seri</a><a href='#v-michael'>Michael</a><a href='#v-yati'>Yati</a><a href='#v-yati_v05'>Yati v0.5</a><a href='#v-nicole'>Nicole</a><a href='#v-firdaus'>Firdaus</a><a href='#v-sean'>Sean</a><a href='#table'>Metrics table</a></nav>
+<section class='overview'><h2>Overview</h2><p class='sub'>Per-voice comparison over 24 held-out texts. F0: median over voiced frames. DTW: log-mel distance between compact and parent (lower = closer; the same matrix identifies each compact voice as its own parent 14/14). ASR: Whisper large-v3 CER (lower better). UTMOS: naturalness predictor, 1–5 (higher better).</p><img src='summary.png' alt='Compact vs parent summary'></section>
+<section><h2>All 14 compact voices in a row</h2><p class='sub'>Sentence T2 (“Hari ini cuaca sangat panas, jadi kita pergi ke pantai.”), voices in order Elena → Sean.</p>
+<div class='row'><div class='lab'>A · Parent models (14)</div><audio controls preload='none' src='../bench_eval/compare/all_voices_T2_parent.wav'></audio></div>
+<div class='row'><div class='lab'>B · Compact model (14)</div><audio controls preload='none' src='../bench_eval/compare/all_voices_T2_compact.wav'></audio></div>
+<div class='row'><button class='abbtn' onclick="playAB('allp','allc')">▶ Play A → B</button></div>
+<audio id='allp' preload='none' src='../bench_eval/compare/all_voices_T2_parent.wav' style='display:none'></audio><audio id='allc' preload='none' src='../bench_eval/compare/all_voices_T2_compact.wav' style='display:none'></audio></section>
+<section><h2>Voice-by-voice A/B</h2>
+<details class='voice' id='v-elena' open><summary>Elena<span class='meta'>female · female voice, calm and clear</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-elena-0.2</code> · DTW 0.570 · F0 parent 197.7 Hz / compact 195.9 Hz · duration ratio 0.991 · RMS ratio 1.005 · ASR parent mean/med 7.6/6.2% · compact 5.1/2.3% · UTMOS parent 2.60 / compact 2.63</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='elena_T1_a' controls preload='none' src='../bench_eval/compare/elena_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='elena_T1_b' controls preload='none' src='../bench_eval/compare/elena_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('elena_T1_a','elena_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='elena_T2_a' controls preload='none' src='../bench_eval/compare/elena_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='elena_T2_b' controls preload='none' src='../bench_eval/compare/elena_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('elena_T2_a','elena_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='elena_T3_a' controls preload='none' src='../bench_eval/compare/elena_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='elena_T3_b' controls preload='none' src='../bench_eval/compare/elena_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('elena_T3_a','elena_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-omar' open><summary>Omar<span class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-omar-0.2</code> · DTW 0.600 · F0 parent 96.8 Hz / compact 100.3 Hz · duration ratio 0.990 · RMS ratio 1.004 · ASR parent mean/med 11.2/11.5% · compact 5.5/2.1% · UTMOS parent 2.72 / compact 2.73</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='omar_T1_a' controls preload='none' src='../bench_eval/compare/omar_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='omar_T1_b' controls preload='none' src='../bench_eval/compare/omar_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('omar_T1_a','omar_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='omar_T2_a' controls preload='none' src='../bench_eval/compare/omar_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='omar_T2_b' controls preload='none' src='../bench_eval/compare/omar_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('omar_T2_a','omar_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='omar_T3_a' controls preload='none' src='../bench_eval/compare/omar_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='omar_T3_b' controls preload='none' src='../bench_eval/compare/omar_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('omar_T3_a','omar_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-gary' open><summary>Gary<span class='meta'>androgynous · androgynous voice, light, unscaled text-side F0</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-gary-0.2</code> · DTW 0.764 · F0 parent 194.6 Hz / compact 195.9 Hz · duration ratio 0.990 · RMS ratio 1.004 · ASR parent mean/med 113.5/12.6% · compact 7.6/6.5% · UTMOS parent 1.96 / compact 2.16</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gary_T1_a' controls preload='none' src='../bench_eval/compare/gary_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gary_T1_b' controls preload='none' src='../bench_eval/compare/gary_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gary_T1_a','gary_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gary_T2_a' controls preload='none' src='../bench_eval/compare/gary_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gary_T2_b' controls preload='none' src='../bench_eval/compare/gary_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gary_T2_a','gary_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gary_T3_a' controls preload='none' src='../bench_eval/compare/gary_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gary_T3_b' controls preload='none' src='../bench_eval/compare/gary_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gary_T3_a','gary_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-eda' open><summary>Eda<span class='meta'>female · soft female voice, warm and calm</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-eda-0.2</code> · DTW 0.719 · F0 parent 197.4 Hz / compact 193.9 Hz · duration ratio 0.990 · RMS ratio 1.005 · ASR parent mean/med 8.9/6.3% · compact 5.0/0.0% · UTMOS parent 2.53 / compact 2.67</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='eda_T1_a' controls preload='none' src='../bench_eval/compare/eda_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='eda_T1_b' controls preload='none' src='../bench_eval/compare/eda_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('eda_T1_a','eda_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='eda_T2_a' controls preload='none' src='../bench_eval/compare/eda_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='eda_T2_b' controls preload='none' src='../bench_eval/compare/eda_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('eda_T2_a','eda_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='eda_T3_a' controls preload='none' src='../bench_eval/compare/eda_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='eda_T3_b' controls preload='none' src='../bench_eval/compare/eda_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('eda_T3_a','eda_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-gita' open><summary>Gita<span class='meta'>female · soft female voice, gentle and clear</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-gita-0.2</code> · DTW 0.844 · F0 parent 197.0 Hz / compact 195.0 Hz · duration ratio 0.990 · RMS ratio 1.003 · ASR parent mean/med 10.2/10.3% · compact 5.9/3.7% · UTMOS parent 2.49 / compact 2.76</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gita_T1_a' controls preload='none' src='../bench_eval/compare/gita_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gita_T1_b' controls preload='none' src='../bench_eval/compare/gita_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gita_T1_a','gita_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gita_T2_a' controls preload='none' src='../bench_eval/compare/gita_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gita_T2_b' controls preload='none' src='../bench_eval/compare/gita_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gita_T2_a','gita_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='gita_T3_a' controls preload='none' src='../bench_eval/compare/gita_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='gita_T3_b' controls preload='none' src='../bench_eval/compare/gita_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('gita_T3_a','gita_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-danial' open><summary>Danial<span class='meta'>male · male voice, natural male pitch</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-danial-0.2</code> · DTW 0.848 · F0 parent 195.8 Hz / compact 194.0 Hz · duration ratio 0.989 · RMS ratio 1.006 · ASR parent mean/med 6.8/7.0% · compact 5.2/2.0% · UTMOS parent 2.53 / compact 2.67</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='danial_T1_a' controls preload='none' src='../bench_eval/compare/danial_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='danial_T1_b' controls preload='none' src='../bench_eval/compare/danial_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('danial_T1_a','danial_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='danial_T2_a' controls preload='none' src='../bench_eval/compare/danial_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='danial_T2_b' controls preload='none' src='../bench_eval/compare/danial_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('danial_T2_a','danial_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='danial_T3_a' controls preload='none' src='../bench_eval/compare/danial_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='danial_T3_b' controls preload='none' src='../bench_eval/compare/danial_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('danial_T3_a','danial_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-arif' open><summary>Arif<span class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-arif-0.2</code> · DTW 0.586 · F0 parent 98.2 Hz / compact 100.3 Hz · duration ratio 0.989 · RMS ratio 1.006 · ASR parent mean/med 7.4/8.3% · compact 4.8/1.8% · UTMOS parent 2.59 / compact 2.74</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='arif_T1_a' controls preload='none' src='../bench_eval/compare/arif_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='arif_T1_b' controls preload='none' src='../bench_eval/compare/arif_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('arif_T1_a','arif_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='arif_T2_a' controls preload='none' src='../bench_eval/compare/arif_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='arif_T2_b' controls preload='none' src='../bench_eval/compare/arif_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('arif_T2_a','arif_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='arif_T3_a' controls preload='none' src='../bench_eval/compare/arif_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='arif_T3_b' controls preload='none' src='../bench_eval/compare/arif_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('arif_T3_a','arif_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-seri' open><summary>Seri<span class='meta'>female · soft female voice, clear and bright (text-side F0 scaled x1.22)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-seri-0.2</code> · DTW 0.839 · F0 parent 238.3 Hz / compact 235.2 Hz · duration ratio 0.991 · RMS ratio 1.003 · ASR parent mean/med 8.5/6.5% · compact 5.2/4.0% · UTMOS parent 2.25 / compact 2.40</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='seri_T1_a' controls preload='none' src='../bench_eval/compare/seri_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='seri_T1_b' controls preload='none' src='../bench_eval/compare/seri_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('seri_T1_a','seri_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='seri_T2_a' controls preload='none' src='../bench_eval/compare/seri_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='seri_T2_b' controls preload='none' src='../bench_eval/compare/seri_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('seri_T2_a','seri_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='seri_T3_a' controls preload='none' src='../bench_eval/compare/seri_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='seri_T3_b' controls preload='none' src='../bench_eval/compare/seri_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('seri_T3_a','seri_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-michael' open><summary>Michael<span class='meta'>male · male voice, bright and articulate (Kokoro am_michael-like)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-michael-v0.3.1</code> · DTW 0.764 · F0 parent 124.5 Hz / compact 119.5 Hz · duration ratio 0.985 · RMS ratio 1.015 · ASR parent mean/med 7.1/3.3% · compact 4.8/1.6% · UTMOS parent 1.90 / compact 1.50</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='michael_T1_a' controls preload='none' src='../bench_eval/compare/michael_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='michael_T1_b' controls preload='none' src='../bench_eval/compare/michael_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('michael_T1_a','michael_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='michael_T2_a' controls preload='none' src='../bench_eval/compare/michael_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='michael_T2_b' controls preload='none' src='../bench_eval/compare/michael_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('michael_T2_a','michael_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='michael_T3_a' controls preload='none' src='../bench_eval/compare/michael_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='michael_T3_b' controls preload='none' src='../bench_eval/compare/michael_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('michael_T3_a','michael_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-yati' open><summary>Yati<span class='meta'>female · female voice (v0.4.1 FIX-H export)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-yati-v0.4.1</code> · DTW 0.704 · F0 parent 196.3 Hz / compact 193.5 Hz · duration ratio 0.981 · RMS ratio 1.013 · ASR parent mean/med 6.3/3.9% · compact 4.6/1.0% · UTMOS parent 2.24 / compact 2.32</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_T1_a' controls preload='none' src='../bench_eval/compare/yati_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_T1_b' controls preload='none' src='../bench_eval/compare/yati_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_T1_a','yati_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_T2_a' controls preload='none' src='../bench_eval/compare/yati_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_T2_b' controls preload='none' src='../bench_eval/compare/yati_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_T2_a','yati_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_T3_a' controls preload='none' src='../bench_eval/compare/yati_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_T3_b' controls preload='none' src='../bench_eval/compare/yati_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_T3_a','yati_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-yati_v05' open><summary>Yati v0.5<span class='meta'>female · female voice, adversarially fine-tuned decoder (v0.5.0)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-yati-v0.5.0</code> · DTW 0.695 · F0 parent 195.9 Hz / compact 196.7 Hz · duration ratio 0.988 · RMS ratio 1.010 · ASR parent mean/med 7.9/5.5% · compact 5.2/3.8% · UTMOS parent 2.29 / compact 2.43</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_v05_T1_a' controls preload='none' src='../bench_eval/compare/yati_v05_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_v05_T1_b' controls preload='none' src='../bench_eval/compare/yati_v05_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_v05_T1_a','yati_v05_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_v05_T2_a' controls preload='none' src='../bench_eval/compare/yati_v05_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_v05_T2_b' controls preload='none' src='../bench_eval/compare/yati_v05_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_v05_T2_a','yati_v05_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='yati_v05_T3_a' controls preload='none' src='../bench_eval/compare/yati_v05_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='yati_v05_T3_b' controls preload='none' src='../bench_eval/compare/yati_v05_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('yati_v05_T3_a','yati_v05_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-nicole' open><summary>Nicole<span class='meta'>female · female voice (Kokoro af_nicole reference), +25% baked volume</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-nicole-v0.2</code> · DTW 0.602 · F0 parent 170.5 Hz / compact 173.1 Hz · duration ratio 0.981 · RMS ratio 1.003 · ASR parent mean/med 5.3/4.3% · compact 2.9/0.8% · UTMOS parent 1.98 / compact 1.96</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='nicole_T1_a' controls preload='none' src='../bench_eval/compare/nicole_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='nicole_T1_b' controls preload='none' src='../bench_eval/compare/nicole_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('nicole_T1_a','nicole_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='nicole_T2_a' controls preload='none' src='../bench_eval/compare/nicole_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='nicole_T2_b' controls preload='none' src='../bench_eval/compare/nicole_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('nicole_T2_a','nicole_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='nicole_T3_a' controls preload='none' src='../bench_eval/compare/nicole_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='nicole_T3_b' controls preload='none' src='../bench_eval/compare/nicole_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('nicole_T3_a','nicole_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-firdaus' open><summary>Firdaus<span class='meta'>male · male voice (early release; its own card calls it robotic)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-firdaus-v0.1</code> · DTW 0.681 · F0 parent 116.6 Hz / compact 113.9 Hz · duration ratio 0.990 · RMS ratio 1.003 · ASR parent mean/med 6.3/3.5% · compact 5.1/3.3% · UTMOS parent 1.85 / compact 2.15</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='firdaus_T1_a' controls preload='none' src='../bench_eval/compare/firdaus_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='firdaus_T1_b' controls preload='none' src='../bench_eval/compare/firdaus_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('firdaus_T1_a','firdaus_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='firdaus_T2_a' controls preload='none' src='../bench_eval/compare/firdaus_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='firdaus_T2_b' controls preload='none' src='../bench_eval/compare/firdaus_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('firdaus_T2_a','firdaus_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='firdaus_T3_a' controls preload='none' src='../bench_eval/compare/firdaus_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='firdaus_T3_b' controls preload='none' src='../bench_eval/compare/firdaus_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('firdaus_T3_a','firdaus_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+<details class='voice' id='v-sean' open><summary>Sean<span class='meta'>male · male voice (trained on the owner&#x27;s approved own voice)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kecil-tts-sean-v0.1</code> · DTW 0.697 · F0 parent 145.7 Hz / compact 139.4 Hz · duration ratio 0.993 · RMS ratio 1.012 · ASR parent mean/med 4.2/0.6% · compact 2.9/0.0% · UTMOS parent 1.43 / compact 1.33</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='sean_T1_a' controls preload='none' src='../bench_eval/compare/sean_T1_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='sean_T1_b' controls preload='none' src='../bench_eval/compare/sean_T1_compact.wav'></audio></div><button class='abbtn' onclick="playAB('sean_T1_a','sean_T1_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='sean_T2_a' controls preload='none' src='../bench_eval/compare/sean_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='sean_T2_b' controls preload='none' src='../bench_eval/compare/sean_T2_compact.wav'></audio></div><button class='abbtn' onclick="playAB('sean_T2_a','sean_T2_b')">▶ Play A → B</button></div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+<div class='abgrid'><div class='side'><div class='lab'>A · Parent (Suarify base)</div><audio id='sean_T3_a' controls preload='none' src='../bench_eval/compare/sean_T3_parent.wav'></audio></div><div class='side'><div class='lab'>B · Compact (8.49 MB, 14 voices)</div><audio id='sean_T3_b' controls preload='none' src='../bench_eval/compare/sean_T3_compact.wav'></audio></div><button class='abbtn' onclick="playAB('sean_T3_a','sean_T3_b')">▶ Play A → B</button></div>
+</div>
+</div></details>
+</section>
+<section id='table'><h2>Metrics table (24 texts × 14 voices)</h2>
+<table><tr><th>voice</th><th>DTW vs parent</th><th>F0 parent Hz</th><th>F0 compact Hz</th><th>dur ratio</th><th>RMS ratio</th><th>CER parent mean / med.</th><th>CER compact mean / med.</th><th>UTMOS parent</th><th>UTMOS compact</th></tr>
+<tr><td>Elena</td><td>0.570</td><td>197.7</td><td>195.9</td><td>0.991</td><td>1.005</td><td>7.6% / 6.2%</td><td>5.1% / 2.3%</td><td>2.60</td><td>2.63</td></tr>
+<tr><td>Omar</td><td>0.600</td><td>96.8</td><td>100.3</td><td>0.990</td><td>1.004</td><td>11.2% / 11.5%</td><td>5.5% / 2.1%</td><td>2.72</td><td>2.73</td></tr>
+<tr><td>Gary</td><td>0.764</td><td>194.6</td><td>195.9</td><td>0.990</td><td>1.004</td><td>113.5% / 12.6%</td><td>7.6% / 6.5%</td><td>1.96</td><td>2.16</td></tr>
+<tr><td>Eda</td><td>0.719</td><td>197.4</td><td>193.9</td><td>0.990</td><td>1.005</td><td>8.9% / 6.3%</td><td>5.0% / 0.0%</td><td>2.53</td><td>2.67</td></tr>
+<tr><td>Gita</td><td>0.844</td><td>197.0</td><td>195.0</td><td>0.990</td><td>1.003</td><td>10.2% / 10.3%</td><td>5.9% / 3.7%</td><td>2.49</td><td>2.76</td></tr>
+<tr><td>Danial</td><td>0.848</td><td>195.8</td><td>194.0</td><td>0.989</td><td>1.006</td><td>6.8% / 7.0%</td><td>5.2% / 2.0%</td><td>2.53</td><td>2.67</td></tr>
+<tr><td>Arif</td><td>0.586</td><td>98.2</td><td>100.3</td><td>0.989</td><td>1.006</td><td>7.4% / 8.3%</td><td>4.8% / 1.8%</td><td>2.59</td><td>2.74</td></tr>
+<tr><td>Seri</td><td>0.839</td><td>238.3</td><td>235.2</td><td>0.991</td><td>1.003</td><td>8.5% / 6.5%</td><td>5.2% / 4.0%</td><td>2.25</td><td>2.40</td></tr>
+<tr><td>Michael</td><td>0.764</td><td>124.5</td><td>119.5</td><td>0.985</td><td>1.015</td><td>7.1% / 3.3%</td><td>4.8% / 1.6%</td><td>1.90</td><td>1.50</td></tr>
+<tr><td>Yati</td><td>0.704</td><td>196.3</td><td>193.5</td><td>0.981</td><td>1.013</td><td>6.3% / 3.9%</td><td>4.6% / 1.0%</td><td>2.24</td><td>2.32</td></tr>
+<tr><td>Yati v0.5</td><td>0.695</td><td>195.9</td><td>196.7</td><td>0.988</td><td>1.010</td><td>7.9% / 5.5%</td><td>5.2% / 3.8%</td><td>2.29</td><td>2.43</td></tr>
+<tr><td>Nicole</td><td>0.602</td><td>170.5</td><td>173.1</td><td>0.981</td><td>1.003</td><td>5.3% / 4.3%</td><td>2.9% / 0.8%</td><td>1.98</td><td>1.96</td></tr>
+<tr><td>Firdaus</td><td>0.681</td><td>116.6</td><td>113.9</td><td>0.990</td><td>1.003</td><td>6.3% / 3.5%</td><td>5.1% / 3.3%</td><td>1.85</td><td>2.15</td></tr>
+<tr><td>Sean</td><td>0.697</td><td>145.7</td><td>139.4</td><td>0.993</td><td>1.012</td><td>4.2% / 0.6%</td><td>2.9% / 0.0%</td><td>1.43</td><td>1.33</td></tr>
+</table>
+<p class='sub'>Overall Whisper CER (24 held texts): <b>median 2.1% compact vs 5.7% parent</b>; mean 5.0% vs 15.1% (parent mean is inflated by one Gary clip where Whisper repeated a phrase; capped at 100%: 5.0% vs 8.2%). UTMOS: compact 2.32 vs parent 2.24. Per-voice numbers on 24 texts are noisy; listen to the A/B clips for the final judgement.</p>
+</section>
+<footer>Synthetic speech — please disclose to listeners. Parent models: Suarify Kucing TTS / Kecil TTS; compact model trained by this project (Paradee-1.3 init + Tatoeba/Wikipedia/template text + teacher shards). Compact-only samples: <a href='../../samples/compact/index.html'>samples/compact</a>. See <a href='../README.md'>compact/README.md</a>, <a href='../../README.md'>main README</a>, <a href='../../NOTICE'>NOTICE</a> and <a href='../../licenses/'>licenses/</a>.</footer>
+<script>
+function playAB(aId,bId){
+  const a=document.getElementById(aId), b=document.getElementById(bId);
+  document.querySelectorAll('audio').forEach(x=>{ if(x!==a && x!==b) x.pause(); });
+  a.pause(); b.pause(); a.currentTime=0; b.currentTime=0;
+  a.onended=()=>{ b.currentTime=0; b.play(); };
+  a.play();
+}
+document.addEventListener('play', e=>{ document.querySelectorAll('audio').forEach(a=>{ if(a!==e.target) a.pause(); }); }, true);
+</script></body></html>

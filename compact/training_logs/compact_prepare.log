@@ -1,0 +1,41 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-4Gk0US3EmU3xKF1bg8E7O6
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train/modal_compact.py
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/g2p
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train
+├── ✓ Created Function prepare_init.
+├── ✓ Created Function extract_voice.
+├── ✓ Created Function train_text.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function export_compact.
+└── ✓ Created Function status.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/usr/local/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/usr/local/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+{
+ "init": "/data/malay/init",
+ "report": {
+  "text_load": "ok",
+  "text_style_src": {
+   "style": [
+    8,
+    32
+   ]
+  },
+  "decoder_load": "ok"
+ },
+ "heldout_rows": 171,
+ "files": {
+  "config.json": "0.00MB",
+  "config_ml.json": "0.00MB",
+  "decoder.pt": "14.66MB",
+  "init_report.json": "0.00MB",
+  "text_side.pt": "16.99MB"
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-4Gk0US3EmU3xKF1bg8E7O6

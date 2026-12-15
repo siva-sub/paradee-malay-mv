@@ -1,0 +1,89 @@
+{
+ "method": "librosa.pyin on samples/<voice>_01.wav (fmin 60, fmax 500 Hz); medians over voiced frames",
+ "voices": {
+  "elena": {
+   "f0_median_hz": 207.7,
+   "f0_p10": 179.8,
+   "f0_p90": 235.9,
+   "voiced_frac": 0.74
+  },
+  "omar": {
+   "f0_median_hz": 103.3,
+   "f0_p10": 89.4,
+   "f0_p90": 117.9,
+   "voiced_frac": 0.73
+  },
+  "gary": {
+   "f0_median_hz": 207.7,
+   "f0_p10": 178.8,
+   "f0_p90": 236.2,
+   "voiced_frac": 0.72
+  },
+  "eda": {
+   "f0_median_hz": 208.9,
+   "f0_p10": 181.3,
+   "f0_p90": 235.9,
+   "voiced_frac": 0.76
+  },
+  "gita": {
+   "f0_median_hz": 204.8,
+   "f0_p10": 179.8,
+   "f0_p90": 237.0,
+   "voiced_frac": 0.74
+  },
+  "danial": {
+   "f0_median_hz": 207.7,
+   "f0_p10": 178.6,
+   "f0_p90": 239.4,
+   "voiced_frac": 0.76
+  },
+  "arif": {
+   "f0_median_hz": 103.3,
+   "f0_p10": 89.9,
+   "f0_p90": 118.3,
+   "voiced_frac": 0.76
+  },
+  "seri": {
+   "f0_median_hz": 251.4,
+   "f0_p10": 217.6,
+   "f0_p90": 287.7,
+   "voiced_frac": 0.77
+  },
+  "michael": {
+   "f0_median_hz": 122.1,
+   "f0_p10": 106.8,
+   "f0_p90": 156.0,
+   "voiced_frac": 0.56
+  },
+  "yati": {
+   "f0_median_hz": 208.9,
+   "f0_p10": 176.3,
+   "f0_p90": 240.0,
+   "voiced_frac": 0.77
+  },
+  "yati_v05": {
+   "f0_median_hz": 194.9,
+   "f0_p10": 176.7,
+   "f0_p90": 231.8,
+   "voiced_frac": 0.76
+  },
+  "nicole": {
+   "f0_median_hz": 172.7,
+   "f0_p10": 153.1,
+   "f0_p90": 209.9,
+   "voiced_frac": 0.76
+  },
+  "firdaus": {
+   "f0_median_hz": 114.9,
+   "f0_p10": 94.1,
+   "f0_p90": 163.0,
+   "voiced_frac": 0.67
+  },
+  "sean": {
+   "f0_median_hz": 154.3,
+   "f0_p10": 129.4,
+   "f0_p90": 186.1,
+   "voiced_frac": 0.56
+  }
+ }
+}

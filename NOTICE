@@ -1,0 +1,189 @@
+NOTICE — paradee-malay-mv (Malay multi-voice TTS: merged + compact)
+====================================================================
+
+Release: https://huggingface.co/sivasub987/paradee-malay-mv
+         https://github.com/siva-sub/paradee-malay-mv
+A/B audio: https://siva-sub.github.io/paradee-malay-mv/
+
+Unofficial community merge of 14 Malay voices published by Suarify.
+Compiled by Sivasubramanian Ramanathan (https://huggingface.co/sivasub987,
+https://github.com/siva-sub). Not affiliated with, sponsored by, or endorsed by
+Suarify (https://suarify.my); "Kucing TTS", "Kecil TTS" and the voice names
+belong to their respective authors.
+
+Output from this model is synthetic speech. Please say so when you use it.
+Do not use it for impersonation, fraud, harassment, or non-consensual voice
+cloning.
+
+WHAT THIS MODEL IS
+------------------
+One 78.27 MB int8 ONNX model (Paradee-8M-v1.3 architecture, 24 kHz mono) that
+contains the weights, text-side features, decoder and head of 14 single-voice
+Malay models, selected at run time by a `voice` input. No voice was retrained.
+
+Source single-voice models (all from Hugging Face, Suarify):
+- Kucing TTS v0.2 — Apache-2.0 (code and model weights; embedded Malay
+  lexicon_e.json is CC BY-SA 4.0):
+    Suarify/kucing-tts-elena-0.2
+    Suarify/kucing-tts-omar-0.2
+    Suarify/kucing-tts-gary-0.2
+    Suarify/kucing-tts-eda-0.2
+    Suarify/kucing-tts-gita-0.2
+    Suarify/kucing-tts-danial-0.2
+    Suarify/kucing-tts-arif-0.2
+    Suarify/kucing-tts-seri-0.2
+  (The Kucing expression/event variants share the same trained weights. Their
+  tone controls are integrated here as f0_scale/energy/rate; their event clips
+  [ketawa], [hela], [nangis], [tercungap] are separate real recordings and are
+  NOT included.)
+- Kecil TTS — model weights CC BY 4.0 (code Apache-2.0; embedded Malay
+  lexicon_e.json CC BY-SA 4.0). Please credit "Kecil TTS, Suarify
+  (https://suarify.my)", link the licence and say changes were made:
+    Suarify/kecil-tts-michael-v0.3.1      CC BY 4.0
+    Suarify/kecil-tts-yati-v0.4.1         CC BY 4.0
+    Suarify/kecil-tts-yati-v0.5.0         CC BY 4.0
+    Suarify/kecil-tts-nicole-v0.2         CC BY 4.0
+    Suarify/kecil-tts-firdaus-v0.1        CC BY 4.0
+    Suarify/kecil-tts-sean-v0.1           Apache-2.0 (see note below)
+
+CHANGES MADE
+------------
+1. All 14 models were mapped onto the canonical Yati v0.5.0 ONNX graph. Named
+   tensors were matched by name; the exporter's unnamed MatMul/LSTM/LoRA-style
+   initializers were matched by structural role and shape. Voice-dependent
+   tensors became voice-indexed tables selected by a new `voice` input
+   (input_ids, speed, voice, f0_scale, energy -> waveform).
+2. Per-voice post-processing that the originals baked in (text-side F0
+   multipliers for Omar/Arif/Seri; output gain 1 or 2 for Kucing; Nicole's
+   +25%) is applied inside the graph.
+3. The two export generations of the source-filter head are both present:
+   - the older head wiring for the 8 Kucing voices, Michael and Sean
+     (including Sean's float64 pitch-phase accumulator and reversed burst
+     noise, which its export uses);
+   - the newer FIX-H head of Yati v0.4.1/v0.5.0, Nicole and Firdaus.
+4. Explicit `f0_scale` (voiced F0 multiplier) and `energy` (output amplitude
+   multiplier) inputs were added; neutral values 1.0 reproduce each base model.
+   The Kucing tone-preset multipliers (sedih, gembira, marah, ...) come from
+   Suarify's kucing-tts-web Space (Apache-2.0) and are applied as f0/energy/rate
+   multipliers. For Elena, Omar and Gary the base model has gain 1 while the
+   Kucing expression exports used gain 2; with a tone preset those three voices
+   are 6 dB quieter than the corresponding expression export unless energy is
+   doubled. The other five Kucing voices use gain 2 and match the expression
+   exports.
+5. The Malay G2P/normaliser and lexicons used by the inference script are
+   copied from the Suarify packages (ms_g2p.py, ms_norm.py, vocab.json,
+   lexicon_*.json), so phonemisation matches the training rows.
+
+COMPACT 14-VOICE MODEL (compact/)
+--------------------------------
+`compact/paradee_int8.onnx` (8.49 MB) and `compact/paradee.onnx` (34.81 MB)
+implement the upstream Paradee-8M-v1.3 architecture (7.88M parameters) for all
+14 voices in one shared-weight model: one text side, one decoder and one head,
+with a 14-row style table in the text side and in the decoder. Each voice picks
+its style row with the `voice` input. It was trained by this project by
+half-wise distillation from the 14-voice merged teacher above, initialised from
+the released Paradee-8M-v1.3 PyTorch weights (Sahil Mahendrakar, Apache-2.0;
+pytorch/text_side.pt and pytorch/decoder.pt), on teacher audio/features that
+the parent models generated for 3,239 Malay sentences × 14 voices (~49 h train
+and ~2.4 h held-out synthetic audio). No recordings of real people were used.
+A per-voice output gain table (compact/voice_gain.json) scales the output so
+mean RMS matches the parent models on the 24-text held-out set; it is applied
+inside the compact ONNX graphs.
+
+Training text (train/corpus_ml.json; 3,239 train + 171 held sentences) comes
+from Tatoeba Malay (CC BY 2.0 FR; https://tatoeba.org), Malay Wikipedia
+(CC BY-SA 4.0; wikimedia/wikipedia 20231101.ms) and number/date/code-switch
+templates written for this project. If you redistribute that corpus file,
+credit Tatoeba and Malay Wikipedia, link both licences, and keep the
+Wikipedia-derived sentences under CC BY-SA 4.0. The compact model itself does
+not require the corpus to run.
+
+The merged model contains only weights and inference code; the compact model
+adds the training scripts, corpus text, logs and evaluation WAVs in train/ and
+compact/. No source recordings or voice-owner data are included. The samples
+were synthesised by these models.
+
+LICENSING OF THIS PACKAGE (IF YOU REDISTRIBUTE IT)
+---------------------------------------------------
+- Build scripts, inference.py, and original documentation in this package:
+  Apache License 2.0 (see LICENSE).
+- Malay G2P code (g2p/ms_g2p.py, g2p/ms_norm.py), vocab.json, and Kucing/Kecil
+  code-derived parts: Apache-2.0, Copyright 2026 Suarify.
+- g2p/lexicon_e.json: CC BY-SA 4.0 (derived from WikiPron / Wiktionary and
+  g2p-id; see upstream NOTICE).
+- g2p/lexicon_en.json: Apache-2.0 (pronunciations from misaki).
+- g2p/lexicon_exceptions.json: from the Suarify packages (Apache-2.0 unless
+  noted upstream).
+- Merged model weights: combine Apache-2.0 weights (Kucing; Sean v0.1) and
+  CC BY 4.0 weights (Michael, Yati v0.4.1, Yati v0.5.0, Nicole, Firdaus).
+  Compact model weights are a further derivative trained from those parents
+  and initialised from Paradee-8M-v1.3 (Apache-2.0). For a public
+  redistribution, the conservative choice is CC BY 4.0 for both sets of
+  weights, with the Apache-2.0 notices retained and the changes above stated.
+  For the compact model also credit Paradee-8M-v1.3 (Apache-2.0) and, for the
+  training text, Tatoeba (CC BY 2.0 FR) and Malay Wikipedia (CC BY-SA 4.0).
+  Please credit:
+    "Kucing TTS, Suarify" and "Kecil TTS, Suarify (https://suarify.my)",
+    link to the licences (Apache-2.0 and CC BY 4.0), and note that this is a
+    modified multi-voice merge.
+  Because CC BY 4.0 requires attribution and an indication of changes, keep
+  this NOTICE and the upstream NOTICE files with any copy of the weights.
+- Upstream licence texts and notices are in licenses/:
+    Apache-2.0.txt, CC-BY-4.0.txt,
+    upstream-kucing-NOTICE.txt, upstream-kecil-NOTICE.txt.
+
+SEAN (kecil-tts-sean-v0.1) — VOICE PROVENANCE
+---------------------------------------------
+Sean was trained by Suarify "from a Chatterbox language_id='ms' teacher using
+the owner's approved own voice, 1,114 accepted rows. No third-party speaker
+audio was cloned." It is a real-person (owner-approved) voice model, unlike the
+other 13 voices. It is public under the Apache-2.0 tag in its Hugging Face
+repository and published at the owner's request. Use it only for the owner's
+approved voice experiments/demos; do not use it for impersonation or
+non-consensual cloning. If you are the voice owner and want it removed from a
+future redistribution, contact the compiler above.
+
+SYNTHETIC SPEECH AND TRAINING-DATA PROVENANCE (from upstream NOTICEs)
+---------------------------------------------------------------------
+The training audio for these voices was synthetic:
+- Kucing TTS: trained on synthetic Malay speech generated with Chatterbox
+  Multilingual; reference audio for Elena, Omar and Gary came from Kitten TTS 2
+  (synthetic). No recordings of real people were used.
+- Kecil TTS: trained on synthetic Malay speech generated by Chatterbox
+  Multilingual and, for some voices, converted to a target voice with
+  Chatterbox voice conversion; reference voices came from Kokoro-82M
+  (synthetic). The Resemble AI Perth watermark module was disabled in Suarify's
+  generation environment, so training audio may not carry the watermark.
+- Sean: see above (owner-approved own voice).
+- Training sentences were Tatoeba (CC BY 2.0 FR), Malay Wikipedia
+  (CC BY-SA 4.0) and project templates, used only as text prompts.
+Audio produced by this model is synthetic; please disclose that to listeners.
+
+THIRD-PARTY CREDITS (as listed by upstream)
+-------------------------------------------
+- Paradee-8M v1.3 by Sahil Mahendrakar (Apache-2.0): architecture, training
+  recipe and starting weights (also used as the initialisation of the compact
+  model).
+  https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3
+- Kokoro-82M by hexgrad (Apache-2.0): text encoder phoneme features, 178-symbol
+  phoneme vocabulary, and (for some Kecil voices) synthetic reference voices.
+  https://huggingface.co/hexgrad/Kokoro-82M
+- Chatterbox Multilingual by Resemble AI (MIT): generated synthetic training
+  speech.
+- Kitten TTS 2 (Apache-2.0): reference audio only for Elena, Omar and Gary. No
+  Kitten weights, code or voice vectors are included. Not affiliated with or
+  endorsed by the Kitten TTS authors.
+- misaki (Apache-2.0): English word pronunciations in lexicon_en.json.
+- WikiPron Malay/Indonesian pronunciation lists (CC BY-SA 4.0) and g2p-id
+  schwa dictionary (MIT): sources for lexicon_e.json.
+- Tatoeba (CC BY 2.0 FR) and Malay Wikipedia (CC BY-SA 4.0): training sentences
+  (text prompts). The filtered compact-model training text is in
+  train/corpus_ml.json with these attributions.
+- Suarify (https://suarify.my) for Kucing TTS, Kecil TTS, the tone presets and
+  the Malay G2P front end.
+
+The full upstream NOTICE texts are reproduced in
+licenses/upstream-kucing-NOTICE.txt and licenses/upstream-kecil-NOTICE.txt.
+Keep the copyright notices of Resemble AI (MIT), Sahil Mahendrakar
+(Apache-2.0), hexgrad (Apache-2.0), and the other projects above when you
+redistribute.

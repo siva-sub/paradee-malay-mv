@@ -1,0 +1,36 @@
+{
+ "model": "paradee_malay_mv.onnx",
+ "sample_rate": 24000,
+ "input_phonemes": "Suarify Malay G2P (Kokoro 178-token vocabulary); pass [0, ids..., 0]",
+ "inputs": ["input_ids", "speed", "voice", "f0_scale", "energy"],
+ "defaults": {"speed": 1.0, "f0_scale": 1.0, "energy": 1.0},
+ "voices": [
+  {"index": 0, "name": "elena", "display": "Elena", "gender": "female", "description": "female voice, calm and clear", "family": "Kucing TTS", "source": "Suarify/kucing-tts-elena-0.2", "license": "Apache-2.0", "default": true},
+  {"index": 1, "name": "omar", "display": "Omar", "gender": "male", "description": "male voice, natural male pitch (text-side F0 scaled x0.5)", "family": "Kucing TTS", "source": "Suarify/kucing-tts-omar-0.2", "license": "Apache-2.0"},
+  {"index": 2, "name": "gary", "display": "Gary", "gender": "androgynous", "description": "androgynous voice, light, unscaled text-side F0", "family": "Kucing TTS", "source": "Suarify/kucing-tts-gary-0.2", "license": "Apache-2.0"},
+  {"index": 3, "name": "eda", "display": "Eda", "gender": "female", "description": "soft female voice, warm and calm", "family": "Kucing TTS", "source": "Suarify/kucing-tts-eda-0.2", "license": "Apache-2.0"},
+  {"index": 4, "name": "gita", "display": "Gita", "gender": "female", "description": "soft female voice, gentle and clear", "family": "Kucing TTS", "source": "Suarify/kucing-tts-gita-0.2", "license": "Apache-2.0"},
+  {"index": 5, "name": "danial", "display": "Danial", "gender": "male", "description": "male voice, natural male pitch", "family": "Kucing TTS", "source": "Suarify/kucing-tts-danial-0.2", "license": "Apache-2.0"},
+  {"index": 6, "name": "arif", "display": "Arif", "gender": "male", "description": "male voice, natural male pitch (text-side F0 scaled x0.5)", "family": "Kucing TTS", "source": "Suarify/kucing-tts-arif-0.2", "license": "Apache-2.0"},
+  {"index": 7, "name": "seri", "display": "Seri", "gender": "female", "description": "soft female voice, clear and bright (text-side F0 scaled x1.22)", "family": "Kucing TTS", "source": "Suarify/kucing-tts-seri-0.2", "license": "Apache-2.0"},
+  {"index": 8, "name": "michael", "display": "Michael", "gender": "male", "description": "male voice, bright and articulate (Kokoro am_michael-like)", "family": "Kecil TTS", "source": "Suarify/kecil-tts-michael-v0.3.1", "license": "CC-BY-4.0"},
+  {"index": 9, "name": "yati", "display": "Yati", "gender": "female", "description": "female voice (v0.4.1 FIX-H export)", "family": "Kecil TTS", "source": "Suarify/kecil-tts-yati-v0.4.1", "license": "CC-BY-4.0"},
+  {"index": 10, "name": "yati_v05", "display": "Yati v0.5", "gender": "female", "description": "female voice, adversarially fine-tuned decoder (v0.5.0)", "family": "Kecil TTS", "source": "Suarify/kecil-tts-yati-v0.5.0", "license": "CC-BY-4.0"},
+  {"index": 11, "name": "nicole", "display": "Nicole", "gender": "female", "description": "female voice (Kokoro af_nicole reference), +25% baked volume", "family": "Kecil TTS", "source": "Suarify/kecil-tts-nicole-v0.2", "license": "CC-BY-4.0"},
+  {"index": 12, "name": "firdaus", "display": "Firdaus", "gender": "male", "description": "male voice (early release; its own card calls it robotic)", "family": "Kecil TTS", "source": "Suarify/kecil-tts-firdaus-v0.1", "license": "CC-BY-4.0"},
+  {"index": 13, "name": "sean", "display": "Sean", "gender": "male", "description": "male voice (trained on the owner's approved own voice)", "family": "Kecil TTS", "source": "Suarify/kecil-tts-sean-v0.1", "license": "CC-BY-4.0"}
+ ],
+ "tone_presets": {
+  "sedih": [0.80, 0.72, 0.90],
+  "gembira": [1.16, 1.18, 1.07],
+  "marah": [0.94, 1.30, 1.05],
+  "takut": [1.22, 0.82, 1.04],
+  "terkejut": [1.28, 1.25, 1.08],
+  "tenang": [0.92, 0.85, 0.88],
+  "keliru": [1.10, 0.82, 0.96],
+  "bingung": [1.10, 0.82, 0.96],
+  "kecewa": [0.84, 0.65, 0.88],
+  "penat": [0.86, 0.70, 0.84]
+ },
+ "tone_preset_columns": ["f0_scale", "energy", "rate"]
+}

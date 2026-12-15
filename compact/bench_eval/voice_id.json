@@ -1,0 +1,120 @@
+{
+ "method": "mean DTW log-mel L1 over T1,T2,T3; compact voice i vs all 14 parent voices",
+ "correct": 14,
+ "total": 14,
+ "mean_margin": 0.325,
+ "rows": [
+  {
+   "compact": "elena",
+   "best_parent": "elena",
+   "best_dtw": 0.5663,
+   "second_parent": "eda",
+   "second_dtw": 1.0002,
+   "margin": 0.4339
+  },
+  {
+   "compact": "omar",
+   "best_parent": "omar",
+   "best_dtw": 0.5892,
+   "second_parent": "gary",
+   "second_dtw": 0.9151,
+   "margin": 0.3259
+  },
+  {
+   "compact": "gary",
+   "best_parent": "gary",
+   "best_dtw": 0.7471,
+   "second_parent": "omar",
+   "second_dtw": 0.9408,
+   "margin": 0.1937
+  },
+  {
+   "compact": "eda",
+   "best_parent": "eda",
+   "best_dtw": 0.7456,
+   "second_parent": "elena",
+   "second_dtw": 0.9792,
+   "margin": 0.2337
+  },
+  {
+   "compact": "gita",
+   "best_parent": "gita",
+   "best_dtw": 0.8256,
+   "second_parent": "danial",
+   "second_dtw": 1.1721,
+   "margin": 0.3465
+  },
+  {
+   "compact": "danial",
+   "best_parent": "danial",
+   "best_dtw": 0.8957,
+   "second_parent": "nicole",
+   "second_dtw": 1.1546,
+   "margin": 0.2589
+  },
+  {
+   "compact": "arif",
+   "best_parent": "arif",
+   "best_dtw": 0.6,
+   "second_parent": "omar",
+   "second_dtw": 1.024,
+   "margin": 0.424
+  },
+  {
+   "compact": "seri",
+   "best_parent": "seri",
+   "best_dtw": 0.8536,
+   "second_parent": "yati_v05",
+   "second_dtw": 1.2229,
+   "margin": 0.3692
+  },
+  {
+   "compact": "michael",
+   "best_parent": "michael",
+   "best_dtw": 0.7863,
+   "second_parent": "omar",
+   "second_dtw": 1.1362,
+   "margin": 0.3499
+  },
+  {
+   "compact": "yati",
+   "best_parent": "yati",
+   "best_dtw": 0.7444,
+   "second_parent": "yati_v05",
+   "second_dtw": 0.7827,
+   "margin": 0.0383
+  },
+  {
+   "compact": "yati_v05",
+   "best_parent": "yati_v05",
+   "best_dtw": 0.7318,
+   "second_parent": "yati",
+   "second_dtw": 0.7962,
+   "margin": 0.0644
+  },
+  {
+   "compact": "nicole",
+   "best_parent": "nicole",
+   "best_dtw": 0.6022,
+   "second_parent": "yati_v05",
+   "second_dtw": 1.0503,
+   "margin": 0.4481
+  },
+  {
+   "compact": "firdaus",
+   "best_parent": "firdaus",
+   "best_dtw": 0.7164,
+   "second_parent": "arif",
+   "second_dtw": 1.1984,
+   "margin": 0.482
+  },
+  {
+   "compact": "sean",
+   "best_parent": "sean",
+   "best_dtw": 0.6938,
+   "second_parent": "firdaus",
+   "second_dtw": 1.2751,
+   "margin": 0.5814
+  }
+ ]
+}

@@ -1,0 +1,947 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Parent vs combined — audible A/B (14 Malay voices)</title>
+<style>
+:root{--ink:#1d2430;--mut:#5b6675;--line:#dce3ec;--bg:#f6f8fb;--card:#fff;--blue:#1b4f9c;--green:#1d6b42;--orange:#8a4a00}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:1120px;margin:2rem auto;padding:0 1rem;color:var(--ink);background:var(--bg);line-height:1.45}
+a{color:var(--blue)}
+h1{font-size:1.55rem;margin:0 0 .25rem} h2{font-size:1.15rem;margin:2rem 0 .4rem} h3{font-size:1rem;margin:1rem 0 .3rem}
+.sub{color:var(--mut);margin:.1rem 0 .8rem}
+.note{background:#fff7e6;border:1px solid #f0d48a;border-radius:9px;padding:.8rem 1rem;font-size:.88rem;margin:1rem 0}
+.note b{color:#6d4a00}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.chip{font-size:.78rem;background:#e8f0fe;color:#173f80;border-radius:99px;padding:.22rem .65rem}
+.chip.g{background:#e6f4ec;color:var(--green)} .chip.o{background:#fff1dc;color:var(--orange)}
+nav.toc{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0 1.2rem}
+nav.toc a{font-size:.78rem;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.2rem .6rem}
+details.voice{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:.7rem 0;box-shadow:0 1px 3px rgba(20,30,50,.04);overflow:hidden}
+details.voice>summary{cursor:pointer;padding:.75rem 1rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-weight:600;list-style:none}
+details.voice>summary::-webkit-details-marker{display:none}
+details.voice>summary:before{content:"▸";color:var(--mut);font-size:.85rem;transition:transform .15s}
+details.voice[open]>summary:before{transform:rotate(90deg)}
+details.voice .body{padding:.1rem 1rem 1rem}
+.badge{display:inline-block;font-size:.68rem;font-weight:600;padding:.1rem .45rem;border-radius:99px;margin-left:.25rem;vertical-align:middle}
+.badge.exact{background:#e6f4ec;color:var(--green)} .badge.near{background:#fff1dc;color:var(--orange)} .badge.diff{background:#fde8e8;color:#9b1c1c}
+.badge.kucing{background:#e8f0fe;color:var(--blue)} .badge.kecil{background:#fdf0e3;color:#7a4800}
+.meta{font-size:.8rem;color:var(--mut);font-weight:400;margin-left:.2rem}
+.pair{border-top:1px solid #eef2f7;padding:.6rem 0 .35rem}
+.ptext{font-size:.86rem;margin-bottom:.35rem} .ptext .tid{font-weight:700;color:var(--blue);margin-right:.35rem}
+.abgrid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;align-items:end}
+.side{min-width:0} .lab{font-size:.74rem;color:var(--mut);margin-bottom:.15rem}
+audio{width:100%;height:36px}
+.abbtn{grid-column:1 / -1;justify-self:start;background:#173f80;color:#fff;border:0;border-radius:7px;padding:.35rem .7rem;font-size:.8rem;cursor:pointer}
+.abbtn:hover{background:#0f2f61}
+.metrics{font-size:.75rem;color:var(--mut);margin-top:.35rem}
+.metrics b{font-weight:600;color:#3c4858}
+section.overview img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;padding:.3rem}
+.twoimg{display:grid;grid-template-columns:1fr;gap:.8rem}
+footer{font-size:.78rem;color:var(--mut);margin:2rem 0 1rem;border-top:1px solid var(--line);padding-top:.8rem}
+@media(max-width:700px){.abgrid{grid-template-columns:1fr}}
+</style></head><body>
+<h1>Parent vs combined — audible A/B</h1>
+<p class='sub'>Every voice on the same texts: <b>A = parent</b> (Suarify single-voice model) vs <b>B = combined</b> (this package's 14-voice ONNX). Both sides were rendered with <code>RandomNormalLike.seed=1234</code> pinned and a fresh session per pair, so the only difference is the model, not the random noise draw. The 8 bit-exact pairs are the same audio; the other 6 differ by ≤0.003 max absolute (≥59 dB below the signal RMS).</p>
+<div class='chips'><span class='chip g'>8 / 14 voices bit-exact (0)</span><span class='chip o'>5 Kucing: max diff 0.0003–0.0030 (≥59 dB below RMS)</span><span class='chip o'>Sean: max diff 0.000005 (−100 dB)</span><span class='chip'>ASR: 111 / 112 transcripts identical</span><span class='chip'>3 texts × 14 voices + 2 tone styles × 8 Kucing voices</span></div>
+<div class='note'><b>How to listen:</b> use the <b>▶ Play A → B</b> button in any row to hear the parent clip immediately followed by the combined clip; the two players also allow manual scrubbing and re-playing. All audio is 24 kHz mono, default settings (<code>speed=1.0</code>, <code>f0_scale=1.0</code>, <code>energy=1.0</code>) except the tone-preset section. If you render the models without pinning the seed, both draw independent noise and the waveforms differ randomly by ~0.1–0.4; that is stochasticity, not a merge difference — the ASR smoke test showed 56% transcript agreement unpinned vs 99.1% pinned. Bit-exact means sample-for-sample identical under the pinned seed.</div>
+<nav class='toc'><b style='font-size:.78rem;margin-right:.2rem'>Jump:</b><a href='#v-elena'>Elena</a><a href='#v-omar'>Omar</a><a href='#v-gary'>Gary</a><a href='#v-eda'>Eda</a><a href='#v-gita'>Gita</a><a href='#v-danial'>Danial</a><a href='#v-arif'>Arif</a><a href='#v-seri'>Seri</a><a href='#v-michael'>Michael</a><a href='#v-yati'>Yati</a><a href='#v-yati_v05'>Yati v0.5</a><a href='#v-nicole'>Nicole</a><a href='#v-firdaus'>Firdaus</a><a href='#v-sean'>Sean</a><a href='#expression'>Tone presets</a><a href='#allvoices'>All voices</a></nav>
+<section class='overview'><h2>Overview</h2>
+<p class='sub'>Difference magnitudes across all 14 base voices (left: max absolute waveform difference; right: difference RMS relative to the parent signal). The 8 green voices are bit-identical; the orange voices are Eda, Gita, Danial, Arif, Seri (float-ordering in their BERT attention export) and Sean (float64 phase/reverse-noise export).</p>
+<div class='twoimg'><img src='diff_summary.png' alt='Base-voice difference charts'><img src='expr_diff_summary.png' alt='Expression-export difference charts'></div></section>
+<section id='allvoices'><h2>All 14 voices in one clip (sentence T2)</h2>
+<p class='sub'>Voices in order: Elena, Omar, Gary, Eda, Gita, Danial, Arif, Seri, Michael, Yati, Yati v0.5, Nicole, Firdaus, Sean. Each voice is a fresh pinned session; the 14 clips are concatenated with 0.35 s gaps.</p>
+<div class='pair'><div class='abgrid'><div class='side'><div class='lab'>A · Parent models (14 concatenated)</div><audio id='allp' controls preload='none' src='all_voices_T2_parent.wav'></audio></div><div class='side'><div class='lab'>B · Combined model (14 concatenated)</div><audio id='allc' controls preload='none' src='all_voices_T2_combined.wav'></audio></div><button class='abbtn' onclick="playAB('allp','allc')">▶ Play A → B</button></div><div class='metrics'>The two clips contain the same 14 voices; 8 voices' segments are bit-identical, the other 6 differ at the ≤0.003 level described below.</div></div></section>
+<section><h2>Neutral voices — A/B by voice and text</h2>
+<details class='voice' id='v-elena' open><summary>Elena<span class='badge'>Kucing TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>female · female voice, calm and clear</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-elena-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseelenaT1parentwavbaseelenaT1combinedwav" controls preload="none" src="base/elena/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseelenaT1parentwavbaseelenaT1combinedwav" controls preload="none" src="base/elena/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseelenaT1parentwavbaseelenaT1combinedwav','b_baseelenaT1parentwavbaseelenaT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseelenaT2parentwavbaseelenaT2combinedwav" controls preload="none" src="base/elena/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseelenaT2parentwavbaseelenaT2combinedwav" controls preload="none" src="base/elena/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseelenaT2parentwavbaseelenaT2combinedwav','b_baseelenaT2parentwavbaseelenaT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseelenaT3parentwavbaseelenaT3combinedwav" controls preload="none" src="base/elena/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseelenaT3parentwavbaseelenaT3combinedwav" controls preload="none" src="base/elena/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseelenaT3parentwavbaseelenaT3combinedwav','b_baseelenaT3parentwavbaseelenaT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-omar' open><summary>Omar<span class='badge'>Kucing TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-omar-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseomarT1parentwavbaseomarT1combinedwav" controls preload="none" src="base/omar/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseomarT1parentwavbaseomarT1combinedwav" controls preload="none" src="base/omar/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseomarT1parentwavbaseomarT1combinedwav','b_baseomarT1parentwavbaseomarT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseomarT2parentwavbaseomarT2combinedwav" controls preload="none" src="base/omar/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseomarT2parentwavbaseomarT2combinedwav" controls preload="none" src="base/omar/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseomarT2parentwavbaseomarT2combinedwav','b_baseomarT2parentwavbaseomarT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseomarT3parentwavbaseomarT3combinedwav" controls preload="none" src="base/omar/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseomarT3parentwavbaseomarT3combinedwav" controls preload="none" src="base/omar/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseomarT3parentwavbaseomarT3combinedwav','b_baseomarT3parentwavbaseomarT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-gary' open><summary>Gary<span class='badge'>Kucing TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>androgynous · androgynous voice, light, unscaled text-side F0</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-gary-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegaryT1parentwavbasegaryT1combinedwav" controls preload="none" src="base/gary/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegaryT1parentwavbasegaryT1combinedwav" controls preload="none" src="base/gary/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegaryT1parentwavbasegaryT1combinedwav','b_basegaryT1parentwavbasegaryT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegaryT2parentwavbasegaryT2combinedwav" controls preload="none" src="base/gary/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegaryT2parentwavbasegaryT2combinedwav" controls preload="none" src="base/gary/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegaryT2parentwavbasegaryT2combinedwav','b_basegaryT2parentwavbasegaryT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegaryT3parentwavbasegaryT3combinedwav" controls preload="none" src="base/gary/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegaryT3parentwavbasegaryT3combinedwav" controls preload="none" src="base/gary/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegaryT3parentwavbasegaryT3combinedwav','b_basegaryT3parentwavbasegaryT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-eda' open><summary>Eda<span class='badge'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>female · soft female voice, warm and calm</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-eda-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.00098 (-63.1 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseedaT1parentwavbaseedaT1combinedwav" controls preload="none" src="base/eda/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseedaT1parentwavbaseedaT1combinedwav" controls preload="none" src="base/eda/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseedaT1parentwavbaseedaT1combinedwav','b_baseedaT1parentwavbaseedaT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000163 &nbsp;·&nbsp; <b>RMS diff</b> -75.1 dB &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseedaT2parentwavbaseedaT2combinedwav" controls preload="none" src="base/eda/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseedaT2parentwavbaseedaT2combinedwav" controls preload="none" src="base/eda/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseedaT2parentwavbaseedaT2combinedwav','b_baseedaT2parentwavbaseedaT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00098 &nbsp;·&nbsp; <b>RMS diff</b> -63.1 dB &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseedaT3parentwavbaseedaT3combinedwav" controls preload="none" src="base/eda/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseedaT3parentwavbaseedaT3combinedwav" controls preload="none" src="base/eda/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseedaT3parentwavbaseedaT3combinedwav','b_baseedaT3parentwavbaseedaT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000048 &nbsp;·&nbsp; <b>RMS diff</b> -80.9 dB &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-gita' open><summary>Gita<span class='badge'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>female · soft female voice, gentle and clear</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-gita-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.000453 (-67.8 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegitaT1parentwavbasegitaT1combinedwav" controls preload="none" src="base/gita/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegitaT1parentwavbasegitaT1combinedwav" controls preload="none" src="base/gita/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegitaT1parentwavbasegitaT1combinedwav','b_basegitaT1parentwavbasegitaT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000343 &nbsp;·&nbsp; <b>RMS diff</b> -72.2 dB &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegitaT2parentwavbasegitaT2combinedwav" controls preload="none" src="base/gita/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegitaT2parentwavbasegitaT2combinedwav" controls preload="none" src="base/gita/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegitaT2parentwavbasegitaT2combinedwav','b_basegitaT2parentwavbasegitaT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000453 &nbsp;·&nbsp; <b>RMS diff</b> -67.8 dB &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basegitaT3parentwavbasegitaT3combinedwav" controls preload="none" src="base/gita/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basegitaT3parentwavbasegitaT3combinedwav" controls preload="none" src="base/gita/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basegitaT3parentwavbasegitaT3combinedwav','b_basegitaT3parentwavbasegitaT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000157 &nbsp;·&nbsp; <b>RMS diff</b> -77.1 dB &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-danial' open><summary>Danial<span class='badge'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>male · male voice, natural male pitch</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-danial-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.00303 (-59.0 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basedanialT1parentwavbasedanialT1combinedwav" controls preload="none" src="base/danial/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basedanialT1parentwavbasedanialT1combinedwav" controls preload="none" src="base/danial/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basedanialT1parentwavbasedanialT1combinedwav','b_basedanialT1parentwavbasedanialT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000303 &nbsp;·&nbsp; <b>RMS diff</b> -73.3 dB &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basedanialT2parentwavbasedanialT2combinedwav" controls preload="none" src="base/danial/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basedanialT2parentwavbasedanialT2combinedwav" controls preload="none" src="base/danial/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basedanialT2parentwavbasedanialT2combinedwav','b_basedanialT2parentwavbasedanialT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00303 &nbsp;·&nbsp; <b>RMS diff</b> -59.0 dB &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basedanialT3parentwavbasedanialT3combinedwav" controls preload="none" src="base/danial/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basedanialT3parentwavbasedanialT3combinedwav" controls preload="none" src="base/danial/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basedanialT3parentwavbasedanialT3combinedwav','b_basedanialT3parentwavbasedanialT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000117 &nbsp;·&nbsp; <b>RMS diff</b> -80.1 dB &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-arif' open><summary>Arif<span class='badge'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-arif-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.000479 (-69.0 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basearifT1parentwavbasearifT1combinedwav" controls preload="none" src="base/arif/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basearifT1parentwavbasearifT1combinedwav" controls preload="none" src="base/arif/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basearifT1parentwavbasearifT1combinedwav','b_basearifT1parentwavbasearifT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000115 &nbsp;·&nbsp; <b>RMS diff</b> -80.1 dB &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basearifT2parentwavbasearifT2combinedwav" controls preload="none" src="base/arif/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basearifT2parentwavbasearifT2combinedwav" controls preload="none" src="base/arif/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basearifT2parentwavbasearifT2combinedwav','b_basearifT2parentwavbasearifT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000479 &nbsp;·&nbsp; <b>RMS diff</b> -69.0 dB &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basearifT3parentwavbasearifT3combinedwav" controls preload="none" src="base/arif/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basearifT3parentwavbasearifT3combinedwav" controls preload="none" src="base/arif/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basearifT3parentwavbasearifT3combinedwav','b_basearifT3parentwavbasearifT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000304 &nbsp;·&nbsp; <b>RMS diff</b> -73.3 dB &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-seri' open><summary>Seri<span class='badge'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>female · soft female voice, clear and bright (text-side F0 scaled x1.22)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kucing-tts-seri-0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.000338 (-63.9 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseriT1parentwavbaseseriT1combinedwav" controls preload="none" src="base/seri/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseriT1parentwavbaseseriT1combinedwav" controls preload="none" src="base/seri/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseriT1parentwavbaseseriT1combinedwav','b_baseseriT1parentwavbaseseriT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000246 &nbsp;·&nbsp; <b>RMS diff</b> -70.4 dB &nbsp;·&nbsp; <b>duration</b> 4.09 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseriT2parentwavbaseseriT2combinedwav" controls preload="none" src="base/seri/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseriT2parentwavbaseseriT2combinedwav" controls preload="none" src="base/seri/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseriT2parentwavbaseseriT2combinedwav','b_baseseriT2parentwavbaseseriT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000338 &nbsp;·&nbsp; <b>RMS diff</b> -63.9 dB &nbsp;·&nbsp; <b>duration</b> 3.92 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseriT3parentwavbaseseriT3combinedwav" controls preload="none" src="base/seri/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseriT3parentwavbaseseriT3combinedwav" controls preload="none" src="base/seri/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseriT3parentwavbaseseriT3combinedwav','b_baseseriT3parentwavbaseseriT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000299 &nbsp;·&nbsp; <b>RMS diff</b> -64.8 dB &nbsp;·&nbsp; <b>duration</b> 3.67 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-michael' open><summary>Michael<span class='badge kecil'>Kecil TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>male · male voice, bright and articulate (Kokoro am_michael-like)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-michael-v0.3.1</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basemichaelT1parentwavbasemichaelT1combinedwav" controls preload="none" src="base/michael/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basemichaelT1parentwavbasemichaelT1combinedwav" controls preload="none" src="base/michael/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basemichaelT1parentwavbasemichaelT1combinedwav','b_basemichaelT1parentwavbasemichaelT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.12 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basemichaelT2parentwavbasemichaelT2combinedwav" controls preload="none" src="base/michael/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basemichaelT2parentwavbasemichaelT2combinedwav" controls preload="none" src="base/michael/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basemichaelT2parentwavbasemichaelT2combinedwav','b_basemichaelT2parentwavbasemichaelT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.80 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basemichaelT3parentwavbasemichaelT3combinedwav" controls preload="none" src="base/michael/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basemichaelT3parentwavbasemichaelT3combinedwav" controls preload="none" src="base/michael/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basemichaelT3parentwavbasemichaelT3combinedwav','b_basemichaelT3parentwavbasemichaelT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.80 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-yati' open><summary>Yati<span class='badge kecil'>Kecil TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>female · female voice (v0.4.1 FIX-H export)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-yati-v0.4.1</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyatiT1parentwavbaseyatiT1combinedwav" controls preload="none" src="base/yati/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyatiT1parentwavbaseyatiT1combinedwav" controls preload="none" src="base/yati/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyatiT1parentwavbaseyatiT1combinedwav','b_baseyatiT1parentwavbaseyatiT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.34 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyatiT2parentwavbaseyatiT2combinedwav" controls preload="none" src="base/yati/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyatiT2parentwavbaseyatiT2combinedwav" controls preload="none" src="base/yati/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyatiT2parentwavbaseyatiT2combinedwav','b_baseyatiT2parentwavbaseyatiT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.90 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyatiT3parentwavbaseyatiT3combinedwav" controls preload="none" src="base/yati/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyatiT3parentwavbaseyatiT3combinedwav" controls preload="none" src="base/yati/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyatiT3parentwavbaseyatiT3combinedwav','b_baseyatiT3parentwavbaseyatiT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.83 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-yati_v05' open><summary>Yati v0.5<span class='badge kecil'>Kecil TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>female · female voice, adversarially fine-tuned decoder (v0.5.0)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-yati-v0.5.0</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyativ05T1parentwavbaseyativ05T1combinedwav" controls preload="none" src="base/yati_v05/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyativ05T1parentwavbaseyativ05T1combinedwav" controls preload="none" src="base/yati_v05/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyativ05T1parentwavbaseyativ05T1combinedwav','b_baseyativ05T1parentwavbaseyativ05T1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.22 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyativ05T2parentwavbaseyativ05T2combinedwav" controls preload="none" src="base/yati_v05/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyativ05T2parentwavbaseyativ05T2combinedwav" controls preload="none" src="base/yati_v05/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyativ05T2parentwavbaseyativ05T2combinedwav','b_baseyativ05T2parentwavbaseyativ05T2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.85 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseyativ05T3parentwavbaseyativ05T3combinedwav" controls preload="none" src="base/yati_v05/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseyativ05T3parentwavbaseyativ05T3combinedwav" controls preload="none" src="base/yati_v05/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseyativ05T3parentwavbaseyativ05T3combinedwav','b_baseyativ05T3parentwavbaseyativ05T3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.70 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-nicole' open><summary>Nicole<span class='badge kecil'>Kecil TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>female · female voice (Kokoro af_nicole reference), +25% baked volume</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-nicole-v0.2</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basenicoleT1parentwavbasenicoleT1combinedwav" controls preload="none" src="base/nicole/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basenicoleT1parentwavbasenicoleT1combinedwav" controls preload="none" src="base/nicole/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basenicoleT1parentwavbasenicoleT1combinedwav','b_basenicoleT1parentwavbasenicoleT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.00 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basenicoleT2parentwavbasenicoleT2combinedwav" controls preload="none" src="base/nicole/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basenicoleT2parentwavbasenicoleT2combinedwav" controls preload="none" src="base/nicole/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basenicoleT2parentwavbasenicoleT2combinedwav','b_basenicoleT2parentwavbasenicoleT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.03 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basenicoleT3parentwavbasenicoleT3combinedwav" controls preload="none" src="base/nicole/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basenicoleT3parentwavbasenicoleT3combinedwav" controls preload="none" src="base/nicole/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basenicoleT3parentwavbasenicoleT3combinedwav','b_basenicoleT3parentwavbasenicoleT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.55 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-firdaus' open><summary>Firdaus<span class='badge kecil'>Kecil TTS</span><span class='badge exact'>bit-exact</span><span class='meta'>male · male voice (early release; its own card calls it robotic)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-firdaus-v0.1</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0 (bit-exact)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basefirdausT1parentwavbasefirdausT1combinedwav" controls preload="none" src="base/firdaus/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basefirdausT1parentwavbasefirdausT1combinedwav" controls preload="none" src="base/firdaus/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basefirdausT1parentwavbasefirdausT1combinedwav','b_basefirdausT1parentwavbasefirdausT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 4.12 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basefirdausT2parentwavbasefirdausT2combinedwav" controls preload="none" src="base/firdaus/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basefirdausT2parentwavbasefirdausT2combinedwav" controls preload="none" src="base/firdaus/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basefirdausT2parentwavbasefirdausT2combinedwav','b_basefirdausT2parentwavbasefirdausT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.62 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_basefirdausT3parentwavbasefirdausT3combinedwav" controls preload="none" src="base/firdaus/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_basefirdausT3parentwavbasefirdausT3combinedwav" controls preload="none" src="base/firdaus/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_basefirdausT3parentwavbasefirdausT3combinedwav','b_basefirdausT3parentwavbasefirdausT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge exact'>bit-exact</span> <b>max |A−B|</b> 0 (bit-exact) &nbsp;·&nbsp; <b>RMS diff</b> −∞ dB (identical) &nbsp;·&nbsp; <b>duration</b> 3.55 s </div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='v-sean' open><summary>Sean<span class='badge kecil'>Kecil TTS</span><span class='badge near'>near-identical</span><span class='meta'>male · male voice (trained on the owner&#x27;s approved own voice)</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>A = parent <code>Suarify/kecil-tts-sean-v0.1</code> · B = combined 14-voice model · worst across the 3 texts: max |A−B| 0.000005 (-100.3 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T1</span>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseanT1parentwavbaseseanT1combinedwav" controls preload="none" src="base/sean/T1_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseanT1parentwavbaseseanT1combinedwav" controls preload="none" src="base/sean/T1_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseanT1parentwavbaseseanT1combinedwav','b_baseseanT1parentwavbaseseanT1combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000005 &nbsp;·&nbsp; <b>RMS diff</b> -100.3 dB &nbsp;·&nbsp; <b>duration</b> 3.77 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T2</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseanT2parentwavbaseseanT2combinedwav" controls preload="none" src="base/sean/T2_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseanT2parentwavbaseseanT2combinedwav" controls preload="none" src="base/sean/T2_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseanT2parentwavbaseseanT2combinedwav','b_baseseanT2parentwavbaseseanT2combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000005 &nbsp;·&nbsp; <b>RMS diff</b> -102.0 dB &nbsp;·&nbsp; <b>duration</b> 3.50 s </div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>T3</span>Kontrak sewa perlu ditandatangani sebelum hari Jumaat.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent (Suarify base)</div>
+      <audio id="a_baseseanT3parentwavbaseseanT3combinedwav" controls preload="none" src="base/sean/T3_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined (14-voice model)</div>
+      <audio id="b_baseseanT3parentwavbaseseanT3combinedwav" controls preload="none" src="base/sean/T3_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_baseseanT3parentwavbaseseanT3combinedwav','b_baseseanT3parentwavbaseseanT3combinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000005 &nbsp;·&nbsp; <b>RMS diff</b> -102.5 dB &nbsp;·&nbsp; <b>duration</b> 3.70 s </div>
+</div>
+</div>
+</div></details>
+</section>
+<section id='expression'><h2>Tone presets — parent expression export vs combined + preset</h2>
+<p class='sub'>Kucing expression exports were released as separate ONNX files (same trained weights + <code>f0_scale</code>/<code>energy</code> inputs + output gain 2.0). Here A is <code>Suarify/kucing-tts-&lt;voice&gt;-expression-0.2</code> with the Space preset, and B is the combined model with the same preset and its energy adjusted so the absolute gain matches (2 × preset energy ÷ base gain). Text: T2 (“Hari ini cuaca sangat panas, jadi kita pergi ke pantai.”). Differences are 0.5–17 × 10⁻⁴ max abs (0.00005–0.0017; worst-per-voice 0.00027–0.00173), i.e. ≥60.6 dB below the parent RMS.</p>
+<details class='voice' id='e-elena' open><summary>Elena tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-elena-expression-0.2</code> · worst max |A−B| 0.000331 (-64.4 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressionelenagembiraparentwavexpressionelenagembiracombinedwav" controls preload="none" src="expression/elena/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressionelenagembiraparentwavexpressionelenagembiracombinedwav" controls preload="none" src="expression/elena/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionelenagembiraparentwavexpressionelenagembiracombinedwav','b_expressionelenagembiraparentwavexpressionelenagembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000331 &nbsp;·&nbsp; <b>RMS diff</b> -64.4 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 2.36), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressionelenasedihparentwavexpressionelenasedihcombinedwav" controls preload="none" src="expression/elena/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressionelenasedihparentwavexpressionelenasedihcombinedwav" controls preload="none" src="expression/elena/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionelenasedihparentwavexpressionelenasedihcombinedwav','b_expressionelenasedihparentwavexpressionelenasedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000082 &nbsp;·&nbsp; <b>RMS diff</b> -78.0 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 1.44), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-omar' open><summary>Omar tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-omar-expression-0.2</code> · worst max |A−B| 0.00070 (-65.6 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressionomargembiraparentwavexpressionomargembiracombinedwav" controls preload="none" src="expression/omar/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressionomargembiraparentwavexpressionomargembiracombinedwav" controls preload="none" src="expression/omar/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionomargembiraparentwavexpressionomargembiracombinedwav','b_expressionomargembiraparentwavexpressionomargembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000143 &nbsp;·&nbsp; <b>RMS diff</b> -81.4 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 2.36), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressionomarsedihparentwavexpressionomarsedihcombinedwav" controls preload="none" src="expression/omar/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressionomarsedihparentwavexpressionomarsedihcombinedwav" controls preload="none" src="expression/omar/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionomarsedihparentwavexpressionomarsedihcombinedwav','b_expressionomarsedihparentwavexpressionomarsedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00070 &nbsp;·&nbsp; <b>RMS diff</b> -65.6 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 1.44), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-gary' open><summary>Gary tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-gary-expression-0.2</code> · worst max |A−B| 0.00077 (-63.8 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressiongarygembiraparentwavexpressiongarygembiracombinedwav" controls preload="none" src="expression/gary/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressiongarygembiraparentwavexpressiongarygembiracombinedwav" controls preload="none" src="expression/gary/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiongarygembiraparentwavexpressiongarygembiracombinedwav','b_expressiongarygembiraparentwavexpressiongarygembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00077 &nbsp;·&nbsp; <b>RMS diff</b> -63.8 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 2.36), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressiongarysedihparentwavexpressiongarysedihcombinedwav" controls preload="none" src="expression/gary/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressiongarysedihparentwavexpressiongarysedihcombinedwav" controls preload="none" src="expression/gary/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiongarysedihparentwavexpressiongarysedihcombinedwav','b_expressiongarysedihparentwavexpressiongarysedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000071 &nbsp;·&nbsp; <b>RMS diff</b> -80.2 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 1.44), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-eda' open><summary>Eda tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-eda-expression-0.2</code> · worst max |A−B| 0.00053 (-63.7 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressionedagembiraparentwavexpressionedagembiracombinedwav" controls preload="none" src="expression/eda/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressionedagembiraparentwavexpressionedagembiracombinedwav" controls preload="none" src="expression/eda/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionedagembiraparentwavexpressionedagembiracombinedwav','b_expressionedagembiraparentwavexpressionedagembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00053 &nbsp;·&nbsp; <b>RMS diff</b> -63.7 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 1.18), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressionedasedihparentwavexpressionedasedihcombinedwav" controls preload="none" src="expression/eda/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressionedasedihparentwavexpressionedasedihcombinedwav" controls preload="none" src="expression/eda/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionedasedihparentwavexpressionedasedihcombinedwav','b_expressionedasedihparentwavexpressionedasedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000048 &nbsp;·&nbsp; <b>RMS diff</b> -80.7 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 0.72), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-gita' open><summary>Gita tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-gita-expression-0.2</code> · worst max |A−B| 0.00088 (-60.8 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressiongitagembiraparentwavexpressiongitagembiracombinedwav" controls preload="none" src="expression/gita/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressiongitagembiraparentwavexpressiongitagembiracombinedwav" controls preload="none" src="expression/gita/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiongitagembiraparentwavexpressiongitagembiracombinedwav','b_expressiongitagembiraparentwavexpressiongitagembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00088 &nbsp;·&nbsp; <b>RMS diff</b> -60.8 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 1.18), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressiongitasedihparentwavexpressiongitasedihcombinedwav" controls preload="none" src="expression/gita/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressiongitasedihparentwavexpressiongitasedihcombinedwav" controls preload="none" src="expression/gita/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiongitasedihparentwavexpressiongitasedihcombinedwav','b_expressiongitasedihparentwavexpressiongitasedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000175 &nbsp;·&nbsp; <b>RMS diff</b> -76.8 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 0.72), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-danial' open><summary>Danial tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-danial-expression-0.2</code> · worst max |A−B| 0.00173 (-60.6 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressiondanialgembiraparentwavexpressiondanialgembiracombinedwav" controls preload="none" src="expression/danial/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressiondanialgembiraparentwavexpressiondanialgembiracombinedwav" controls preload="none" src="expression/danial/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiondanialgembiraparentwavexpressiondanialgembiracombinedwav','b_expressiondanialgembiraparentwavexpressiondanialgembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.00173 &nbsp;·&nbsp; <b>RMS diff</b> -60.6 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 1.18), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressiondanialsedihparentwavexpressiondanialsedihcombinedwav" controls preload="none" src="expression/danial/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressiondanialsedihparentwavexpressiondanialsedihcombinedwav" controls preload="none" src="expression/danial/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressiondanialsedihparentwavexpressiondanialsedihcombinedwav','b_expressiondanialsedihparentwavexpressiondanialsedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000160 &nbsp;·&nbsp; <b>RMS diff</b> -79.4 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 0.72), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-arif' open><summary>Arif tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-arif-expression-0.2</code> · worst max |A−B| 0.000457 (-67.8 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressionarifgembiraparentwavexpressionarifgembiracombinedwav" controls preload="none" src="expression/arif/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressionarifgembiraparentwavexpressionarifgembiracombinedwav" controls preload="none" src="expression/arif/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionarifgembiraparentwavexpressionarifgembiracombinedwav','b_expressionarifgembiraparentwavexpressionarifgembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000111 &nbsp;·&nbsp; <b>RMS diff</b> -81.5 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 1.18), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressionarifsedihparentwavexpressionarifsedihcombinedwav" controls preload="none" src="expression/arif/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressionarifsedihparentwavexpressionarifsedihcombinedwav" controls preload="none" src="expression/arif/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionarifsedihparentwavexpressionarifsedihcombinedwav','b_expressionarifsedihparentwavexpressionarifsedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000457 &nbsp;·&nbsp; <b>RMS diff</b> -67.8 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 0.72), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+<details class='voice' id='e-seri' open><summary>Seri tone presets<span class='badge kucing'>Kucing TTS</span><span class='badge near'>near-identical</span><span class='meta'>A = expression export · B = combined + preset</span></summary><div class='body'>
+<p class='meta' style='margin:.2rem 0 .5rem'>parent <code>Suarify/kucing-tts-seri-expression-0.2</code> · worst max |A−B| 0.000268 (-66.7 dB)</p>
+<div class='pair'>
+<div class='ptext'><span class='tid'>gembira</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (gembira)</div>
+      <audio id="a_expressionserigembiraparentwavexpressionserigembiracombinedwav" controls preload="none" src="expression/seri/gembira_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + gembira</div>
+      <audio id="b_expressionserigembiraparentwavexpressionserigembiracombinedwav" controls preload="none" src="expression/seri/gembira_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionserigembiraparentwavexpressionserigembiracombinedwav','b_expressionserigembiraparentwavexpressionserigembiracombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000268 &nbsp;·&nbsp; <b>RMS diff</b> -66.7 dB &nbsp;·&nbsp; <b>duration</b> 3.83 s  &nbsp;·&nbsp; preset f0 ×1.16, energy 1.18 (B uses 1.18), rate ×1.07</div>
+</div>
+</div>
+<div class='pair'>
+<div class='ptext'><span class='tid'>sedih</span>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</div>
+
+<div class="pair">
+  <div class="abgrid">
+    <div class="side"><div class="lab">A · Parent expression (sedih)</div>
+      <audio id="a_expressionserisedihparentwavexpressionserisedihcombinedwav" controls preload="none" src="expression/seri/sedih_parent.wav"></audio></div>
+    <div class="side"><div class="lab">B · Combined + sedih</div>
+      <audio id="b_expressionserisedihparentwavexpressionserisedihcombinedwav" controls preload="none" src="expression/seri/sedih_combined.wav"></audio></div>
+    <button class="abbtn" onclick="playAB('a_expressionserisedihparentwavexpressionserisedihcombinedwav','b_expressionserisedihparentwavexpressionserisedihcombinedwav')">▶ Play A → B</button>
+  </div>
+  <div class="metrics"><span class='badge near'>near-identical</span> <b>max |A−B|</b> 0.000046 &nbsp;·&nbsp; <b>RMS diff</b> -83.5 dB &nbsp;·&nbsp; <b>duration</b> 4.25 s  &nbsp;·&nbsp; preset f0 ×0.8, energy 0.72 (B uses 0.72), rate ×0.9</div>
+</div>
+</div>
+</div></details>
+</section>
+<footer>Synthetic speech — please disclose to listeners. Parent models: Suarify Kucing TTS / Kecil TTS; see <a href='../../NOTICE'>NOTICE</a> and <a href='../../licenses/'>licenses/</a>. Full model documentation: <a href='../../README.md'>README.md</a> · fidelity data: <a href='../../bench/validation.json'>bench/validation.json</a> · ASR: <a href='../../bench/whisper_results.json'>bench/whisper_results.json</a> · listening page: <a href='../index.html'>samples/index.html</a>.</footer>
+<script>
+function playAB(aId,bId){
+  const a=document.getElementById(aId), b=document.getElementById(bId);
+  document.querySelectorAll('audio').forEach(x=>{ if(x!==a && x!==b) x.pause(); });
+  a.pause(); b.pause(); a.currentTime=0; b.currentTime=0;
+  a.onended=()=>{ b.currentTime=0; b.play(); };
+  a.play();
+}
+document.addEventListener('play', e=>{
+  document.querySelectorAll('audio').forEach(a=>{ if(a!==e.target) a.pause(); });
+}, true);
+</script></body></html>

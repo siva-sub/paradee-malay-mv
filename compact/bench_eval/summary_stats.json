@@ -1,0 +1,254 @@
+{
+ "overall": {
+  "n": 336,
+  "parent_mean": 0.15095357142857146,
+  "parent_median": 0.0566,
+  "parent_capped": 0.08225327380952382,
+  "compact_mean": 0.049738095238095234,
+  "compact_median": 0.0208,
+  "compact_capped": 0.049738095238095234
+ },
+ "E": {
+  "n": 112,
+  "parent_mean": 0.05998303571428571,
+  "parent_median": 0.0222,
+  "parent_capped": 0.05998303571428571,
+  "compact_mean": 0.03694464285714286,
+  "compact_median": 0.0208,
+  "compact_capped": 0.03694464285714286
+ },
+ "H": {
+  "n": 224,
+  "parent_mean": 0.1964388392857143,
+  "parent_median": 0.062,
+  "parent_capped": 0.09338839285714286,
+  "compact_mean": 0.05613482142857144,
+  "compact_median": 0.0259,
+  "compact_capped": 0.05613482142857144
+ },
+ "utmos": {
+  "parent": 2.241,
+  "compact": 2.318
+ },
+ "per_voice": {
+  "elena": {
+   "cer_parent_mean": 0.07634166666666665,
+   "cer_parent_median": 0.0623,
+   "cer_compact_mean": 0.0508375,
+   "cer_compact_median": 0.02335,
+   "utmos_parent": 2.604,
+   "utmos_compact": 2.626,
+   "dtw_l1": 0.5703,
+   "dur_ratio": 0.991,
+   "rms_ratio": 1.005,
+   "f0_parent_hz": 197.7,
+   "f0_compact_hz": 195.9
+  },
+  "omar": {
+   "cer_parent_mean": 0.1119,
+   "cer_parent_median": 0.11515,
+   "cer_compact_mean": 0.05501666666666666,
+   "cer_compact_median": 0.0215,
+   "utmos_parent": 2.718,
+   "utmos_compact": 2.726,
+   "dtw_l1": 0.5996,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.004,
+   "f0_parent_hz": 96.8,
+   "f0_compact_hz": 100.3
+  },
+  "gary": {
+   "cer_parent_mean": 1.1347208333333334,
+   "cer_parent_median": 0.12564999999999998,
+   "cer_compact_mean": 0.07565000000000001,
+   "cer_compact_median": 0.06459999999999999,
+   "utmos_parent": 1.958,
+   "utmos_compact": 2.163,
+   "dtw_l1": 0.764,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.004,
+   "f0_parent_hz": 194.6,
+   "f0_compact_hz": 195.9
+  },
+  "eda": {
+   "cer_parent_mean": 0.08886666666666666,
+   "cer_parent_median": 0.06345,
+   "cer_compact_mean": 0.04959583333333333,
+   "cer_compact_median": 0.0,
+   "utmos_parent": 2.533,
+   "utmos_compact": 2.675,
+   "dtw_l1": 0.7187,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.005,
+   "f0_parent_hz": 197.4,
+   "f0_compact_hz": 193.9
+  },
+  "gita": {
+   "cer_parent_mean": 0.102175,
+   "cer_parent_median": 0.1029,
+   "cer_compact_mean": 0.058862500000000005,
+   "cer_compact_median": 0.037250000000000005,
+   "utmos_parent": 2.488,
+   "utmos_compact": 2.762,
+   "dtw_l1": 0.8444,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 197.0,
+   "f0_compact_hz": 195.0
+  },
+  "danial": {
+   "cer_parent_mean": 0.06823333333333334,
+   "cer_parent_median": 0.0697,
+   "cer_compact_mean": 0.0519375,
+   "cer_compact_median": 0.01965,
+   "utmos_parent": 2.534,
+   "utmos_compact": 2.673,
+   "dtw_l1": 0.8479,
+   "dur_ratio": 0.989,
+   "rms_ratio": 1.006,
+   "f0_parent_hz": 195.8,
+   "f0_compact_hz": 194.0
+  },
+  "arif": {
+   "cer_parent_mean": 0.07407916666666665,
+   "cer_parent_median": 0.0833,
+   "cer_compact_mean": 0.04767916666666666,
+   "cer_compact_median": 0.01805,
+   "utmos_parent": 2.591,
+   "utmos_compact": 2.736,
+   "dtw_l1": 0.586,
+   "dur_ratio": 0.989,
+   "rms_ratio": 1.006,
+   "f0_parent_hz": 98.2,
+   "f0_compact_hz": 100.3
+  },
+  "seri": {
+   "cer_parent_mean": 0.08502916666666667,
+   "cer_parent_median": 0.06515,
+   "cer_compact_mean": 0.05179166666666667,
+   "cer_compact_median": 0.040400000000000005,
+   "utmos_parent": 2.253,
+   "utmos_compact": 2.403,
+   "dtw_l1": 0.8387,
+   "dur_ratio": 0.991,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 238.3,
+   "f0_compact_hz": 235.2
+  },
+  "michael": {
+   "cer_parent_mean": 0.07145833333333333,
+   "cer_parent_median": 0.03315,
+   "cer_compact_mean": 0.048454166666666666,
+   "cer_compact_median": 0.0158,
+   "utmos_parent": 1.897,
+   "utmos_compact": 1.498,
+   "dtw_l1": 0.7639,
+   "dur_ratio": 0.985,
+   "rms_ratio": 1.015,
+   "f0_parent_hz": 124.5,
+   "f0_compact_hz": 119.5
+  },
+  "yati": {
+   "cer_parent_mean": 0.06290833333333333,
+   "cer_parent_median": 0.0393,
+   "cer_compact_mean": 0.045512500000000004,
+   "cer_compact_median": 0.0104,
+   "utmos_parent": 2.244,
+   "utmos_compact": 2.323,
+   "dtw_l1": 0.7039,
+   "dur_ratio": 0.981,
+   "rms_ratio": 1.013,
+   "f0_parent_hz": 196.3,
+   "f0_compact_hz": 193.5
+  },
+  "yati_v05": {
+   "cer_parent_mean": 0.07944999999999999,
+   "cer_parent_median": 0.055,
+   "cer_compact_mean": 0.05216666666666666,
+   "cer_compact_median": 0.037599999999999995,
+   "utmos_parent": 2.292,
+   "utmos_compact": 2.43,
+   "dtw_l1": 0.6945,
+   "dur_ratio": 0.988,
+   "rms_ratio": 1.01,
+   "f0_parent_hz": 195.9,
+   "f0_compact_hz": 196.7
+  },
+  "nicole": {
+   "cer_parent_mean": 0.052925,
+   "cer_parent_median": 0.042899999999999994,
+   "cer_compact_mean": 0.02892916666666667,
+   "cer_compact_median": 0.0077,
+   "utmos_parent": 1.977,
+   "utmos_compact": 1.958,
+   "dtw_l1": 0.6019,
+   "dur_ratio": 0.981,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 170.5,
+   "f0_compact_hz": 173.1
+  },
+  "firdaus": {
+   "cer_parent_mean": 0.06315833333333333,
+   "cer_parent_median": 0.03465,
+   "cer_compact_mean": 0.051274999999999994,
+   "cer_compact_median": 0.03275,
+   "utmos_parent": 1.855,
+   "utmos_compact": 2.155,
+   "dtw_l1": 0.6813,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 116.6,
+   "f0_compact_hz": 113.9
+  },
+  "sean": {
+   "cer_parent_mean": 0.042104166666666665,
+   "cer_parent_median": 0.00625,
+   "cer_compact_mean": 0.028625,
+   "cer_compact_median": 0.0,
+   "utmos_parent": 1.431,
+   "utmos_compact": 1.327,
+   "dtw_l1": 0.6971,
+   "dur_ratio": 0.993,
+   "rms_ratio": 1.012,
+   "f0_parent_hz": 145.7,
+   "f0_compact_hz": 139.4
+  }
+ },
+ "voice_id": {
+  "correct": 14,
+  "total": 14,
+  "mean_margin": 0.325
+ },
+ "speed": {
+  "compact_1th": {
+   "x_realtime": 27.12,
+   "seconds_per_clip": 0.256,
+   "clip_seconds": 6.95
+  },
+  "compact_4th": {
+   "x_realtime": 53.57,
+   "seconds_per_clip": 0.13,
+   "clip_seconds": 6.95
+  },
+  "merged_1th": {
+   "x_realtime": 12.44,
+   "seconds_per_clip": 0.576,
+   "clip_seconds": 7.17
+  },
+  "merged_4th": {
+   "x_realtime": 18.38,
+   "seconds_per_clip": 0.39,
+   "clip_seconds": 7.17
+  },
+  "parent_elena_1th": {
+   "x_realtime": 25.63,
+   "seconds_per_clip": 0.28,
+   "clip_seconds": 7.17
+  },
+  "parent_elena_4th": {
+   "x_realtime": 46.21,
+   "seconds_per_clip": 0.155,
+   "clip_seconds": 7.17
+  }
+ }
+}

@@ -1,0 +1,3563 @@
+{
+ "texts": [
+  {
+   "id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak."
+  },
+  {
+   "id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai."
+  },
+  {
+   "id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?"
+  },
+  {
+   "id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya."
+  },
+  {
+   "id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini."
+  },
+  {
+   "id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang."
+  },
+  {
+   "id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat."
+  },
+  {
+   "id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%."
+  },
+  {
+   "id": "H0",
+   "text": "Hati-hati mandi di sungai."
+  },
+  {
+   "id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!"
+  },
+  {
+   "id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini."
+  },
+  {
+   "id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya."
+  },
+  {
+   "id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu."
+  },
+  {
+   "id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini."
+  },
+  {
+   "id": "H6",
+   "text": "Mereka berjalan berdampingan."
+  },
+  {
+   "id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin."
+  },
+  {
+   "id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api."
+  },
+  {
+   "id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh."
+  },
+  {
+   "id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B."
+  },
+  {
+   "id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil."
+  },
+  {
+   "id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu."
+  },
+  {
+   "id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar."
+  },
+  {
+   "id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan."
+  },
+  {
+   "id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah."
+  }
+ ],
+ "pairs": [
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/elena_E0.wav",
+   "compact": "compact/elena_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.045
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/elena_E1.wav",
+   "compact": "compact/elena_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/elena_E2.wav",
+   "compact": "compact/elena_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/elena_E3.wav",
+   "compact": "compact/elena_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/elena_E4.wav",
+   "compact": "compact/elena_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/elena_E5.wav",
+   "compact": "compact/elena_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/elena_E6.wav",
+   "compact": "compact/elena_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.475
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/elena_E7.wav",
+   "compact": "compact/elena_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.845
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/elena_H0.wav",
+   "compact": "compact/elena_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/elena_H1.wav",
+   "compact": "compact/elena_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/elena_H2.wav",
+   "compact": "compact/elena_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/elena_H3.wav",
+   "compact": "compact/elena_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/elena_H4.wav",
+   "compact": "compact/elena_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/elena_H5.wav",
+   "compact": "compact/elena_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/elena_H6.wav",
+   "compact": "compact/elena_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.05
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/elena_H7.wav",
+   "compact": "compact/elena_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/elena_H8.wav",
+   "compact": "compact/elena_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/elena_H9.wav",
+   "compact": "compact/elena_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/elena_H10.wav",
+   "compact": "compact/elena_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/elena_H11.wav",
+   "compact": "compact/elena_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/elena_H12.wav",
+   "compact": "compact/elena_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/elena_H13.wav",
+   "compact": "compact/elena_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.375
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/elena_H14.wav",
+   "compact": "compact/elena_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "elena",
+   "voice_index": 0,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/elena_H15.wav",
+   "compact": "compact/elena_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.0
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/omar_E0.wav",
+   "compact": "compact/omar_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.095
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/omar_E1.wav",
+   "compact": "compact/omar_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.95
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/omar_E2.wav",
+   "compact": "compact/omar_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/omar_E3.wav",
+   "compact": "compact/omar_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/omar_E4.wav",
+   "compact": "compact/omar_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/omar_E5.wav",
+   "compact": "compact/omar_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/omar_E6.wav",
+   "compact": "compact/omar_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.475
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/omar_E7.wav",
+   "compact": "compact/omar_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.845
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/omar_H0.wav",
+   "compact": "compact/omar_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/omar_H1.wav",
+   "compact": "compact/omar_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.6
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/omar_H2.wav",
+   "compact": "compact/omar_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/omar_H3.wav",
+   "compact": "compact/omar_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 2.975
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/omar_H4.wav",
+   "compact": "compact/omar_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/omar_H5.wav",
+   "compact": "compact/omar_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/omar_H6.wav",
+   "compact": "compact/omar_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.075
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/omar_H7.wav",
+   "compact": "compact/omar_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/omar_H8.wav",
+   "compact": "compact/omar_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/omar_H9.wav",
+   "compact": "compact/omar_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.1
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/omar_H10.wav",
+   "compact": "compact/omar_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/omar_H11.wav",
+   "compact": "compact/omar_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/omar_H12.wav",
+   "compact": "compact/omar_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.075
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/omar_H13.wav",
+   "compact": "compact/omar_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.325
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/omar_H14.wav",
+   "compact": "compact/omar_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "omar",
+   "voice_index": 1,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/omar_H15.wav",
+   "compact": "compact/omar_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.025
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/gary_E0.wav",
+   "compact": "compact/gary_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.02
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/gary_E1.wav",
+   "compact": "compact/gary_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/gary_E2.wav",
+   "compact": "compact/gary_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.875
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/gary_E3.wav",
+   "compact": "compact/gary_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/gary_E4.wav",
+   "compact": "compact/gary_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/gary_E5.wav",
+   "compact": "compact/gary_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/gary_E6.wav",
+   "compact": "compact/gary_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.45
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/gary_E7.wav",
+   "compact": "compact/gary_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.87
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/gary_H0.wav",
+   "compact": "compact/gary_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/gary_H1.wav",
+   "compact": "compact/gary_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.6
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/gary_H2.wav",
+   "compact": "compact/gary_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/gary_H3.wav",
+   "compact": "compact/gary_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/gary_H4.wav",
+   "compact": "compact/gary_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/gary_H5.wav",
+   "compact": "compact/gary_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/gary_H6.wav",
+   "compact": "compact/gary_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.05
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/gary_H7.wav",
+   "compact": "compact/gary_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/gary_H8.wav",
+   "compact": "compact/gary_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/gary_H9.wav",
+   "compact": "compact/gary_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/gary_H10.wav",
+   "compact": "compact/gary_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/gary_H11.wav",
+   "compact": "compact/gary_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/gary_H12.wav",
+   "compact": "compact/gary_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/gary_H13.wav",
+   "compact": "compact/gary_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.375
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/gary_H14.wav",
+   "compact": "compact/gary_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "gary",
+   "voice_index": 2,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/gary_H15.wav",
+   "compact": "compact/gary_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.025
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/eda_E0.wav",
+   "compact": "compact/eda_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.02
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/eda_E1.wav",
+   "compact": "compact/eda_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/eda_E2.wav",
+   "compact": "compact/eda_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/eda_E3.wav",
+   "compact": "compact/eda_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/eda_E4.wav",
+   "compact": "compact/eda_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/eda_E5.wav",
+   "compact": "compact/eda_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/eda_E6.wav",
+   "compact": "compact/eda_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.45
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/eda_E7.wav",
+   "compact": "compact/eda_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.895
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/eda_H0.wav",
+   "compact": "compact/eda_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/eda_H1.wav",
+   "compact": "compact/eda_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/eda_H2.wav",
+   "compact": "compact/eda_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/eda_H3.wav",
+   "compact": "compact/eda_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 2.975
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/eda_H4.wav",
+   "compact": "compact/eda_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/eda_H5.wav",
+   "compact": "compact/eda_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.425
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/eda_H6.wav",
+   "compact": "compact/eda_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.075
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/eda_H7.wav",
+   "compact": "compact/eda_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/eda_H8.wav",
+   "compact": "compact/eda_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/eda_H9.wav",
+   "compact": "compact/eda_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/eda_H10.wav",
+   "compact": "compact/eda_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/eda_H11.wav",
+   "compact": "compact/eda_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/eda_H12.wav",
+   "compact": "compact/eda_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/eda_H13.wav",
+   "compact": "compact/eda_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.375
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/eda_H14.wav",
+   "compact": "compact/eda_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "eda",
+   "voice_index": 3,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/eda_H15.wav",
+   "compact": "compact/eda_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.025
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/gita_E0.wav",
+   "compact": "compact/gita_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.045
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/gita_E1.wav",
+   "compact": "compact/gita_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/gita_E2.wav",
+   "compact": "compact/gita_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.875
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/gita_E3.wav",
+   "compact": "compact/gita_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/gita_E4.wav",
+   "compact": "compact/gita_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/gita_E5.wav",
+   "compact": "compact/gita_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/gita_E6.wav",
+   "compact": "compact/gita_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.475
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/gita_E7.wav",
+   "compact": "compact/gita_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.845
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/gita_H0.wav",
+   "compact": "compact/gita_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/gita_H1.wav",
+   "compact": "compact/gita_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/gita_H2.wav",
+   "compact": "compact/gita_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/gita_H3.wav",
+   "compact": "compact/gita_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/gita_H4.wav",
+   "compact": "compact/gita_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/gita_H5.wav",
+   "compact": "compact/gita_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/gita_H6.wav",
+   "compact": "compact/gita_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.05
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/gita_H7.wav",
+   "compact": "compact/gita_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/gita_H8.wav",
+   "compact": "compact/gita_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/gita_H9.wav",
+   "compact": "compact/gita_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/gita_H10.wav",
+   "compact": "compact/gita_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/gita_H11.wav",
+   "compact": "compact/gita_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/gita_H12.wav",
+   "compact": "compact/gita_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/gita_H13.wav",
+   "compact": "compact/gita_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.35
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/gita_H14.wav",
+   "compact": "compact/gita_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "gita",
+   "voice_index": 4,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/gita_H15.wav",
+   "compact": "compact/gita_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.0
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/danial_E0.wav",
+   "compact": "compact/danial_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.02
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/danial_E1.wav",
+   "compact": "compact/danial_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/danial_E2.wav",
+   "compact": "compact/danial_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/danial_E3.wav",
+   "compact": "compact/danial_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/danial_E4.wav",
+   "compact": "compact/danial_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/danial_E5.wav",
+   "compact": "compact/danial_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/danial_E6.wav",
+   "compact": "compact/danial_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.475
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/danial_E7.wav",
+   "compact": "compact/danial_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.845
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/danial_H0.wav",
+   "compact": "compact/danial_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/danial_H1.wav",
+   "compact": "compact/danial_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/danial_H2.wav",
+   "compact": "compact/danial_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/danial_H3.wav",
+   "compact": "compact/danial_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 2.975
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/danial_H4.wav",
+   "compact": "compact/danial_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/danial_H5.wav",
+   "compact": "compact/danial_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/danial_H6.wav",
+   "compact": "compact/danial_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.05
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/danial_H7.wav",
+   "compact": "compact/danial_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/danial_H8.wav",
+   "compact": "compact/danial_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/danial_H9.wav",
+   "compact": "compact/danial_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/danial_H10.wav",
+   "compact": "compact/danial_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/danial_H11.wav",
+   "compact": "compact/danial_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/danial_H12.wav",
+   "compact": "compact/danial_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/danial_H13.wav",
+   "compact": "compact/danial_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.325
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/danial_H14.wav",
+   "compact": "compact/danial_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "danial",
+   "voice_index": 5,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/danial_H15.wav",
+   "compact": "compact/danial_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.0
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/arif_E0.wav",
+   "compact": "compact/arif_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.07
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/arif_E1.wav",
+   "compact": "compact/arif_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.95
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/arif_E2.wav",
+   "compact": "compact/arif_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/arif_E3.wav",
+   "compact": "compact/arif_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/arif_E4.wav",
+   "compact": "compact/arif_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/arif_E5.wav",
+   "compact": "compact/arif_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/arif_E6.wav",
+   "compact": "compact/arif_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.45
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/arif_E7.wav",
+   "compact": "compact/arif_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.845
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/arif_H0.wav",
+   "compact": "compact/arif_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/arif_H1.wav",
+   "compact": "compact/arif_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/arif_H2.wav",
+   "compact": "compact/arif_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/arif_H3.wav",
+   "compact": "compact/arif_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 2.975
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/arif_H4.wav",
+   "compact": "compact/arif_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/arif_H5.wav",
+   "compact": "compact/arif_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/arif_H6.wav",
+   "compact": "compact/arif_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.075
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/arif_H7.wav",
+   "compact": "compact/arif_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/arif_H8.wav",
+   "compact": "compact/arif_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.225
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/arif_H9.wav",
+   "compact": "compact/arif_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.1
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/arif_H10.wav",
+   "compact": "compact/arif_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/arif_H11.wav",
+   "compact": "compact/arif_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/arif_H12.wav",
+   "compact": "compact/arif_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.1
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/arif_H13.wav",
+   "compact": "compact/arif_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.325
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/arif_H14.wav",
+   "compact": "compact/arif_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "arif",
+   "voice_index": 6,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/arif_H15.wav",
+   "compact": "compact/arif_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.0
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/seri_E0.wav",
+   "compact": "compact/seri_E0.wav",
+   "dur_parent": 4.095,
+   "dur_compact": 4.045
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/seri_E1.wav",
+   "compact": "compact/seri_E1.wav",
+   "dur_parent": 3.925,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/seri_E2.wav",
+   "compact": "compact/seri_E2.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.875
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/seri_E3.wav",
+   "compact": "compact/seri_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/seri_E4.wav",
+   "compact": "compact/seri_E4.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/seri_E5.wav",
+   "compact": "compact/seri_E5.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/seri_E6.wav",
+   "compact": "compact/seri_E6.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.475
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/seri_E7.wav",
+   "compact": "compact/seri_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.92
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/seri_H0.wav",
+   "compact": "compact/seri_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.825
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/seri_H1.wav",
+   "compact": "compact/seri_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.575
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/seri_H2.wav",
+   "compact": "compact/seri_H2.wav",
+   "dur_parent": 3.3,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/seri_H3.wav",
+   "compact": "compact/seri_H3.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/seri_H4.wav",
+   "compact": "compact/seri_H4.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/seri_H5.wav",
+   "compact": "compact/seri_H5.wav",
+   "dur_parent": 2.425,
+   "dur_compact": 2.425
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/seri_H6.wav",
+   "compact": "compact/seri_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 2.05
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/seri_H7.wav",
+   "compact": "compact/seri_H7.wav",
+   "dur_parent": 2.7,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/seri_H8.wav",
+   "compact": "compact/seri_H8.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.2
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/seri_H9.wav",
+   "compact": "compact/seri_H9.wav",
+   "dur_parent": 4.475,
+   "dur_compact": 4.125
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/seri_H10.wav",
+   "compact": "compact/seri_H10.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/seri_H11.wav",
+   "compact": "compact/seri_H11.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/seri_H12.wav",
+   "compact": "compact/seri_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.125
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/seri_H13.wav",
+   "compact": "compact/seri_H13.wav",
+   "dur_parent": 7.2,
+   "dur_compact": 7.35
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/seri_H14.wav",
+   "compact": "compact/seri_H14.wav",
+   "dur_parent": 4.175,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "seri",
+   "voice_index": 7,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/seri_H15.wav",
+   "compact": "compact/seri_H15.wav",
+   "dur_parent": 7.1,
+   "dur_compact": 7.025
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/michael_E0.wav",
+   "compact": "compact/michael_E0.wav",
+   "dur_parent": 4.12,
+   "dur_compact": 3.945
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/michael_E1.wav",
+   "compact": "compact/michael_E1.wav",
+   "dur_parent": 3.8,
+   "dur_compact": 3.85
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/michael_E2.wav",
+   "compact": "compact/michael_E2.wav",
+   "dur_parent": 2.875,
+   "dur_compact": 2.775
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/michael_E3.wav",
+   "compact": "compact/michael_E3.wav",
+   "dur_parent": 3.35,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/michael_E4.wav",
+   "compact": "compact/michael_E4.wav",
+   "dur_parent": 4.0,
+   "dur_compact": 3.625
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/michael_E5.wav",
+   "compact": "compact/michael_E5.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/michael_E6.wav",
+   "compact": "compact/michael_E6.wav",
+   "dur_parent": 3.8,
+   "dur_compact": 3.425
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/michael_E7.wav",
+   "compact": "compact/michael_E7.wav",
+   "dur_parent": 7.27,
+   "dur_compact": 6.495
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/michael_H0.wav",
+   "compact": "compact/michael_H0.wav",
+   "dur_parent": 1.925,
+   "dur_compact": 1.775
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/michael_H1.wav",
+   "compact": "compact/michael_H1.wav",
+   "dur_parent": 2.5,
+   "dur_compact": 2.6
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/michael_H2.wav",
+   "compact": "compact/michael_H2.wav",
+   "dur_parent": 3.2,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/michael_H3.wav",
+   "compact": "compact/michael_H3.wav",
+   "dur_parent": 3.025,
+   "dur_compact": 3.075
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/michael_H4.wav",
+   "compact": "compact/michael_H4.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.2
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/michael_H5.wav",
+   "compact": "compact/michael_H5.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.375
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/michael_H6.wav",
+   "compact": "compact/michael_H6.wav",
+   "dur_parent": 2.025,
+   "dur_compact": 1.975
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/michael_H7.wav",
+   "compact": "compact/michael_H7.wav",
+   "dur_parent": 2.375,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/michael_H8.wav",
+   "compact": "compact/michael_H8.wav",
+   "dur_parent": 2.4,
+   "dur_compact": 2.325
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/michael_H9.wav",
+   "compact": "compact/michael_H9.wav",
+   "dur_parent": 3.975,
+   "dur_compact": 3.9
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/michael_H10.wav",
+   "compact": "compact/michael_H10.wav",
+   "dur_parent": 2.975,
+   "dur_compact": 3.1
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/michael_H11.wav",
+   "compact": "compact/michael_H11.wav",
+   "dur_parent": 3.25,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/michael_H12.wav",
+   "compact": "compact/michael_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.2
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/michael_H13.wav",
+   "compact": "compact/michael_H13.wav",
+   "dur_parent": 7.425,
+   "dur_compact": 7.6
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/michael_H14.wav",
+   "compact": "compact/michael_H14.wav",
+   "dur_parent": 4.425,
+   "dur_compact": 4.175
+  },
+  {
+   "voice": "michael",
+   "voice_index": 8,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/michael_H15.wav",
+   "compact": "compact/michael_H15.wav",
+   "dur_parent": 6.95,
+   "dur_compact": 6.9
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/yati_E0.wav",
+   "compact": "compact/yati_E0.wav",
+   "dur_parent": 4.345,
+   "dur_compact": 3.995
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/yati_E1.wav",
+   "compact": "compact/yati_E1.wav",
+   "dur_parent": 3.9,
+   "dur_compact": 3.875
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/yati_E2.wav",
+   "compact": "compact/yati_E2.wav",
+   "dur_parent": 2.8,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/yati_E3.wav",
+   "compact": "compact/yati_E3.wav",
+   "dur_parent": 3.0,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/yati_E4.wav",
+   "compact": "compact/yati_E4.wav",
+   "dur_parent": 3.775,
+   "dur_compact": 3.625
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/yati_E5.wav",
+   "compact": "compact/yati_E5.wav",
+   "dur_parent": 2.375,
+   "dur_compact": 2.5
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/yati_E6.wav",
+   "compact": "compact/yati_E6.wav",
+   "dur_parent": 3.825,
+   "dur_compact": 3.375
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/yati_E7.wav",
+   "compact": "compact/yati_E7.wav",
+   "dur_parent": 7.22,
+   "dur_compact": 6.52
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/yati_H0.wav",
+   "compact": "compact/yati_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.75
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/yati_H1.wav",
+   "compact": "compact/yati_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/yati_H2.wav",
+   "compact": "compact/yati_H2.wav",
+   "dur_parent": 3.275,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/yati_H3.wav",
+   "compact": "compact/yati_H3.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.1
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/yati_H4.wav",
+   "compact": "compact/yati_H4.wav",
+   "dur_parent": 3.275,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/yati_H5.wav",
+   "compact": "compact/yati_H5.wav",
+   "dur_parent": 2.4,
+   "dur_compact": 2.3
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/yati_H6.wav",
+   "compact": "compact/yati_H6.wav",
+   "dur_parent": 1.925,
+   "dur_compact": 1.95
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/yati_H7.wav",
+   "compact": "compact/yati_H7.wav",
+   "dur_parent": 2.575,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/yati_H8.wav",
+   "compact": "compact/yati_H8.wav",
+   "dur_parent": 2.325,
+   "dur_compact": 2.35
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/yati_H9.wav",
+   "compact": "compact/yati_H9.wav",
+   "dur_parent": 3.825,
+   "dur_compact": 3.95
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/yati_H10.wav",
+   "compact": "compact/yati_H10.wav",
+   "dur_parent": 3.45,
+   "dur_compact": 3.1
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/yati_H11.wav",
+   "compact": "compact/yati_H11.wav",
+   "dur_parent": 3.25,
+   "dur_compact": 3.35
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/yati_H12.wav",
+   "compact": "compact/yati_H12.wav",
+   "dur_parent": 5.65,
+   "dur_compact": 5.25
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/yati_H13.wav",
+   "compact": "compact/yati_H13.wav",
+   "dur_parent": 7.45,
+   "dur_compact": 7.475
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/yati_H14.wav",
+   "compact": "compact/yati_H14.wav",
+   "dur_parent": 4.0,
+   "dur_compact": 4.05
+  },
+  {
+   "voice": "yati",
+   "voice_index": 9,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/yati_H15.wav",
+   "compact": "compact/yati_H15.wav",
+   "dur_parent": 6.9,
+   "dur_compact": 7.0
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/yati_v05_E0.wav",
+   "compact": "compact/yati_v05_E0.wav",
+   "dur_parent": 4.22,
+   "dur_compact": 4.02
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/yati_v05_E1.wav",
+   "compact": "compact/yati_v05_E1.wav",
+   "dur_parent": 3.85,
+   "dur_compact": 3.875
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/yati_v05_E2.wav",
+   "compact": "compact/yati_v05_E2.wav",
+   "dur_parent": 2.875,
+   "dur_compact": 2.8
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/yati_v05_E3.wav",
+   "compact": "compact/yati_v05_E3.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/yati_v05_E4.wav",
+   "compact": "compact/yati_v05_E4.wav",
+   "dur_parent": 3.8,
+   "dur_compact": 3.65
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/yati_v05_E5.wav",
+   "compact": "compact/yati_v05_E5.wav",
+   "dur_parent": 2.325,
+   "dur_compact": 2.45
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/yati_v05_E6.wav",
+   "compact": "compact/yati_v05_E6.wav",
+   "dur_parent": 3.7,
+   "dur_compact": 3.35
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/yati_v05_E7.wav",
+   "compact": "compact/yati_v05_E7.wav",
+   "dur_parent": 7.145,
+   "dur_compact": 6.545
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/yati_v05_H0.wav",
+   "compact": "compact/yati_v05_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.8
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/yati_v05_H1.wav",
+   "compact": "compact/yati_v05_H1.wav",
+   "dur_parent": 2.625,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/yati_v05_H2.wav",
+   "compact": "compact/yati_v05_H2.wav",
+   "dur_parent": 3.35,
+   "dur_compact": 3.325
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/yati_v05_H3.wav",
+   "compact": "compact/yati_v05_H3.wav",
+   "dur_parent": 2.95,
+   "dur_compact": 3.125
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/yati_v05_H4.wav",
+   "compact": "compact/yati_v05_H4.wav",
+   "dur_parent": 3.375,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/yati_v05_H5.wav",
+   "compact": "compact/yati_v05_H5.wav",
+   "dur_parent": 2.4,
+   "dur_compact": 2.3
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/yati_v05_H6.wav",
+   "compact": "compact/yati_v05_H6.wav",
+   "dur_parent": 1.925,
+   "dur_compact": 1.95
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/yati_v05_H7.wav",
+   "compact": "compact/yati_v05_H7.wav",
+   "dur_parent": 2.4,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/yati_v05_H8.wav",
+   "compact": "compact/yati_v05_H8.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.35
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/yati_v05_H9.wav",
+   "compact": "compact/yati_v05_H9.wav",
+   "dur_parent": 3.875,
+   "dur_compact": 3.975
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/yati_v05_H10.wav",
+   "compact": "compact/yati_v05_H10.wav",
+   "dur_parent": 3.475,
+   "dur_compact": 3.2
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/yati_v05_H11.wav",
+   "compact": "compact/yati_v05_H11.wav",
+   "dur_parent": 3.225,
+   "dur_compact": 3.375
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/yati_v05_H12.wav",
+   "compact": "compact/yati_v05_H12.wav",
+   "dur_parent": 5.475,
+   "dur_compact": 5.225
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/yati_v05_H13.wav",
+   "compact": "compact/yati_v05_H13.wav",
+   "dur_parent": 7.475,
+   "dur_compact": 7.5
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/yati_v05_H14.wav",
+   "compact": "compact/yati_v05_H14.wav",
+   "dur_parent": 4.025,
+   "dur_compact": 4.075
+  },
+  {
+   "voice": "yati_v05",
+   "voice_index": 10,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/yati_v05_H15.wav",
+   "compact": "compact/yati_v05_H15.wav",
+   "dur_parent": 6.75,
+   "dur_compact": 6.95
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/nicole_E0.wav",
+   "compact": "compact/nicole_E0.wav",
+   "dur_parent": 3.995,
+   "dur_compact": 3.945
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/nicole_E1.wav",
+   "compact": "compact/nicole_E1.wav",
+   "dur_parent": 4.025,
+   "dur_compact": 3.8
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/nicole_E2.wav",
+   "compact": "compact/nicole_E2.wav",
+   "dur_parent": 2.775,
+   "dur_compact": 2.8
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/nicole_E3.wav",
+   "compact": "compact/nicole_E3.wav",
+   "dur_parent": 3.05,
+   "dur_compact": 2.925
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/nicole_E4.wav",
+   "compact": "compact/nicole_E4.wav",
+   "dur_parent": 3.875,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/nicole_E5.wav",
+   "compact": "compact/nicole_E5.wav",
+   "dur_parent": 2.325,
+   "dur_compact": 2.35
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/nicole_E6.wav",
+   "compact": "compact/nicole_E6.wav",
+   "dur_parent": 3.55,
+   "dur_compact": 3.35
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/nicole_E7.wav",
+   "compact": "compact/nicole_E7.wav",
+   "dur_parent": 6.92,
+   "dur_compact": 6.395
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/nicole_H0.wav",
+   "compact": "compact/nicole_H0.wav",
+   "dur_parent": 1.775,
+   "dur_compact": 1.775
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/nicole_H1.wav",
+   "compact": "compact/nicole_H1.wav",
+   "dur_parent": 2.6,
+   "dur_compact": 2.525
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/nicole_H2.wav",
+   "compact": "compact/nicole_H2.wav",
+   "dur_parent": 3.325,
+   "dur_compact": 3.25
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/nicole_H3.wav",
+   "compact": "compact/nicole_H3.wav",
+   "dur_parent": 3.025,
+   "dur_compact": 3.025
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/nicole_H4.wav",
+   "compact": "compact/nicole_H4.wav",
+   "dur_parent": 3.225,
+   "dur_compact": 3.15
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/nicole_H5.wav",
+   "compact": "compact/nicole_H5.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.35
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/nicole_H6.wav",
+   "compact": "compact/nicole_H6.wav",
+   "dur_parent": 1.95,
+   "dur_compact": 1.95
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/nicole_H7.wav",
+   "compact": "compact/nicole_H7.wav",
+   "dur_parent": 2.45,
+   "dur_compact": 2.55
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/nicole_H8.wav",
+   "compact": "compact/nicole_H8.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.375
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/nicole_H9.wav",
+   "compact": "compact/nicole_H9.wav",
+   "dur_parent": 3.775,
+   "dur_compact": 3.85
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/nicole_H10.wav",
+   "compact": "compact/nicole_H10.wav",
+   "dur_parent": 3.35,
+   "dur_compact": 3.125
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/nicole_H11.wav",
+   "compact": "compact/nicole_H11.wav",
+   "dur_parent": 3.325,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/nicole_H12.wav",
+   "compact": "compact/nicole_H12.wav",
+   "dur_parent": 5.5,
+   "dur_compact": 5.225
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/nicole_H13.wav",
+   "compact": "compact/nicole_H13.wav",
+   "dur_parent": 7.575,
+   "dur_compact": 7.475
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/nicole_H14.wav",
+   "compact": "compact/nicole_H14.wav",
+   "dur_parent": 4.4,
+   "dur_compact": 4.15
+  },
+  {
+   "voice": "nicole",
+   "voice_index": 11,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/nicole_H15.wav",
+   "compact": "compact/nicole_H15.wav",
+   "dur_parent": 6.65,
+   "dur_compact": 6.975
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/firdaus_E0.wav",
+   "compact": "compact/firdaus_E0.wav",
+   "dur_parent": 4.12,
+   "dur_compact": 3.795
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/firdaus_E1.wav",
+   "compact": "compact/firdaus_E1.wav",
+   "dur_parent": 3.625,
+   "dur_compact": 3.675
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/firdaus_E2.wav",
+   "compact": "compact/firdaus_E2.wav",
+   "dur_parent": 2.55,
+   "dur_compact": 2.675
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/firdaus_E3.wav",
+   "compact": "compact/firdaus_E3.wav",
+   "dur_parent": 2.95,
+   "dur_compact": 2.925
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/firdaus_E4.wav",
+   "compact": "compact/firdaus_E4.wav",
+   "dur_parent": 3.6,
+   "dur_compact": 3.525
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/firdaus_E5.wav",
+   "compact": "compact/firdaus_E5.wav",
+   "dur_parent": 2.3,
+   "dur_compact": 2.35
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/firdaus_E6.wav",
+   "compact": "compact/firdaus_E6.wav",
+   "dur_parent": 3.55,
+   "dur_compact": 3.3
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/firdaus_E7.wav",
+   "compact": "compact/firdaus_E7.wav",
+   "dur_parent": 6.87,
+   "dur_compact": 6.195
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/firdaus_H0.wav",
+   "compact": "compact/firdaus_H0.wav",
+   "dur_parent": 1.625,
+   "dur_compact": 1.65
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/firdaus_H1.wav",
+   "compact": "compact/firdaus_H1.wav",
+   "dur_parent": 2.575,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/firdaus_H2.wav",
+   "compact": "compact/firdaus_H2.wav",
+   "dur_parent": 3.225,
+   "dur_compact": 3.225
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/firdaus_H3.wav",
+   "compact": "compact/firdaus_H3.wav",
+   "dur_parent": 2.925,
+   "dur_compact": 3.0
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/firdaus_H4.wav",
+   "compact": "compact/firdaus_H4.wav",
+   "dur_parent": 3.175,
+   "dur_compact": 3.1
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/firdaus_H5.wav",
+   "compact": "compact/firdaus_H5.wav",
+   "dur_parent": 2.2,
+   "dur_compact": 2.3
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/firdaus_H6.wav",
+   "compact": "compact/firdaus_H6.wav",
+   "dur_parent": 1.8,
+   "dur_compact": 1.85
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/firdaus_H7.wav",
+   "compact": "compact/firdaus_H7.wav",
+   "dur_parent": 2.4,
+   "dur_compact": 2.325
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/firdaus_H8.wav",
+   "compact": "compact/firdaus_H8.wav",
+   "dur_parent": 2.225,
+   "dur_compact": 2.275
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/firdaus_H9.wav",
+   "compact": "compact/firdaus_H9.wav",
+   "dur_parent": 3.7,
+   "dur_compact": 3.775
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/firdaus_H10.wav",
+   "compact": "compact/firdaus_H10.wav",
+   "dur_parent": 3.15,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/firdaus_H11.wav",
+   "compact": "compact/firdaus_H11.wav",
+   "dur_parent": 3.2,
+   "dur_compact": 3.05
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/firdaus_H12.wav",
+   "compact": "compact/firdaus_H12.wav",
+   "dur_parent": 5.125,
+   "dur_compact": 5.0
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/firdaus_H13.wav",
+   "compact": "compact/firdaus_H13.wav",
+   "dur_parent": 7.125,
+   "dur_compact": 7.3
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/firdaus_H14.wav",
+   "compact": "compact/firdaus_H14.wav",
+   "dur_parent": 4.1,
+   "dur_compact": 3.925
+  },
+  {
+   "voice": "firdaus",
+   "voice_index": 12,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/firdaus_H15.wav",
+   "compact": "compact/firdaus_H15.wav",
+   "dur_parent": 6.725,
+   "dur_compact": 6.775
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E0",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak.",
+   "parent": "parent/sean_E0.wav",
+   "compact": "compact/sean_E0.wav",
+   "dur_parent": 3.77,
+   "dur_compact": 3.695
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E1",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai.",
+   "parent": "parent/sean_E1.wav",
+   "compact": "compact/sean_E1.wav",
+   "dur_parent": 3.5,
+   "dur_compact": 3.65
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E2",
+   "text": "Boleh saya dapatkan tiket bas ke Kuala Lumpur?",
+   "parent": "parent/sean_E2.wav",
+   "compact": "compact/sean_E2.wav",
+   "dur_parent": 2.725,
+   "dur_compact": 2.7
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E3",
+   "text": "Dia bekerja di bank dan tinggal di Petaling Jaya.",
+   "parent": "parent/sean_E3.wav",
+   "compact": "compact/sean_E3.wav",
+   "dur_parent": 2.9,
+   "dur_compact": 2.85
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E4",
+   "text": "Terima kasih kerana membantu saya menyiapkan kerja rumah ini.",
+   "parent": "parent/sean_E4.wav",
+   "compact": "compact/sean_E4.wav",
+   "dur_parent": 3.8,
+   "dur_compact": 3.525
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E5",
+   "text": "Kanak-kanak itu bermain bola di padang.",
+   "parent": "parent/sean_E5.wav",
+   "compact": "compact/sean_E5.wav",
+   "dur_parent": 2.2,
+   "dur_compact": 2.275
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E6",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat.",
+   "parent": "parent/sean_E6.wav",
+   "compact": "compact/sean_E6.wav",
+   "dur_parent": 3.7,
+   "dur_compact": 3.275
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "E7",
+   "text": "Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.",
+   "parent": "parent/sean_E7.wav",
+   "compact": "compact/sean_E7.wav",
+   "dur_parent": 5.795,
+   "dur_compact": 6.02
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H0",
+   "text": "Hati-hati mandi di sungai.",
+   "parent": "parent/sean_H0.wav",
+   "compact": "compact/sean_H0.wav",
+   "dur_parent": 1.675,
+   "dur_compact": 1.675
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H1",
+   "text": "Saya juga kehilangan telefon bimbit saya!",
+   "parent": "parent/sean_H1.wav",
+   "compact": "compact/sean_H1.wav",
+   "dur_parent": 2.35,
+   "dur_compact": 2.475
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H2",
+   "text": "Anda tidak akan percaya apa yang saya dapati hari ini.",
+   "parent": "parent/sean_H2.wav",
+   "compact": "compact/sean_H2.wav",
+   "dur_parent": 3.1,
+   "dur_compact": 3.175
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H3",
+   "text": "Saya tidak percaya Tom telah buat itu untuk saya.",
+   "parent": "parent/sean_H3.wav",
+   "compact": "compact/sean_H3.wav",
+   "dur_parent": 2.825,
+   "dur_compact": 2.9
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H4",
+   "text": "Tom membeli rumah ini tiga puluh tahun yang lalu.",
+   "parent": "parent/sean_H4.wav",
+   "compact": "compact/sean_H4.wav",
+   "dur_parent": 2.875,
+   "dur_compact": 3.025
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H5",
+   "text": "Saya perlu mengulang kaji malam ini.",
+   "parent": "parent/sean_H5.wav",
+   "compact": "compact/sean_H5.wav",
+   "dur_parent": 2.15,
+   "dur_compact": 2.2
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H6",
+   "text": "Mereka berjalan berdampingan.",
+   "parent": "parent/sean_H6.wav",
+   "compact": "compact/sean_H6.wav",
+   "dur_parent": 1.925,
+   "dur_compact": 1.85
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H7",
+   "text": "Saya mempunyai rancangan malam Isnin.",
+   "parent": "parent/sean_H7.wav",
+   "compact": "compact/sean_H7.wav",
+   "dur_parent": 2.375,
+   "dur_compact": 2.325
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H8",
+   "text": "Tom tidak dapat mencari pemadam api.",
+   "parent": "parent/sean_H8.wav",
+   "compact": "compact/sean_H8.wav",
+   "dur_parent": 2.0,
+   "dur_compact": 2.175
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H9",
+   "text": "Mereka berdua sering bertikam lidah walaupun dalam hal yang remeh.",
+   "parent": "parent/sean_H9.wav",
+   "compact": "compact/sean_H9.wav",
+   "dur_parent": 3.675,
+   "dur_compact": 3.775
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H10",
+   "text": "Fenotipnya bukan perantaraan darah A dan darah B.",
+   "parent": "parent/sean_H10.wav",
+   "compact": "compact/sean_H10.wav",
+   "dur_parent": 3.125,
+   "dur_compact": 2.9
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H11",
+   "text": "Kata nama difleksikan untuk huruf besar dan kecil.",
+   "parent": "parent/sean_H11.wav",
+   "compact": "compact/sean_H11.wav",
+   "dur_parent": 3.4,
+   "dur_compact": 3.2
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H12",
+   "text": "Harimau jantan membenarkan harimau betina dan anak-anaknya memakan habuan dahulu.",
+   "parent": "parent/sean_H12.wav",
+   "compact": "compact/sean_H12.wav",
+   "dur_parent": 5.15,
+   "dur_compact": 4.8
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H13",
+   "text": "Pada saat gerhana penuh, Bulan menutup cakera Matahari sepenuhnya dan korona matahari dapat dilihat dengan mata kasar.",
+   "parent": "parent/sean_H13.wav",
+   "compact": "compact/sean_H13.wav",
+   "dur_parent": 7.05,
+   "dur_compact": 7.15
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H14",
+   "text": "Oleh itu, beliau menyokong dan memulakan banyak acara sukan.",
+   "parent": "parent/sean_H14.wav",
+   "compact": "compact/sean_H14.wav",
+   "dur_parent": 4.025,
+   "dur_compact": 3.825
+  },
+  {
+   "voice": "sean",
+   "voice_index": 13,
+   "text_id": "H15",
+   "text": "Setiap Malaikat mempunyai keistimewaan, tugas, dan kedudukan yang berbeza bergantung kepada kehendak Allah.",
+   "parent": "parent/sean_H15.wav",
+   "compact": "compact/sean_H15.wav",
+   "dur_parent": 6.925,
+   "dur_compact": 6.575
+  }
+ ],
+ "per_voice": {
+  "elena": {
+   "dtw_l1": 0.5703,
+   "dur_ratio": 0.991,
+   "rms_ratio": 1.005,
+   "f0_parent_hz": 197.7,
+   "f0_compact_hz": 195.9
+  },
+  "omar": {
+   "dtw_l1": 0.5996,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.004,
+   "f0_parent_hz": 96.8,
+   "f0_compact_hz": 100.3
+  },
+  "gary": {
+   "dtw_l1": 0.764,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.004,
+   "f0_parent_hz": 194.6,
+   "f0_compact_hz": 195.9
+  },
+  "eda": {
+   "dtw_l1": 0.7187,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.005,
+   "f0_parent_hz": 197.4,
+   "f0_compact_hz": 193.9
+  },
+  "gita": {
+   "dtw_l1": 0.8444,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 197.0,
+   "f0_compact_hz": 195.0
+  },
+  "danial": {
+   "dtw_l1": 0.8479,
+   "dur_ratio": 0.989,
+   "rms_ratio": 1.006,
+   "f0_parent_hz": 195.8,
+   "f0_compact_hz": 194.0
+  },
+  "arif": {
+   "dtw_l1": 0.586,
+   "dur_ratio": 0.989,
+   "rms_ratio": 1.006,
+   "f0_parent_hz": 98.2,
+   "f0_compact_hz": 100.3
+  },
+  "seri": {
+   "dtw_l1": 0.8387,
+   "dur_ratio": 0.991,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 238.3,
+   "f0_compact_hz": 235.2
+  },
+  "michael": {
+   "dtw_l1": 0.7639,
+   "dur_ratio": 0.985,
+   "rms_ratio": 1.015,
+   "f0_parent_hz": 124.5,
+   "f0_compact_hz": 119.5
+  },
+  "yati": {
+   "dtw_l1": 0.7039,
+   "dur_ratio": 0.981,
+   "rms_ratio": 1.013,
+   "f0_parent_hz": 196.3,
+   "f0_compact_hz": 193.5
+  },
+  "yati_v05": {
+   "dtw_l1": 0.6945,
+   "dur_ratio": 0.988,
+   "rms_ratio": 1.01,
+   "f0_parent_hz": 195.9,
+   "f0_compact_hz": 196.7
+  },
+  "nicole": {
+   "dtw_l1": 0.6019,
+   "dur_ratio": 0.981,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 170.5,
+   "f0_compact_hz": 173.1
+  },
+  "firdaus": {
+   "dtw_l1": 0.6813,
+   "dur_ratio": 0.99,
+   "rms_ratio": 1.003,
+   "f0_parent_hz": 116.6,
+   "f0_compact_hz": 113.9
+  },
+  "sean": {
+   "dtw_l1": 0.6971,
+   "dur_ratio": 0.993,
+   "rms_ratio": 1.012,
+   "f0_parent_hz": 145.7,
+   "f0_compact_hz": 139.4
+  }
+ },
+ "seed": 1234.0
+}

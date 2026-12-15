@@ -1,0 +1,182 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-Bi1kg6c8NFwmIKUBd9z7yi
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train/modal_compact.py
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/g2p
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train
+├── ✓ Created Function prepare_init.
+├── ✓ Created Function extract_voice.
+├── ✓ Created Function train_text.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function export_compact.
+└── ✓ Created Function status.
++ /usr/local/bin/python /app/train/scripts/export_paradee_v1_2.py /data/malay/run/checkpoints/vh2_ml_fullgan/last.pt --text /data/malay/run/checkpoints/text_s+mlp_ml/last.pt --config /data/malay/init/config_ml.json --voices elena,omar,gary,eda,gita,danial,arif,seri,michael,yati,yati_v05,nicole,firdaus,sean --out /data/malay/run/models/compact
+elena: export vs training code, max abs diff 8.94e-08 (signal peak 0.09, lengths 91800 91800)
+omar: export vs training code, max abs diff 1.79e-07 (signal peak 0.29, lengths 92400 92400)
+gary: export vs training code, max abs diff 1.04e-07 (signal peak 0.18, lengths 91800 91800)
+eda: export vs training code, max abs diff 1.49e-07 (signal peak 0.18, lengths 91200 91200)
+gita: export vs training code, max abs diff 2.38e-07 (signal peak 0.39, lengths 91800 91800)
+danial: export vs training code, max abs diff 2.68e-07 (signal peak 0.38, lengths 91800 91800)
+arif: export vs training code, max abs diff 2.38e-07 (signal peak 0.43, lengths 93000 93000)
+seri: export vs training code, max abs diff 1.19e-07 (signal peak 0.16, lengths 91800 91800)
+michael: export vs training code, max abs diff 8.94e-08 (signal peak 0.15, lengths 89400 89400)
+yati: export vs training code, max abs diff 1.49e-07 (signal peak 0.18, lengths 90000 90000)
+yati_v05: export vs training code, max abs diff 1.19e-07 (signal peak 0.19, lengths 90000 90000)
+nicole: export vs training code, max abs diff 1.79e-07 (signal peak 0.24, lengths 90000 90000)
+firdaus: export vs training code, max abs diff 3.13e-07 (signal peak 0.69, lengths 88800 88800)
+sean: export vs training code, max abs diff 6.71e-08 (signal peak 0.11, lengths 87600 87600)
+exported /data/malay/run/models/compact/paradee.onnx: 34.8 MB
+int8 weights for 105 tensors, fp16 for 164, 4 DFT bases generated -> /data/malay/run/models/compact/paradee_int8.onnx: 8.49 MB
+paradee.onnx elena: length 91800 vs torch 91800
+paradee.onnx omar: length 92400 vs torch 92400
+paradee.onnx gary: length 91800 vs torch 91800
+paradee.onnx eda: length 91200 vs torch 91200
+paradee.onnx gita: length 91800 vs torch 91800
+paradee.onnx danial: length 91800 vs torch 91800
+paradee.onnx arif: length 93000 vs torch 93000
+paradee.onnx seri: length 91800 vs torch 91800
+paradee.onnx michael: length 89400 vs torch 89400
+paradee.onnx yati: length 90000 vs torch 90000
+paradee.onnx yati_v05: length 90000 vs torch 90000
+paradee.onnx nicole: length 90000 vs torch 90000
+paradee.onnx firdaus: length 88800 vs torch 88800
+paradee.onnx sean: length 87600 vs torch 87600
+paradee.onnx: 156.2s audio in 5.36s -> 29.1x realtime on 1 thread
+paradee_int8.onnx elena: length 91800 vs torch 91800
+paradee_int8.onnx omar: length 91800 vs torch 92400
+paradee_int8.onnx gary: length 91800 vs torch 91800
+paradee_int8.onnx eda: length 91800 vs torch 91200
+paradee_int8.onnx gita: length 91800 vs torch 91800
+paradee_int8.onnx danial: length 91800 vs torch 91800
+paradee_int8.onnx arif: length 91800 vs torch 93000
+paradee_int8.onnx seri: length 91800 vs torch 91800
+paradee_int8.onnx michael: length 88800 vs torch 89400
+paradee_int8.onnx yati: length 90000 vs torch 90000
+paradee_int8.onnx yati_v05: length 90000 vs torch 90000
+paradee_int8.onnx nicole: length 89400 vs torch 90000
+paradee_int8.onnx firdaus: length 88800 vs torch 88800
+paradee_int8.onnx sean: length 87600 vs torch 87600
+paradee_int8.onnx: 156.1s audio in 5.15s -> 30.3x realtime on 1 thread
+{
+ "stage": "export",
+ "outputs": {
+  "held_1_arif_paradee.wav": "0.19MB",
+  "held_1_arif_paradee_int8.wav": "0.18MB",
+  "held_1_danial_paradee.wav": "0.18MB",
+  "held_1_danial_paradee_int8.wav": "0.18MB",
+  "held_1_eda_paradee.wav": "0.18MB",
+  "held_1_eda_paradee_int8.wav": "0.18MB",
+  "held_1_elena_paradee.wav": "0.18MB",
+  "held_1_elena_paradee_int8.wav": "0.18MB",
+  "held_1_firdaus_paradee.wav": "0.18MB",
+  "held_1_firdaus_paradee_int8.wav": "0.18MB",
+  "held_1_gary_paradee.wav": "0.18MB",
+  "held_1_gary_paradee_int8.wav": "0.18MB",
+  "held_1_gita_paradee.wav": "0.18MB",
+  "held_1_gita_paradee_int8.wav": "0.18MB",
+  "held_1_michael_paradee.wav": "0.18MB",
+  "held_1_michael_paradee_int8.wav": "0.18MB",
+  "held_1_nicole_paradee.wav": "0.18MB",
+  "held_1_nicole_paradee_int8.wav": "0.18MB",
+  "held_1_omar_paradee.wav": "0.18MB",
+  "held_1_omar_paradee_int8.wav": "0.18MB",
+  "held_1_sean_paradee.wav": "0.18MB",
+  "held_1_sean_paradee_int8.wav": "0.18MB",
+  "held_1_seri_paradee.wav": "0.18MB",
+  "held_1_seri_paradee_int8.wav": "0.18MB",
+  "held_1_yati_paradee.wav": "0.18MB",
+  "held_1_yati_paradee_int8.wav": "0.18MB",
+  "held_1_yati_v05_paradee.wav": "0.18MB",
+  "held_1_yati_v05_paradee_int8.wav": "0.18MB",
+  "held_2_arif_paradee.wav": "0.09MB",
+  "held_2_arif_paradee_int8.wav": "0.09MB",
+  "held_2_danial_paradee.wav": "0.09MB",
+  "held_2_danial_paradee_int8.wav": "0.09MB",
+  "held_2_eda_paradee.wav": "0.09MB",
+  "held_2_eda_paradee_int8.wav": "0.09MB",
+  "held_2_elena_paradee.wav": "0.09MB",
+  "held_2_elena_paradee_int8.wav": "0.09MB",
+  "held_2_firdaus_paradee.wav": "0.08MB",
+  "held_2_firdaus_paradee_int8.wav": "0.08MB",
+  "held_2_gary_paradee.wav": "0.09MB",
+  "held_2_gary_paradee_int8.wav": "0.09MB",
+  "held_2_gita_paradee.wav": "0.09MB",
+  "held_2_gita_paradee_int8.wav": "0.09MB",
+  "held_2_michael_paradee.wav": "0.09MB",
+  "held_2_michael_paradee_int8.wav": "0.09MB",
+  "held_2_nicole_paradee.wav": "0.09MB",
+  "held_2_nicole_paradee_int8.wav": "0.09MB",
+  "held_2_omar_paradee.wav": "0.09MB",
+  "held_2_omar_paradee_int8.wav": "0.09MB",
+  "held_2_sean_paradee.wav": "0.08MB",
+  "held_2_sean_paradee_int8.wav": "0.08MB",
+  "held_2_seri_paradee.wav": "0.09MB",
+  "held_2_seri_paradee_int8.wav": "0.09MB",
+  "held_2_yati_paradee.wav": "0.08MB",
+  "held_2_yati_paradee_int8.wav": "0.08MB",
+  "held_2_yati_v05_paradee.wav": "0.09MB",
+  "held_2_yati_v05_paradee_int8.wav": "0.09MB",
+  "held_3_arif_paradee.wav": "0.16MB",
+  "held_3_arif_paradee_int8.wav": "0.16MB",
+  "held_3_danial_paradee.wav": "0.16MB",
+  "held_3_danial_paradee_int8.wav": "0.16MB",
+  "held_3_eda_paradee.wav": "0.16MB",
+  "held_3_eda_paradee_int8.wav": "0.15MB",
+  "held_3_elena_paradee.wav": "0.16MB",
+  "held_3_elena_paradee_int8.wav": "0.16MB",
+  "held_3_firdaus_paradee.wav": "0.15MB",
+  "held_3_firdaus_paradee_int8.wav": "0.15MB",
+  "held_3_gary_paradee.wav": "0.16MB",
+  "held_3_gary_paradee_int8.wav": "0.16MB",
+  "held_3_gita_paradee.wav": "0.16MB",
+  "held_3_gita_paradee_int8.wav": "0.16MB",
+  "held_3_michael_paradee.wav": "0.15MB",
+  "held_3_michael_paradee_int8.wav": "0.15MB",
+  "held_3_nicole_paradee.wav": "0.15MB",
+  "held_3_nicole_paradee_int8.wav": "0.15MB",
+  "held_3_omar_paradee.wav": "0.16MB",
+  "held_3_omar_paradee_int8.wav": "0.16MB",
+  "held_3_sean_paradee.wav": "0.14MB",
+  "held_3_sean_paradee_int8.wav": "0.14MB",
+  "held_3_seri_paradee.wav": "0.16MB",
+  "held_3_seri_paradee_int8.wav": "0.15MB",
+  "held_3_yati_paradee.wav": "0.15MB",
+  "held_3_yati_paradee_int8.wav": "0.15MB",
+  "held_3_yati_v05_paradee.wav": "0.15MB",
+  "held_3_yati_v05_paradee_int8.wav": "0.15MB",
+  "held_4_arif_paradee.wav": "0.12MB",
+  "held_4_arif_paradee_int8.wav": "0.12MB",
+  "held_4_danial_paradee.wav": "0.12MB",
+  "held_4_danial_paradee_int8.wav": "0.12MB",
+  "held_4_eda_paradee.wav": "0.12MB",
+  "held_4_eda_paradee_int8.wav": "0.12MB",
+  "held_4_elena_paradee.wav": "0.12MB",
+  "held_4_elena_paradee_int8.wav": "0.12MB",
+  "held_4_firdaus_paradee.wav": "0.11MB",
+  "held_4_firdaus_paradee_int8.wav": "0.11MB",
+  "held_4_gary_paradee.wav": "0.12MB",
+  "held_4_gary_paradee_int8.wav": "0.12MB",
+  "held_4_gita_paradee.wav": "0.12MB",
+  "held_4_gita_paradee_int8.wav": "0.12MB",
+  "held_4_michael_paradee.wav": "0.12MB",
+  "held_4_michael_paradee_int8.wav": "0.12MB",
+  "held_4_nicole_paradee.wav": "0.11MB",
+  "held_4_nicole_paradee_int8.wav": "0.11MB",
+  "held_4_omar_paradee.wav": "0.12MB",
+  "held_4_omar_paradee_int8.wav": "0.12MB",
+  "held_4_sean_paradee.wav": "0.11MB",
+  "held_4_sean_paradee_int8.wav": "0.11MB",
+  "held_4_seri_paradee.wav": "0.12MB",
+  "held_4_seri_paradee_int8.wav": "0.12MB",
+  "held_4_yati_paradee.wav": "0.11MB",
+  "held_4_yati_paradee_int8.wav": "0.11MB",
+  "held_4_yati_v05_paradee.wav": "0.12MB",
+  "held_4_yati_v05_paradee_int8.wav": "0.12MB",
+  "paradee.onnx": "34.81MB",
+  "paradee_int8.onnx": "8.49MB",
+  "voices.json": "0.00MB"
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-Bi1kg6c8NFwmIKUBd9z7yi

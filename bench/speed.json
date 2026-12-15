@@ -1,0 +1,24 @@
+{
+ "clip": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.",
+ "method": "3 runs after 1 warm-up, ONNX Runtime CPUExecutionProvider, intra_op threads as shown",
+ "merged_1threads": {
+  "x_realtime": 14.25,
+  "seconds_per_clip": 0.503,
+  "clip_seconds": 7.17
+ },
+ "source_elena_1threads": {
+  "x_realtime": 31.48,
+  "seconds_per_clip": 0.228,
+  "clip_seconds": 7.17
+ },
+ "merged_4threads": {
+  "x_realtime": 23.38,
+  "seconds_per_clip": 0.307,
+  "clip_seconds": 7.17
+ },
+ "source_elena_4threads": {
+  "x_realtime": 56.66,
+  "seconds_per_clip": 0.127,
+  "clip_seconds": 7.17
+ }
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paradee Malay MV — 14 Malay voices, merged + compact</title>
+<style>
+:root{--ink:#1d2430;--mut:#5b6675;--line:#dce3ec;--bg:#f4f7fb;--card:#fff;--blue:#1b4f9c;--green:#1d6b42;--orange:#8a4a00}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:var(--blue)} h1{font-size:1.8rem;margin:0 0 .2rem} h2{font-size:1.18rem;margin:0 0 .3rem}
+.sub{color:var(--mut);margin:.2rem 0 1rem}
+.hero{background:linear-gradient(135deg,#eef4ff,#f6fff9);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 .2rem}
+.chip{font-size:.78rem;background:#e8f0fe;color:#173f80;border-radius:99px;padding:.22rem .65rem}
+.chip.g{background:#e6f4ec;color:var(--green)} .chip.o{background:#fff1dc;color:var(--orange)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:0 1px 4px rgba(20,30,50,.05)}
+.card .meta{font-size:.85rem;color:var(--mut);margin:.1rem 0 .7rem}
+.btn{display:inline-block;background:#173f80;color:#fff;text-decoration:none;border-radius:8px;padding:.45rem .85rem;font-size:.88rem;font-weight:600;margin:.3rem .3rem .3rem 0}
+.btn:hover{background:#0f2f61}.btn.alt{background:#1d6b42}.btn.alt:hover{background:#14502f}
+audio{width:100%;height:36px;margin:.2rem 0}
+.row{display:flex;align-items:center;gap:.5rem;margin:.35rem 0}.row label{font-size:.78rem;color:var(--mut);width:5.2rem;flex:none}
+img.chart{max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff;padding:.25rem;margin-top:.5rem}
+.small{font-size:.8rem;color:var(--mut)}
+.links a{margin-right:1rem;font-size:.9rem}
+footer{font-size:.8rem;color:var(--mut);border-top:1px solid var(--line);margin-top:1.6rem;padding-top:.8rem}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>Paradee Malay MV — 14 Malay voices</h1>
+  <p class="sub">Two single-file 14-voice Malay TTS models from Suarify's Kucing TTS (8 voices) and Kecil TTS (6 voices), 24 kHz mono, same voice names/order and G2P — an <b>exact 78 MB merge</b> and an <b>8.49 MB compact Paradee-8M model</b> trained by distillation.</p>
+  <div class="chips">
+    <span class="chip">14 voices · Malay · 24 kHz</span>
+    <span class="chip g">compact 8.49 MB int8 · 7.88M params</span>
+    <span class="chip">merged 78.27 MB exact · tone controls</span>
+    <span class="chip">Whisper median CER 2.08% vs 5.66% parent (compact, 24 held texts)</span>
+    <span class="chip">UTMOS 2.318 vs 2.241 parent</span>
+    <span class="chip">voice ID 14/14</span>
+  </div>
+  <div class="links" style="margin-top:.8rem">
+    <a href="https://huggingface.co/sivasub987/paradee-malay-mv">🤗 HF release (both models + checkpoints)</a>
+    <a href="https://github.com/siva-sub/paradee-malay-mv">GitHub repo / docs</a>
+    <a href="SAMPLES.md">Audio index</a>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h2>Merged 14-voice vs parent — A/B</h2>
+    <p class="meta">78.27 MB exact assembly. Same 3 texts × 14 voices; parent (A) vs merged (B); 8 voices bit-exact, Sean ≤1e-5, 5 Kucing ≤0.0030.</p>
+    <a class="btn" href="samples/compare/index.html">Open merged A/B page →</a>
+    <a class="btn alt" href="samples/index.html">Merged samples</a>
+    <div class="row"><label>All 14 (merged)</label><audio controls preload="none" src="samples/all_voices_02.wav"></audio></div>
+  </div>
+  <div class="card">
+    <h2>Compact 8.49 MB vs parent — A/B</h2>
+    <p class="meta">Shared-weight Paradee-8M student (upstream shape), trained on 3,239 sentences × 14 voices. Retrained: not bit-exact; no tone inputs.</p>
+    <a class="btn" href="compact/compare/index.html">Open compact A/B page →</a>
+    <a class="btn alt" href="samples/compact/index.html">Compact samples</a>
+    <div class="row"><label>All 14 (compact)</label><audio controls preload="none" src="samples/compact/all_voices_T2.wav"></audio></div>
+  </div>
+</div>
+
+<div class="card" style="margin-top:1rem">
+  <h2>Same sentence, three ways — T2 “Hari ini cuaca sangat panas, jadi kita pergi ke pantai.”</h2>
+  <p class="meta">Parent (Suarify base) → merged (78 MB) → compact (8.49 MB), seed-pinned. Try more voices on the A/B pages.</p>
+  <div class="row"><label>Elena · parent</label><audio controls preload="none" src="samples/compare/base/elena/T2_parent.wav"></audio></div>
+  <div class="row"><label>Elena · merged</label><audio controls preload="none" src="samples/compare/base/elena/T2_combined.wav"></audio></div>
+  <div class="row"><label>Elena · compact</label><audio controls preload="none" src="compact/bench_eval/compare/elena_T2_compact.wav"></audio></div>
+  <div class="row"><label>Michael · parent</label><audio controls preload="none" src="samples/compare/base/michael/T2_parent.wav"></audio></div>
+  <div class="row"><label>Michael · merged</label><audio controls preload="none" src="samples/compare/base/michael/T2_combined.wav"></audio></div>
+  <div class="row"><label>Michael · compact</label><audio controls preload="none" src="compact/bench_eval/compare/michael_T2_compact.wav"></audio></div>
+</div>
+
+<div class="grid" style="margin-top:1rem">
+  <div class="card">
+    <h2>Compact vs parent — summary</h2>
+    <p class="meta">24 held-out texts × 14 voices. Whisper large-v3 CER and UTMOS; per-voice details on the compact A/B page.</p>
+    <img class="chart" src="compact/compare/summary.png" alt="Compact vs parent summary chart">
+  </div>
+  <div class="card">
+    <h2>Merged vs parent — difference summary</h2>
+    <p class="meta">Seed-pinned waveform differences of the exact merge (most voices bit-exact or ≥59 dB below RMS).</p>
+    <img class="chart" src="samples/compare/diff_summary.png" alt="Merged vs parent difference chart">
+    <p class="small" style="margin-top:.6rem">Compact model: Michael, Nicole and Sean have lower UTMOS than their parents; compact has no <code>f0_scale</code>/<code>energy</code> or tone presets.</p>
+  </div>
+</div>
+
+<div class="card" style="margin-top:1rem">
+  <h2>Docs & audio samples</h2>
+  <p class="small">All audio is 24 kHz mono WAV, synthetic speech — please disclose to listeners. Attribution and licences: <a href="NOTICE">NOTICE</a>.</p>
+  <div class="links">
+    <a href="PACKAGE_README.md">Package README (merged model details)</a>
+    <a href="compact/README.md">Compact model card</a>
+    <a href="train/README.md">Training recipe</a>
+    <a href="MERGE_NOTES.md">Merge notes</a>
+    <a href="SAMPLES.md">Audio samples index</a>
+    <a href="HF_MODEL_CARD.md">HF model card</a>
+  </div>
+</div>
+
+<footer>
+  Unofficial community release by Sivasubramanian Ramanathan (not affiliated with or endorsed by Suarify). Voices: Kucing TTS / Kecil TTS by Suarify (see <a href="NOTICE">NOTICE</a>). Compact model initialised from Paradee-8M-v1.3 by Sahil Mahendrakar (Apache-2.0). Training text: Tatoeba (CC BY 2.0 FR), Malay Wikipedia (CC BY-SA 4.0). Output is synthetic speech — do not use for impersonation or non-consensual cloning.
+</footer>
+</body>
+</html>

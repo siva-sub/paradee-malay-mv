@@ -1,0 +1,902 @@
+{
+ "seed": 1234.0,
+ "method": "RandomNormalLike.seed pinned; fresh session per pair; same G2P/pieces/pause",
+ "texts": [
+  {
+   "id": "T1",
+   "text": "Selamat pagi, apa khabar? Saya mahu makan nasi lemak."
+  },
+  {
+   "id": "T2",
+   "text": "Hari ini cuaca sangat panas, jadi kita pergi ke pantai."
+  },
+  {
+   "id": "T3",
+   "text": "Kontrak sewa perlu ditandatangani sebelum hari Jumaat."
+  }
+ ],
+ "base": {
+  "elena": {
+   "parent_repo": "Suarify/kucing-tts-elena-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/elena/T1_parent.wav",
+     "combined": "base/elena/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/elena/T2_parent.wav",
+     "combined": "base/elena/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/elena/T3_parent.wav",
+     "combined": "base/elena/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "omar": {
+   "parent_repo": "Suarify/kucing-tts-omar-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/omar/T1_parent.wav",
+     "combined": "base/omar/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/omar/T2_parent.wav",
+     "combined": "base/omar/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/omar/T3_parent.wav",
+     "combined": "base/omar/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "gary": {
+   "parent_repo": "Suarify/kucing-tts-gary-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/gary/T1_parent.wav",
+     "combined": "base/gary/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/gary/T2_parent.wav",
+     "combined": "base/gary/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/gary/T3_parent.wav",
+     "combined": "base/gary/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "eda": {
+   "parent_repo": "Suarify/kucing-tts-eda-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0001628,
+     "rms_diff": 7.8e-06,
+     "rel_rms_db": -75.1,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/eda/T1_parent.wav",
+     "combined": "base/eda/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 0.0009779,
+     "rms_diff": 2.86e-05,
+     "rel_rms_db": -63.1,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/eda/T2_parent.wav",
+     "combined": "base/eda/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 4.78e-05,
+     "rms_diff": 3.3e-06,
+     "rel_rms_db": -80.9,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/eda/T3_parent.wav",
+     "combined": "base/eda/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0009779,
+   "mean_abs_diff": 0.0003962,
+   "worst_rel_rms_db": -63.1,
+   "verdict": "near-identical"
+  },
+  "gita": {
+   "parent_repo": "Suarify/kucing-tts-gita-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0003432,
+     "rms_diff": 1.5e-05,
+     "rel_rms_db": -72.2,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/gita/T1_parent.wav",
+     "combined": "base/gita/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 0.0004533,
+     "rms_diff": 2.37e-05,
+     "rel_rms_db": -67.8,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/gita/T2_parent.wav",
+     "combined": "base/gita/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 0.0001571,
+     "rms_diff": 7.6e-06,
+     "rel_rms_db": -77.1,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/gita/T3_parent.wav",
+     "combined": "base/gita/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0004533,
+   "mean_abs_diff": 0.0003179,
+   "worst_rel_rms_db": -67.8,
+   "verdict": "near-identical"
+  },
+  "danial": {
+   "parent_repo": "Suarify/kucing-tts-danial-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.000303,
+     "rms_diff": 1.7e-05,
+     "rel_rms_db": -73.3,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/danial/T1_parent.wav",
+     "combined": "base/danial/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 0.0030303,
+     "rms_diff": 8.69e-05,
+     "rel_rms_db": -59.0,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/danial/T2_parent.wav",
+     "combined": "base/danial/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 0.0001175,
+     "rms_diff": 6.8e-06,
+     "rel_rms_db": -80.1,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/danial/T3_parent.wav",
+     "combined": "base/danial/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0030303,
+   "mean_abs_diff": 0.0011503,
+   "worst_rel_rms_db": -59.0,
+   "verdict": "near-identical"
+  },
+  "arif": {
+   "parent_repo": "Suarify/kucing-tts-arif-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0001146,
+     "rms_diff": 7.4e-06,
+     "rel_rms_db": -80.1,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/arif/T1_parent.wav",
+     "combined": "base/arif/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 0.0004788,
+     "rms_diff": 2.42e-05,
+     "rel_rms_db": -69.0,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/arif/T2_parent.wav",
+     "combined": "base/arif/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 0.0003038,
+     "rms_diff": 1.38e-05,
+     "rel_rms_db": -73.3,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/arif/T3_parent.wav",
+     "combined": "base/arif/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0004788,
+   "mean_abs_diff": 0.0002991,
+   "worst_rel_rms_db": -69.0,
+   "verdict": "near-identical"
+  },
+  "seri": {
+   "parent_repo": "Suarify/kucing-tts-seri-0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0002459,
+     "rms_diff": 1.29e-05,
+     "rel_rms_db": -70.4,
+     "dur_parent": 4.095,
+     "dur_combined": 4.095,
+     "parent": "base/seri/T1_parent.wav",
+     "combined": "base/seri/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 0.000338,
+     "rms_diff": 2.52e-05,
+     "rel_rms_db": -63.9,
+     "dur_parent": 3.925,
+     "dur_combined": 3.925,
+     "parent": "base/seri/T2_parent.wav",
+     "combined": "base/seri/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 0.0002988,
+     "rms_diff": 2.2e-05,
+     "rel_rms_db": -64.8,
+     "dur_parent": 3.675,
+     "dur_combined": 3.675,
+     "parent": "base/seri/T3_parent.wav",
+     "combined": "base/seri/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.000338,
+   "mean_abs_diff": 0.0002942,
+   "worst_rel_rms_db": -63.9,
+   "verdict": "near-identical"
+  },
+  "michael": {
+   "parent_repo": "Suarify/kecil-tts-michael-v0.3.1",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.12,
+     "dur_combined": 4.12,
+     "parent": "base/michael/T1_parent.wav",
+     "combined": "base/michael/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.8,
+     "dur_combined": 3.8,
+     "parent": "base/michael/T2_parent.wav",
+     "combined": "base/michael/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.8,
+     "dur_combined": 3.8,
+     "parent": "base/michael/T3_parent.wav",
+     "combined": "base/michael/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "yati": {
+   "parent_repo": "Suarify/kecil-tts-yati-v0.4.1",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.345,
+     "dur_combined": 4.345,
+     "parent": "base/yati/T1_parent.wav",
+     "combined": "base/yati/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.9,
+     "dur_combined": 3.9,
+     "parent": "base/yati/T2_parent.wav",
+     "combined": "base/yati/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "base/yati/T3_parent.wav",
+     "combined": "base/yati/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "yati_v05": {
+   "parent_repo": "Suarify/kecil-tts-yati-v0.5.0",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.22,
+     "dur_combined": 4.22,
+     "parent": "base/yati_v05/T1_parent.wav",
+     "combined": "base/yati_v05/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.85,
+     "dur_combined": 3.85,
+     "parent": "base/yati_v05/T2_parent.wav",
+     "combined": "base/yati_v05/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.7,
+     "dur_combined": 3.7,
+     "parent": "base/yati_v05/T3_parent.wav",
+     "combined": "base/yati_v05/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "nicole": {
+   "parent_repo": "Suarify/kecil-tts-nicole-v0.2",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.995,
+     "dur_combined": 3.995,
+     "parent": "base/nicole/T1_parent.wav",
+     "combined": "base/nicole/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.025,
+     "dur_combined": 4.025,
+     "parent": "base/nicole/T2_parent.wav",
+     "combined": "base/nicole/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.55,
+     "dur_combined": 3.55,
+     "parent": "base/nicole/T3_parent.wav",
+     "combined": "base/nicole/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "firdaus": {
+   "parent_repo": "Suarify/kecil-tts-firdaus-v0.1",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 4.12,
+     "dur_combined": 4.12,
+     "parent": "base/firdaus/T1_parent.wav",
+     "combined": "base/firdaus/T1_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T2": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.625,
+     "dur_combined": 3.625,
+     "parent": "base/firdaus/T2_parent.wav",
+     "combined": "base/firdaus/T2_combined.wav",
+     "verdict": "bit-exact"
+    },
+    "T3": {
+     "max_abs_diff": 0.0,
+     "rms_diff": 0.0,
+     "rel_rms_db": null,
+     "dur_parent": 3.55,
+     "dur_combined": 3.55,
+     "parent": "base/firdaus/T3_parent.wav",
+     "combined": "base/firdaus/T3_combined.wav",
+     "verdict": "bit-exact"
+    }
+   },
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "worst_rel_rms_db": null,
+   "verdict": "bit-exact"
+  },
+  "sean": {
+   "parent_repo": "Suarify/kecil-tts-sean-v0.1",
+   "texts": {
+    "T1": {
+     "max_abs_diff": 5.2e-06,
+     "rms_diff": 3e-07,
+     "rel_rms_db": -100.3,
+     "dur_parent": 3.77,
+     "dur_combined": 3.77,
+     "parent": "base/sean/T1_parent.wav",
+     "combined": "base/sean/T1_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T2": {
+     "max_abs_diff": 4.7e-06,
+     "rms_diff": 2e-07,
+     "rel_rms_db": -102.0,
+     "dur_parent": 3.5,
+     "dur_combined": 3.5,
+     "parent": "base/sean/T2_parent.wav",
+     "combined": "base/sean/T2_combined.wav",
+     "verdict": "near-identical"
+    },
+    "T3": {
+     "max_abs_diff": 4.5e-06,
+     "rms_diff": 2e-07,
+     "rel_rms_db": -102.5,
+     "dur_parent": 3.7,
+     "dur_combined": 3.7,
+     "parent": "base/sean/T3_parent.wav",
+     "combined": "base/sean/T3_combined.wav",
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 5.2e-06,
+   "mean_abs_diff": 4.8e-06,
+   "worst_rel_rms_db": -100.3,
+   "verdict": "near-identical"
+  }
+ },
+ "expression": {
+  "elena": {
+   "parent_repo": "Suarify/kucing-tts-elena-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0003307,
+     "rms_diff": 2.67e-05,
+     "rel_rms_db": -64.4,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/elena/gembira_parent.wav",
+     "combined": "expression/elena/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 2.36,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 8.25e-05,
+     "rms_diff": 4.6e-06,
+     "rel_rms_db": -78.0,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/elena/sedih_parent.wav",
+     "combined": "expression/elena/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 1.44,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0003307,
+   "mean_abs_diff": 0.0002066,
+   "worst_rel_rms_db": -64.4,
+   "verdict": "near-identical"
+  },
+  "omar": {
+   "parent_repo": "Suarify/kucing-tts-omar-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0001426,
+     "rms_diff": 7.7e-06,
+     "rel_rms_db": -81.4,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/omar/gembira_parent.wav",
+     "combined": "expression/omar/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 2.36,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 0.0007026,
+     "rms_diff": 3.09e-05,
+     "rel_rms_db": -65.6,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/omar/sedih_parent.wav",
+     "combined": "expression/omar/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 1.44,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0007026,
+   "mean_abs_diff": 0.0004226,
+   "worst_rel_rms_db": -65.6,
+   "verdict": "near-identical"
+  },
+  "gary": {
+   "parent_repo": "Suarify/kucing-tts-gary-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0007703,
+     "rms_diff": 5.31e-05,
+     "rel_rms_db": -63.8,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/gary/gembira_parent.wav",
+     "combined": "expression/gary/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 2.36,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 7.12e-05,
+     "rms_diff": 5.1e-06,
+     "rel_rms_db": -80.2,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/gary/sedih_parent.wav",
+     "combined": "expression/gary/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 1.44,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0007703,
+   "mean_abs_diff": 0.0004208,
+   "worst_rel_rms_db": -63.8,
+   "verdict": "near-identical"
+  },
+  "eda": {
+   "parent_repo": "Suarify/kucing-tts-eda-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0005332,
+     "rms_diff": 2.76e-05,
+     "rel_rms_db": -63.7,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/eda/gembira_parent.wav",
+     "combined": "expression/eda/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 1.18,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 4.8e-05,
+     "rms_diff": 3.2e-06,
+     "rel_rms_db": -80.7,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/eda/sedih_parent.wav",
+     "combined": "expression/eda/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 0.72,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0005332,
+   "mean_abs_diff": 0.0002906,
+   "worst_rel_rms_db": -63.7,
+   "verdict": "near-identical"
+  },
+  "gita": {
+   "parent_repo": "Suarify/kucing-tts-gita-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0008843,
+     "rms_diff": 5.67e-05,
+     "rel_rms_db": -60.8,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/gita/gembira_parent.wav",
+     "combined": "expression/gita/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 1.18,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 0.0001751,
+     "rms_diff": 6.7e-06,
+     "rel_rms_db": -76.8,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/gita/sedih_parent.wav",
+     "combined": "expression/gita/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 0.72,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0008843,
+   "mean_abs_diff": 0.0005297,
+   "worst_rel_rms_db": -60.8,
+   "verdict": "near-identical"
+  },
+  "danial": {
+   "parent_repo": "Suarify/kucing-tts-danial-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0017267,
+     "rms_diff": 7e-05,
+     "rel_rms_db": -60.6,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/danial/gembira_parent.wav",
+     "combined": "expression/danial/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 1.18,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 0.0001597,
+     "rms_diff": 6.8e-06,
+     "rel_rms_db": -79.4,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/danial/sedih_parent.wav",
+     "combined": "expression/danial/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 0.72,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0017267,
+   "mean_abs_diff": 0.0009432,
+   "worst_rel_rms_db": -60.6,
+   "verdict": "near-identical"
+  },
+  "arif": {
+   "parent_repo": "Suarify/kucing-tts-arif-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0001106,
+     "rms_diff": 6.1e-06,
+     "rel_rms_db": -81.5,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/arif/gembira_parent.wav",
+     "combined": "expression/arif/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 1.18,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 0.0004568,
+     "rms_diff": 1.93e-05,
+     "rel_rms_db": -67.8,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/arif/sedih_parent.wav",
+     "combined": "expression/arif/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 0.72,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0004568,
+   "mean_abs_diff": 0.0002837,
+   "worst_rel_rms_db": -67.8,
+   "verdict": "near-identical"
+  },
+  "seri": {
+   "parent_repo": "Suarify/kucing-tts-seri-expression-0.2",
+   "styles": {
+    "gembira": {
+     "max_abs_diff": 0.0002677,
+     "rms_diff": 1.99e-05,
+     "rel_rms_db": -66.7,
+     "dur_parent": 3.825,
+     "dur_combined": 3.825,
+     "parent": "expression/seri/gembira_parent.wav",
+     "combined": "expression/seri/gembira_combined.wav",
+     "preset": {
+      "f0_scale": 1.16,
+      "exp_energy": 1.18,
+      "combined_energy": 1.18,
+      "rate": 1.07
+     },
+     "verdict": "near-identical"
+    },
+    "sedih": {
+     "max_abs_diff": 4.57e-05,
+     "rms_diff": 2.1e-06,
+     "rel_rms_db": -83.5,
+     "dur_parent": 4.25,
+     "dur_combined": 4.25,
+     "parent": "expression/seri/sedih_parent.wav",
+     "combined": "expression/seri/sedih_combined.wav",
+     "preset": {
+      "f0_scale": 0.8,
+      "exp_energy": 0.72,
+      "combined_energy": 0.72,
+      "rate": 0.9
+     },
+     "verdict": "near-identical"
+    }
+   },
+   "max_abs_diff": 0.0002677,
+   "mean_abs_diff": 0.0001567,
+   "worst_rel_rms_db": -66.7,
+   "verdict": "near-identical"
+  }
+ },
+ "all_voices": {
+  "T2": {
+   "parent": "all_voices_T2_parent.wav",
+   "combined": "all_voices_T2_combined.wav"
+  }
+ }
+}

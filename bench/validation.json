@@ -1,0 +1,126 @@
+{
+ "method": "RandomNormalLike.seed=1234 pinned in merged and source; fresh session per piece; single sentence piece per text; f0_scale=energy=1.0; 8 texts",
+ "voices": {
+  "elena": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "omar": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "gary": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "eda": {
+   "max_abs_diff": 0.000978,
+   "mean_abs_diff": 0.000273,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "gita": {
+   "max_abs_diff": 0.000638,
+   "mean_abs_diff": 0.000323,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "danial": {
+   "max_abs_diff": 0.00303,
+   "mean_abs_diff": 0.000642,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "arif": {
+   "max_abs_diff": 0.000583,
+   "mean_abs_diff": 0.000294,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "seri": {
+   "max_abs_diff": 0.000338,
+   "mean_abs_diff": 0.000188,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "michael": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "yati": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "yati_v05": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "nicole": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "firdaus": {
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "lengths_match": true,
+   "pieces": 8
+  },
+  "sean": {
+   "max_abs_diff": 1e-05,
+   "mean_abs_diff": 5e-06,
+   "lengths_match": true,
+   "pieces": 8
+  }
+ },
+ "bit_exact_voices": [
+  "elena",
+  "omar",
+  "gary",
+  "michael",
+  "yati",
+  "yati_v05",
+  "nicole",
+  "firdaus"
+ ],
+ "within_1e-5_voices": [
+  "elena",
+  "omar",
+  "gary",
+  "michael",
+  "yati",
+  "yati_v05",
+  "nicole",
+  "firdaus",
+  "sean"
+ ],
+ "within_5e-3_voices": [
+  "elena",
+  "omar",
+  "gary",
+  "eda",
+  "gita",
+  "danial",
+  "arif",
+  "seri",
+  "michael",
+  "yati",
+  "yati_v05",
+  "nicole",
+  "firdaus",
+  "sean"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "method": "mean RMS and max peak over the 3 sample sentences (24 kHz float WAV, no normalisation)",
+ "voices": {
+  "elena": {
+   "rms": 0.0205,
+   "peak": 0.179
+  },
+  "omar": {
+   "rms": 0.0383,
+   "peak": 0.416
+  },
+  "gary": {
+   "rms": 0.0316,
+   "peak": 0.219
+  },
+  "eda": {
+   "rms": 0.0381,
+   "peak": 0.323
+  },
+  "gita": {
+   "rms": 0.0545,
+   "peak": 0.645
+  },
+  "danial": {
+   "rms": 0.0694,
+   "peak": 0.66
+  },
+  "arif": {
+   "rms": 0.0646,
+   "peak": 0.609
+  },
+  "seri": {
+   "rms": 0.0377,
+   "peak": 0.276
+  },
+  "michael": {
+   "rms": 0.0308,
+   "peak": 0.349
+  },
+  "yati": {
+   "rms": 0.0519,
+   "peak": 0.465
+  },
+  "yati_v05": {
+   "rms": 0.0464,
+   "peak": 0.302
+  },
+  "nicole": {
+   "rms": 0.0666,
+   "peak": 0.409
+  },
+  "firdaus": {
+   "rms": 0.0596,
+   "peak": 0.805
+  },
+  "sean": {
+   "rms": 0.0304,
+   "peak": 0.248
+  }
+ }
+}

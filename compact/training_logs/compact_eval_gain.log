@@ -1,0 +1,30 @@
+generating 24 texts x 14 voices x 2 models ...
+rendered elena
+rendered omar
+rendered gary
+rendered eda
+rendered gita
+rendered danial
+rendered arif
+rendered seri
+rendered michael
+rendered yati
+rendered yati_v05
+rendered nicole
+rendered firdaus
+rendered sean
+elena {'dtw_l1': 0.5703, 'dur_ratio': 0.991, 'rms_ratio': 1.005, 'f0_parent_hz': 197.7, 'f0_compact_hz': 195.9}
+omar {'dtw_l1': 0.5996, 'dur_ratio': 0.99, 'rms_ratio': 1.004, 'f0_parent_hz': 96.8, 'f0_compact_hz': 100.3}
+gary {'dtw_l1': 0.764, 'dur_ratio': 0.99, 'rms_ratio': 1.004, 'f0_parent_hz': 194.6, 'f0_compact_hz': 195.9}
+eda {'dtw_l1': 0.7187, 'dur_ratio': 0.99, 'rms_ratio': 1.005, 'f0_parent_hz': 197.4, 'f0_compact_hz': 193.9}
+gita {'dtw_l1': 0.8444, 'dur_ratio': 0.99, 'rms_ratio': 1.003, 'f0_parent_hz': 197.0, 'f0_compact_hz': 195.0}
+danial {'dtw_l1': 0.8479, 'dur_ratio': 0.989, 'rms_ratio': 1.006, 'f0_parent_hz': 195.8, 'f0_compact_hz': 194.0}
+arif {'dtw_l1': 0.586, 'dur_ratio': 0.989, 'rms_ratio': 1.006, 'f0_parent_hz': 98.2, 'f0_compact_hz': 100.3}
+seri {'dtw_l1': 0.8387, 'dur_ratio': 0.991, 'rms_ratio': 1.003, 'f0_parent_hz': 238.3, 'f0_compact_hz': 235.2}
+michael {'dtw_l1': 0.7639, 'dur_ratio': 0.985, 'rms_ratio': 1.015, 'f0_parent_hz': 124.5, 'f0_compact_hz': 119.5}
+yati {'dtw_l1': 0.7039, 'dur_ratio': 0.981, 'rms_ratio': 1.013, 'f0_parent_hz': 196.3, 'f0_compact_hz': 193.5}
+yati_v05 {'dtw_l1': 0.6945, 'dur_ratio': 0.988, 'rms_ratio': 1.01, 'f0_parent_hz': 195.9, 'f0_compact_hz': 196.7}
+nicole {'dtw_l1': 0.6019, 'dur_ratio': 0.981, 'rms_ratio': 1.003, 'f0_parent_hz': 170.5, 'f0_compact_hz': 173.1}
+firdaus {'dtw_l1': 0.6813, 'dur_ratio': 0.99, 'rms_ratio': 1.003, 'f0_parent_hz': 116.6, 'f0_compact_hz': 113.9}
+sean {'dtw_l1': 0.6971, 'dur_ratio': 0.993, 'rms_ratio': 1.012, 'f0_parent_hz': 145.7, 'f0_compact_hz': 139.4}
+wrote /tmp/malay/compact_bench_gain

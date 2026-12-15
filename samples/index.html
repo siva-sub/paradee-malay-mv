@@ -1,0 +1,191 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Malay multi-voice TTS — listening samples</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#1d2430;background:#f6f8fb;line-height:1.45}
+h1{font-size:1.6rem;margin-bottom:.2rem} .sub{color:#5b6675;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1rem}
+.card{background:#fff;border:1px solid #dce3ec;border-radius:10px;padding:1rem 1.1rem;box-shadow:0 1px 3px rgba(20,30,50,.05)}
+.card h2{font-size:1.05rem;margin:0 0 .15rem} .meta{font-size:.8rem;color:#5b6675;margin:0 0 .5rem}
+.badge{display:inline-block;font-size:.68rem;font-weight:600;padding:.12rem .45rem;border-radius:99px;background:#e8f0fe;color:#1b4f9c;margin-left:.35rem;vertical-align:middle}
+.badge.kecil{background:#fdf0e3;color:#8a4a00}
+.row{display:flex;align-items:center;gap:.5rem;margin:.35rem 0} .row label{font-size:.78rem;color:#5b6675;width:4.6rem;flex:none}
+audio{width:100%;height:34px}
+.small{font-size:.75rem;color:#5b6675} code{background:#eef2f7;padding:.05rem .3rem;border-radius:4px}
+table{border-collapse:collapse;font-size:.82rem;width:100%;background:#fff} th,td{border:1px solid #dce3ec;padding:.35rem .5rem;text-align:left} th{background:#eef2f7}
+.note{background:#fff7e6;border:1px solid #f0d48a;border-radius:8px;padding:.7rem .9rem;font-size:.85rem}
+section{margin-top:2rem}
+</style></head><body>
+<h1>Malay multi-voice TTS — listening samples</h1>
+<p class='sub'>14 voices in one 78 MB ONNX model (unofficial merge of Suarify Kucing TTS + Kecil TTS). Samples were synthesised by <code>inference.py</code> with default settings (speed 1.0, f0_scale 1.0, energy 1.0), 24 kHz mono.</p>
+<div class='note'>These are 14 different source models, so their loudness and timbre vary by design. No loudness normalisation is applied. The neutral output matches each source base model. Click any clip to play; all files are also in this folder as WAV.<br><br><b>Parent vs combined A/B:</b> <a href='compare/index.html'>open the side-by-side listening page</a> (same texts, parent Suarify model vs combined model, seed-pinned, with Play A → B buttons and difference charts).<br><b>Compact 8.49 MB model vs parent:</b> <a href='../compact/compare/index.html'>open the compact A/B page</a> (one shared-weight 14-voice Paradee model; same texts, Play A → B, ASR/UTMOS metrics), or listen to <a href='compact/index.html'>compact-only samples</a>.</div>
+<section><h2>All 14 voices in a row</h2><p class='sub'>The same sentence rendered by each voice in order: Elena, Omar, Gary, Eda, Gita, Danial, Arif, Seri, Michael, Yati, Yati v0.5, Nicole, Firdaus, Sean.</p>
+<div class='row'><label>Sentence 1</label><audio controls preload='none' src='all_voices_01.wav'></audio></div>
+<div class='row'><label>Sentence 2</label><audio controls preload='none' src='all_voices_02.wav'></audio></div>
+<div class='row'><label>Sentence 3</label><audio controls preload='none' src='all_voices_03.wav'></audio></div>
+</section>
+<section><h2>Voice samples</h2><div class='grid'>
+<div class='card'>
+<h2>Elena <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>female · female voice, calm and clear<br>source: <code>Suarify/kucing-tts-elena-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='elena_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='elena_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='elena_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.018–0.024</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Omar <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)<br>source: <code>Suarify/kucing-tts-omar-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='omar_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='omar_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='omar_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.033–0.045</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Gary <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>androgynous · androgynous voice, light, unscaled text-side F0<br>source: <code>Suarify/kucing-tts-gary-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='gary_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='gary_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='gary_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.027–0.035</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Eda <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>female · soft female voice, warm and calm<br>source: <code>Suarify/kucing-tts-eda-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='eda_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='eda_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='eda_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.033–0.044</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000978 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Gita <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>female · soft female voice, gentle and clear<br>source: <code>Suarify/kucing-tts-gita-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='gita_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='gita_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='gita_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.048–0.061</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000638 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Danial <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>male · male voice, natural male pitch<br>source: <code>Suarify/kucing-tts-danial-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='danial_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='danial_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='danial_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.058–0.079</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.003030 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Arif <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>male · male voice, natural male pitch (text-side F0 scaled x0.5)<br>source: <code>Suarify/kucing-tts-arif-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='arif_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='arif_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='arif_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.054–0.075</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000583 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Seri <span class='badge'>Kucing TTS</span></h2>
+<p class='meta'>female · soft female voice, clear and bright (text-side F0 scaled x1.22)<br>source: <code>Suarify/kucing-tts-seri-0.2</code> (Apache-2.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='seri_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='seri_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='seri_03.wav'></audio></div>
+<p class='small'>4.1–7.2 s · RMS 0.033–0.043</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000338 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Michael <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>male · male voice, bright and articulate (Kokoro am_michael-like)<br>source: <code>Suarify/kecil-tts-michael-v0.3.1</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='michael_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='michael_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='michael_03.wav'></audio></div>
+<p class='small'>4.1–7.3 s · RMS 0.025–0.035</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Yati <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>female · female voice (v0.4.1 FIX-H export)<br>source: <code>Suarify/kecil-tts-yati-v0.4.1</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='yati_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='yati_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='yati_03.wav'></audio></div>
+<p class='small'>4.3–7.5 s · RMS 0.048–0.056</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Yati v0.5 <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>female · female voice, adversarially fine-tuned decoder (v0.5.0)<br>source: <code>Suarify/kecil-tts-yati-v0.5.0</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='yati_v05_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='yati_v05_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='yati_v05_03.wav'></audio></div>
+<p class='small'>4.2–7.2 s · RMS 0.045–0.048</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Nicole <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>female · female voice (Kokoro af_nicole reference), +25% baked volume<br>source: <code>Suarify/kecil-tts-nicole-v0.2</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='nicole_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='nicole_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='nicole_03.wav'></audio></div>
+<p class='small'>4.0–7.0 s · RMS 0.065–0.069</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Firdaus <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>male · male voice (early release; its own card calls it robotic)<br>source: <code>Suarify/kecil-tts-firdaus-v0.1</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='firdaus_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='firdaus_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='firdaus_03.wav'></audio></div>
+<p class='small'>4.1–6.9 s · RMS 0.059–0.061</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000000 · lengths match</p>
+</div>
+<div class='card'>
+<h2>Sean <span class='badge kecil'>Kecil TTS</span></h2>
+<p class='meta'>male · male voice (trained on the owner&#x27;s approved own voice)<br>source: <code>Suarify/kecil-tts-sean-v0.1</code> (CC-BY-4.0)</p>
+<div class='row'><label>Sample 1</label><audio controls preload='none' src='sean_01.wav'></audio></div>
+<div class='row'><label>Sample 2</label><audio controls preload='none' src='sean_02.wav'></audio></div>
+<div class='row'><label>Sample 3</label><audio controls preload='none' src='sean_03.wav'></audio></div>
+<p class='small'>3.8–7.1 s · RMS 0.026–0.034</p>
+<p class='small'>vs source base model (seed-pinned): max abs diff 0.000010 · lengths match</p>
+</div>
+</div></section>
+<section><h2>Tone presets (f0_scale / energy / rate)</h2><p class='sub'>Suarify Kucing Space tone presets applied to this model. They are simple multipliers; for Elena/Omar/Gary the source base has gain 1 while the Kucing expression exports used gain 2, so these clips are 6 dB quieter than the expression exports (double energy to match).</p><div class='grid'>
+<div class='card'>
+<h2>elena · gembira</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/elena_gembira.wav'></audio>
+</div>
+<div class='card'>
+<h2>elena · sedih</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/elena_sedih.wav'></audio>
+</div>
+<div class='card'>
+<h2>seri · gembira</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/seri_gembira.wav'></audio>
+</div>
+<div class='card'>
+<h2>seri · sedih</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/seri_sedih.wav'></audio>
+</div>
+<div class='card'>
+<h2>omar · marah</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/omar_marah.wav'></audio>
+</div>
+<div class='card'>
+<h2>arif · tenang</h2>
+<p class='meta'>Hari ini cuaca sangat panas, jadi kita pergi ke pantai.</p>
+<audio controls preload='none' src='expression/arif_tenang.wav'></audio>
+</div>
+</div></section>
+<section><h2>Texts</h2><ol>
+<li>Kontrak sewa perlu ditandatangani sebelum hari Jumaat. Sila pastikan kenderaan tuan dikunci dengan selamat.</li>
+<li>Selamat pagi, apa khabar? Saya mahu makan nasi lemak.</li>
+<li>Tolong save nombor ni dalam phone Dato. Kadar faedah tahunan ialah 1.8%.</li>
+</ol></section>
+<p class='small'>Synthetic speech — please disclose to listeners. Attribution and licences: see <code>NOTICE</code> and <code>licenses/</code>.</p>
+</body></html>

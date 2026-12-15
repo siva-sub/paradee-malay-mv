@@ -1,0 +1,249 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-oxs3skb5zLMAO3nJ5ArtsG
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train/modal_compact.py
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/g2p
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train
+├── ✓ Created Function prepare_init.
+├── ✓ Created Function extract_voice.
+├── ✓ Created Function train_text.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function export_compact.
+└── ✓ Created Function status.
++ /usr/local/bin/python /app/train/scripts/train_vhead_ml.py --head v2 --fine-stft --harm-weight 2.0 --mod-weight 5.0 --n-voices 14 --steps 10000 --bs 8 --lr 0.0002 --eval-every 10000 --eval-n 14 --tag 2_ml_fullgan --init-from checkpoints/vh2_ml_full/last.pt --device cuda --data-dir /data/malay/teacher/train --held-dir /data/malay/teacher/held --gan --mel-weight 3.0
+45346 train / 2394 held rows from /data/malay/teacher/train
+initialised from checkpoints/vh2_ml_full/last.pt
+3.65M params (head 0.99M), device cuda, 45346 rows
+step 50 loss 8.0673 mel 0.6558 stft 0.9169 adv 2.011 fm 0.027 d 4.018 harm 0.4276 mod 0.0859 0.31s/step
+step 100 loss 8.2487 mel 0.6589 stft 0.9256 adv 2.033 fm 0.026 d 4.011 harm 0.4844 mod 0.0882 0.28s/step
+step 150 loss 8.2078 mel 0.6657 stft 0.9366 adv 1.977 fm 0.025 d 4.008 harm 0.4605 mod 0.0907 0.27s/step
+step 200 loss 8.1257 mel 0.6709 stft 0.9117 adv 1.994 fm 0.024 d 4.002 harm 0.4944 mod 0.0692 0.27s/step
+step 250 loss 8.1446 mel 0.7027 stft 0.9291 adv 2.040 fm 0.020 d 4.002 harm 0.3978 mod 0.0747 0.27s/step
+step 300 loss 8.1149 mel 0.6429 stft 0.9549 adv 2.030 fm 0.026 d 4.003 harm 0.3919 mod 0.0911 0.26s/step
+step 350 loss 8.3820 mel 0.6990 stft 0.9561 adv 2.040 fm 0.032 d 3.989 harm 0.4583 mod 0.0793 0.26s/step
+step 400 loss 8.0556 mel 0.6384 stft 0.9246 adv 1.959 fm 0.027 d 3.997 harm 0.4803 mod 0.0787 0.26s/step
+step 450 loss 8.7357 mel 0.7458 stft 0.9950 adv 1.950 fm 0.033 d 3.986 harm 0.5225 mod 0.0904 0.26s/step
+step 500 loss 8.5223 mel 0.7102 stft 1.0186 adv 1.869 fm 0.036 d 3.992 harm 0.4521 mod 0.0983 0.26s/step
+step 550 loss 8.4825 mel 0.6815 stft 1.0108 adv 1.970 fm 0.047 d 3.982 harm 0.4756 mod 0.0780 0.26s/step
+step 600 loss 8.1626 mel 0.6581 stft 0.9299 adv 2.006 fm 0.036 d 3.991 harm 0.4758 mod 0.0739 0.26s/step
+step 650 loss 8.1302 mel 0.6821 stft 0.9467 adv 1.999 fm 0.039 d 3.999 harm 0.4173 mod 0.0667 0.26s/step
+step 700 loss 8.2853 mel 0.6533 stft 0.9425 adv 2.061 fm 0.036 d 4.001 harm 0.4331 mod 0.0996 0.26s/step
+step 750 loss 8.5356 mel 0.7240 stft 0.9818 adv 2.014 fm 0.027 d 4.003 harm 0.4505 mod 0.0899 0.26s/step
+step 800 loss 8.5280 mel 0.7006 stft 0.9928 adv 2.027 fm 0.033 d 3.992 harm 0.4685 mod 0.0837 0.26s/step
+step 850 loss 8.4946 mel 0.7305 stft 0.9625 adv 2.026 fm 0.042 d 3.991 harm 0.4372 mod 0.0864 0.26s/step
+step 900 loss 8.5263 mel 0.7236 stft 0.9557 adv 2.077 fm 0.033 d 3.993 harm 0.4525 mod 0.0883 0.26s/step
+step 950 loss 8.5192 mel 0.6804 stft 1.0112 adv 1.942 fm 0.036 d 3.985 harm 0.4595 mod 0.1023 0.26s/step
+step 1000 loss 8.4625 mel 0.7048 stft 0.9522 adv 1.991 fm 0.038 d 4.002 harm 0.4688 mod 0.0974 0.26s/step
+step 1050 loss 8.2947 mel 0.6819 stft 0.9667 adv 2.052 fm 0.037 d 3.994 harm 0.4208 mod 0.0762 0.26s/step
+step 1100 loss 8.8379 mel 0.7492 stft 1.0236 adv 2.047 fm 0.037 d 3.993 harm 0.4631 mod 0.0944 0.26s/step
+step 1150 loss 8.0854 mel 0.6711 stft 0.9539 adv 1.952 fm 0.039 d 3.993 harm 0.3974 mod 0.0771 0.26s/step
+step 1200 loss 8.5002 mel 0.7143 stft 0.9457 adv 2.024 fm 0.040 d 3.996 harm 0.5228 mod 0.0740 0.26s/step
+step 1250 loss 8.7651 mel 0.7266 stft 1.0150 adv 2.131 fm 0.046 d 3.987 harm 0.3919 mod 0.1068 0.26s/step
+step 1300 loss 8.7458 mel 0.7821 stft 1.0094 adv 2.017 fm 0.040 d 3.995 harm 0.4316 mod 0.0822 0.26s/step
+step 1350 loss 8.5752 mel 0.7495 stft 0.9552 adv 2.078 fm 0.041 d 3.995 harm 0.4453 mod 0.0821 0.26s/step
+step 1400 loss 8.4026 mel 0.6855 stft 0.9512 adv 2.071 fm 0.039 d 4.000 harm 0.4674 mod 0.0817 0.26s/step
+step 1450 loss 8.7767 mel 0.7710 stft 0.9945 adv 2.012 fm 0.042 d 3.980 harm 0.4801 mod 0.0847 0.26s/step
+step 1500 loss 8.5659 mel 0.7710 stft 1.0005 adv 2.002 fm 0.036 d 3.989 harm 0.3999 mod 0.0754 0.26s/step
+step 1550 loss 8.8196 mel 0.7662 stft 1.0125 adv 2.038 fm 0.036 d 3.980 harm 0.4937 mod 0.0775 0.26s/step
+step 1600 loss 8.1707 mel 0.6944 stft 0.9448 adv 1.995 fm 0.038 d 3.993 harm 0.3697 mod 0.0886 0.26s/step
+step 1650 loss 8.6241 mel 0.7193 stft 0.9688 adv 2.082 fm 0.039 d 3.999 harm 0.4990 mod 0.0803 0.26s/step
+step 1700 loss 8.6551 mel 0.7467 stft 0.9703 adv 2.085 fm 0.045 d 3.985 harm 0.4119 mod 0.1011 0.26s/step
+step 1750 loss 8.8857 mel 0.7525 stft 1.0466 adv 2.032 fm 0.037 d 3.967 harm 0.4408 mod 0.1002 0.26s/step
+step 1800 loss 8.4740 mel 0.7174 stft 0.9745 adv 2.009 fm 0.040 d 3.979 harm 0.4692 mod 0.0740 0.26s/step
+step 1850 loss 8.5835 mel 0.7120 stft 0.9588 adv 2.012 fm 0.039 d 3.979 harm 0.4853 mod 0.1022 0.26s/step
+step 1900 loss 8.7210 mel 0.7284 stft 1.0048 adv 2.051 fm 0.037 d 3.982 harm 0.4786 mod 0.0878 0.26s/step
+step 1950 loss 8.5138 mel 0.7421 stft 0.9601 adv 1.939 fm 0.044 d 3.969 harm 0.5119 mod 0.0714 0.26s/step
+step 2000 loss 8.4617 mel 0.7048 stft 1.0048 adv 2.070 fm 0.043 d 3.995 harm 0.3790 mod 0.0838 0.26s/step
+step 2050 loss 8.4364 mel 0.7420 stft 0.9279 adv 1.987 fm 0.038 d 3.997 harm 0.4905 mod 0.0766 0.26s/step
+step 2100 loss 8.8290 mel 0.7470 stft 1.0424 adv 2.003 fm 0.045 d 3.988 harm 0.4433 mod 0.0963 0.26s/step
+step 2150 loss 8.5398 mel 0.7029 stft 1.0008 adv 1.973 fm 0.035 d 4.002 harm 0.4998 mod 0.0771 0.26s/step
+step 2200 loss 8.0889 mel 0.6631 stft 0.9017 adv 2.020 fm 0.042 d 4.000 harm 0.4487 mod 0.0787 0.26s/step
+step 2250 loss 8.5698 mel 0.7084 stft 0.9789 adv 2.066 fm 0.040 d 3.983 harm 0.4767 mod 0.0818 0.26s/step
+step 2300 loss 8.2319 mel 0.6529 stft 0.9412 adv 2.002 fm 0.034 d 3.986 harm 0.5223 mod 0.0670 0.26s/step
+step 2350 loss 8.2212 mel 0.6720 stft 0.9434 adv 2.028 fm 0.035 d 3.982 harm 0.4223 mod 0.0866 0.26s/step
+step 2400 loss 8.4400 mel 0.7393 stft 0.9683 adv 2.021 fm 0.036 d 3.993 harm 0.4164 mod 0.0785 0.26s/step
+step 2450 loss 8.7383 mel 0.7175 stft 0.9823 adv 2.136 fm 0.052 d 3.985 harm 0.4966 mod 0.0812 0.26s/step
+step 2500 loss 8.4490 mel 0.7148 stft 0.9697 adv 2.033 fm 0.044 d 3.978 harm 0.4461 mod 0.0763 0.26s/step
+step 2550 loss 8.3926 mel 0.6957 stft 0.9506 adv 2.018 fm 0.044 d 3.986 harm 0.4756 mod 0.0794 0.26s/step
+step 2600 loss 8.6666 mel 0.7273 stft 1.0105 adv 2.031 fm 0.051 d 3.981 harm 0.4606 mod 0.0799 0.26s/step
+step 2650 loss 8.5323 mel 0.7057 stft 0.9492 adv 2.047 fm 0.037 d 3.985 harm 0.5423 mod 0.0723 0.26s/step
+step 2700 loss 8.2817 mel 0.6980 stft 0.9354 adv 1.970 fm 0.036 d 3.987 harm 0.4646 mod 0.0821 0.26s/step
+step 2750 loss 8.2316 mel 0.6662 stft 0.9428 adv 2.022 fm 0.037 d 3.991 harm 0.4716 mod 0.0731 0.26s/step
+step 2800 loss 8.4032 mel 0.7011 stft 0.9225 adv 2.038 fm 0.035 d 3.990 harm 0.5298 mod 0.0729 0.26s/step
+step 2850 loss 8.9632 mel 0.7949 stft 0.9913 adv 2.008 fm 0.042 d 3.990 harm 0.5142 mod 0.0967 0.26s/step
+step 2900 loss 8.8432 mel 0.7182 stft 1.0130 adv 2.068 fm 0.048 d 4.000 harm 0.4542 mod 0.1155 0.26s/step
+step 2950 loss 8.2637 mel 0.6978 stft 0.9269 adv 2.054 fm 0.044 d 3.969 harm 0.4175 mod 0.0823 0.26s/step
+step 3000 loss 8.2863 mel 0.6865 stft 0.9177 adv 2.011 fm 0.036 d 3.995 harm 0.5202 mod 0.0702 0.26s/step
+step 3050 loss 8.3427 mel 0.6940 stft 0.9352 adv 1.960 fm 0.040 d 3.980 harm 0.4996 mod 0.0830 0.26s/step
+step 3100 loss 8.3823 mel 0.6933 stft 0.9546 adv 1.985 fm 0.040 d 3.991 harm 0.4549 mod 0.0926 0.26s/step
+step 3150 loss 8.5297 mel 0.6932 stft 1.0009 adv 2.063 fm 0.049 d 4.007 harm 0.4065 mod 0.0949 0.26s/step
+step 3200 loss 8.5236 mel 0.7345 stft 0.9899 adv 1.989 fm 0.039 d 3.982 harm 0.4551 mod 0.0745 0.26s/step
+step 3250 loss 8.4954 mel 0.6979 stft 0.9591 adv 2.020 fm 0.038 d 3.972 harm 0.5471 mod 0.0667 0.26s/step
+step 3300 loss 8.4635 mel 0.6999 stft 0.9814 adv 1.937 fm 0.029 d 3.998 harm 0.4799 mod 0.0927 0.26s/step
+step 3350 loss 8.8680 mel 0.7330 stft 1.0475 adv 2.008 fm 0.038 d 3.988 harm 0.4429 mod 0.1115 0.26s/step
+step 3400 loss 8.5666 mel 0.6949 stft 0.9801 adv 1.999 fm 0.038 d 3.982 harm 0.5509 mod 0.0730 0.26s/step
+step 3450 loss 8.3087 mel 0.6952 stft 0.9307 adv 2.097 fm 0.046 d 3.982 harm 0.4206 mod 0.0802 0.26s/step
+step 3500 loss 8.6297 mel 0.6807 stft 0.9888 adv 2.079 fm 0.042 d 3.977 harm 0.4918 mod 0.0948 0.26s/step
+step 3550 loss 8.5317 mel 0.6987 stft 0.9838 adv 2.041 fm 0.049 d 3.973 harm 0.4843 mod 0.0754 0.26s/step
+step 3600 loss 8.7720 mel 0.7049 stft 0.9866 adv 2.092 fm 0.045 d 3.976 harm 0.5041 mod 0.1012 0.26s/step
+step 3650 loss 8.5062 mel 0.7147 stft 0.9697 adv 2.038 fm 0.040 d 3.997 harm 0.4561 mod 0.0846 0.26s/step
+step 3700 loss 8.4171 mel 0.7409 stft 0.9288 adv 2.060 fm 0.047 d 3.982 harm 0.4220 mod 0.0821 0.26s/step
+step 3750 loss 8.5334 mel 0.7091 stft 0.9519 adv 2.040 fm 0.041 d 3.971 harm 0.5061 mod 0.0832 0.26s/step
+step 3800 loss 8.3980 mel 0.6597 stft 0.9575 adv 2.048 fm 0.048 d 3.977 harm 0.4778 mod 0.0893 0.26s/step
+step 3850 loss 8.5108 mel 0.6860 stft 0.9846 adv 2.035 fm 0.040 d 3.989 harm 0.4585 mod 0.0934 0.26s/step
+step 3900 loss 8.2067 mel 0.6417 stft 0.9254 adv 2.032 fm 0.039 d 3.994 harm 0.5030 mod 0.0777 0.26s/step
+step 3950 loss 8.5680 mel 0.6975 stft 0.9583 adv 2.173 fm 0.043 d 4.008 harm 0.4278 mod 0.0971 0.26s/step
+step 4000 loss 8.4308 mel 0.7010 stft 0.9186 adv 2.089 fm 0.049 d 3.996 harm 0.4985 mod 0.0775 0.26s/step
+step 4050 loss 8.9385 mel 0.7634 stft 1.0427 adv 2.000 fm 0.048 d 3.962 harm 0.4373 mod 0.1099 0.26s/step
+step 4100 loss 8.1730 mel 0.6915 stft 0.9079 adv 1.986 fm 0.038 d 3.984 harm 0.4648 mod 0.0765 0.26s/step
+step 4150 loss 8.4663 mel 0.6973 stft 0.9665 adv 2.061 fm 0.048 d 3.957 harm 0.4696 mod 0.0758 0.26s/step
+step 4200 loss 8.4134 mel 0.6895 stft 0.9310 adv 2.096 fm 0.035 d 3.990 harm 0.4775 mod 0.0860 0.26s/step
+step 4250 loss 8.2255 mel 0.6675 stft 0.9192 adv 2.026 fm 0.038 d 3.985 harm 0.4714 mod 0.0842 0.26s/step
+step 4300 loss 8.7514 mel 0.6616 stft 1.0966 adv 2.093 fm 0.043 d 3.989 harm 0.4412 mod 0.0829 0.26s/step
+step 4350 loss 8.4200 mel 0.7320 stft 0.9213 adv 1.990 fm 0.044 d 3.986 harm 0.4917 mod 0.0798 0.26s/step
+step 4400 loss 8.3340 mel 0.6997 stft 0.9278 adv 2.055 fm 0.047 d 3.974 harm 0.4715 mod 0.0720 0.26s/step
+step 4450 loss 8.3653 mel 0.6689 stft 0.9404 adv 2.013 fm 0.040 d 3.988 harm 0.5257 mod 0.0783 0.26s/step
+step 4500 loss 8.5290 mel 0.7161 stft 0.9631 adv 2.089 fm 0.057 d 3.966 harm 0.4370 mod 0.0829 0.26s/step
+step 4550 loss 8.0591 mel 0.6385 stft 0.9110 adv 2.077 fm 0.054 d 3.983 harm 0.4181 mod 0.0778 0.26s/step
+step 4600 loss 7.9871 mel 0.6600 stft 0.9003 adv 2.001 fm 0.036 d 3.992 harm 0.4333 mod 0.0734 0.26s/step
+step 4650 loss 8.6224 mel 0.7441 stft 1.0013 adv 2.037 fm 0.042 d 3.968 harm 0.3965 mod 0.0944 0.26s/step
+step 4700 loss 8.5686 mel 0.7088 stft 0.9905 adv 2.028 fm 0.041 d 3.994 harm 0.4702 mod 0.0842 0.26s/step
+step 4750 loss 8.4624 mel 0.7440 stft 0.9691 adv 1.969 fm 0.034 d 3.986 harm 0.4698 mod 0.0693 0.26s/step
+step 4800 loss 8.3478 mel 0.6966 stft 0.9626 adv 2.016 fm 0.051 d 3.970 harm 0.4018 mod 0.0900 0.26s/step
+step 4850 loss 8.3057 mel 0.7130 stft 0.9582 adv 2.008 fm 0.038 d 3.976 harm 0.3870 mod 0.0866 0.26s/step
+step 4900 loss 8.4608 mel 0.7237 stft 0.9745 adv 2.025 fm 0.040 d 3.980 harm 0.4402 mod 0.0762 0.26s/step
+step 4950 loss 8.4835 mel 0.7344 stft 0.9558 adv 2.060 fm 0.048 d 3.980 harm 0.4570 mod 0.0686 0.26s/step
+step 5000 loss 8.3106 mel 0.6876 stft 0.9337 adv 2.001 fm 0.047 d 3.984 harm 0.4851 mod 0.0761 0.26s/step
+step 5050 loss 8.1417 mel 0.6327 stft 0.9353 adv 2.052 fm 0.047 d 3.983 harm 0.4379 mod 0.0833 0.26s/step
+step 5100 loss 8.0707 mel 0.6501 stft 0.9168 adv 2.073 fm 0.047 d 3.978 harm 0.4146 mod 0.0746 0.26s/step
+step 5150 loss 8.6390 mel 0.7227 stft 0.9808 adv 1.973 fm 0.046 d 3.983 harm 0.4545 mod 0.1108 0.26s/step
+step 5200 loss 8.2193 mel 0.6888 stft 0.9464 adv 2.005 fm 0.041 d 3.985 harm 0.3960 mod 0.0871 0.26s/step
+step 5250 loss 8.3354 mel 0.6700 stft 0.9774 adv 1.973 fm 0.042 d 3.977 harm 0.4594 mod 0.0836 0.26s/step
+step 5300 loss 8.3944 mel 0.6866 stft 0.9625 adv 2.053 fm 0.043 d 3.987 harm 0.4631 mod 0.0765 0.26s/step
+step 5350 loss 8.3060 mel 0.7092 stft 0.9158 adv 2.028 fm 0.050 d 3.965 harm 0.4406 mod 0.0844 0.26s/step
+step 5400 loss 8.5047 mel 0.7079 stft 0.9968 adv 2.006 fm 0.041 d 3.982 harm 0.4330 mod 0.0876 0.26s/step
+step 5450 loss 8.0381 mel 0.6224 stft 0.9079 adv 2.030 fm 0.045 d 3.989 harm 0.4656 mod 0.0791 0.26s/step
+step 5500 loss 8.0310 mel 0.6171 stft 0.8826 adv 2.018 fm 0.046 d 3.976 harm 0.4982 mod 0.0852 0.26s/step
+step 5550 loss 8.2951 mel 0.6658 stft 0.9515 adv 1.981 fm 0.044 d 3.972 harm 0.4511 mod 0.0945 0.26s/step
+step 5600 loss 8.5321 mel 0.7037 stft 0.9957 adv 2.013 fm 0.049 d 3.979 harm 0.4618 mod 0.0801 0.26s/step
+step 5650 loss 8.1009 mel 0.6483 stft 0.9038 adv 2.040 fm 0.038 d 3.971 harm 0.4861 mod 0.0711 0.26s/step
+step 5700 loss 8.4564 mel 0.6616 stft 0.9926 adv 2.032 fm 0.047 d 3.981 harm 0.4660 mod 0.0873 0.26s/step
+step 5750 loss 8.0460 mel 0.6172 stft 0.9097 adv 2.072 fm 0.048 d 3.978 harm 0.4542 mod 0.0780 0.26s/step
+step 5800 loss 8.1615 mel 0.6287 stft 0.9081 adv 2.019 fm 0.050 d 3.971 harm 0.5125 mod 0.0815 0.26s/step
+step 5850 loss 8.3550 mel 0.6902 stft 0.9532 adv 1.990 fm 0.041 d 3.983 harm 0.4583 mod 0.0870 0.26s/step
+step 5900 loss 8.4253 mel 0.6831 stft 0.9572 adv 2.021 fm 0.047 d 3.991 harm 0.4989 mod 0.0785 0.26s/step
+step 5950 loss 8.1852 mel 0.6614 stft 0.9113 adv 2.037 fm 0.043 d 3.980 harm 0.4585 mod 0.0853 0.26s/step
+step 6000 loss 8.3394 mel 0.6871 stft 0.9566 adv 2.000 fm 0.043 d 3.980 harm 0.4777 mod 0.0732 0.26s/step
+step 6050 loss 8.4154 mel 0.6920 stft 0.9617 adv 2.034 fm 0.057 d 3.970 harm 0.4747 mod 0.0713 0.26s/step
+step 6100 loss 8.4194 mel 0.6691 stft 0.9672 adv 2.027 fm 0.041 d 3.989 harm 0.4413 mod 0.1040 0.26s/step
+step 6150 loss 8.1019 mel 0.6588 stft 0.9272 adv 2.028 fm 0.045 d 3.970 harm 0.4110 mod 0.0809 0.26s/step
+step 6200 loss 8.2125 mel 0.6672 stft 0.9117 adv 2.072 fm 0.055 d 3.964 harm 0.4710 mod 0.0705 0.26s/step
+step 6250 loss 8.1096 mel 0.6602 stft 0.9146 adv 2.023 fm 0.048 d 3.984 harm 0.4193 mod 0.0852 0.26s/step
+step 6300 loss 8.3636 mel 0.6869 stft 0.9617 adv 1.998 fm 0.046 d 3.979 harm 0.4465 mod 0.0870 0.26s/step
+step 6350 loss 8.4293 mel 0.7129 stft 0.9390 adv 1.997 fm 0.046 d 3.977 harm 0.4686 mod 0.0895 0.26s/step
+step 6400 loss 8.3178 mel 0.6648 stft 0.9518 adv 2.049 fm 0.048 d 3.977 harm 0.4328 mod 0.0916 0.26s/step
+step 6450 loss 8.4420 mel 0.6557 stft 0.9706 adv 2.074 fm 0.050 d 3.972 harm 0.4694 mod 0.0902 0.26s/step
+step 6500 loss 8.5204 mel 0.6755 stft 0.9758 adv 2.045 fm 0.054 d 3.991 harm 0.4673 mod 0.0960 0.26s/step
+step 6550 loss 8.5659 mel 0.6959 stft 0.9955 adv 2.039 fm 0.040 d 3.964 harm 0.4752 mod 0.0842 0.26s/step
+step 6600 loss 8.4711 mel 0.6705 stft 0.9858 adv 2.039 fm 0.045 d 3.986 harm 0.4369 mod 0.0997 0.26s/step
+step 6650 loss 8.2985 mel 0.6546 stft 0.9412 adv 2.058 fm 0.048 d 3.976 harm 0.4528 mod 0.0904 0.26s/step
+step 6700 loss 8.1484 mel 0.6823 stft 0.9290 adv 2.052 fm 0.045 d 3.999 harm 0.3638 mod 0.0889 0.26s/step
+step 6750 loss 8.4113 mel 0.7069 stft 0.9686 adv 2.024 fm 0.050 d 3.976 harm 0.4215 mod 0.0835 0.26s/step
+step 6800 loss 8.1505 mel 0.6703 stft 0.9129 adv 2.064 fm 0.049 d 3.974 harm 0.4093 mod 0.0840 0.26s/step
+step 6850 loss 8.3645 mel 0.6772 stft 0.9512 adv 2.017 fm 0.049 d 3.965 harm 0.4655 mod 0.0866 0.26s/step
+step 6900 loss 8.4340 mel 0.7024 stft 0.9324 adv 2.009 fm 0.046 d 3.976 harm 0.5123 mod 0.0808 0.26s/step
+step 6950 loss 8.7518 mel 0.7423 stft 0.9975 adv 2.062 fm 0.051 d 3.988 harm 0.4553 mod 0.0913 0.26s/step
+step 7000 loss 8.3663 mel 0.6744 stft 0.9585 adv 2.086 fm 0.038 d 3.977 harm 0.4413 mod 0.0846 0.26s/step
+step 7050 loss 8.3705 mel 0.6909 stft 0.9478 adv 2.005 fm 0.046 d 3.972 harm 0.4803 mod 0.0796 0.26s/step
+step 7100 loss 8.5021 mel 0.6677 stft 0.9957 adv 2.030 fm 0.053 d 3.971 harm 0.4465 mod 0.0968 0.26s/step
+step 7150 loss 8.2058 mel 0.6565 stft 0.9184 adv 2.012 fm 0.049 d 3.965 harm 0.5259 mod 0.0639 0.26s/step
+step 7200 loss 8.6310 mel 0.7085 stft 0.9757 adv 2.057 fm 0.045 d 3.986 harm 0.4595 mod 0.1025 0.26s/step
+step 7250 loss 8.2063 mel 0.6519 stft 0.9259 adv 2.014 fm 0.047 d 3.971 harm 0.4698 mod 0.0849 0.26s/step
+step 7300 loss 8.4849 mel 0.6978 stft 0.9570 adv 2.016 fm 0.045 d 3.977 harm 0.4689 mod 0.0952 0.26s/step
+step 7350 loss 8.4532 mel 0.6797 stft 0.9478 adv 2.032 fm 0.046 d 3.983 harm 0.4997 mod 0.0894 0.26s/step
+step 7400 loss 8.2213 mel 0.6777 stft 0.9379 adv 2.006 fm 0.047 d 3.968 harm 0.4590 mod 0.0713 0.26s/step
+step 7450 loss 7.8583 mel 0.6119 stft 0.8767 adv 2.031 fm 0.041 d 3.986 harm 0.4596 mod 0.0722 0.26s/step
+step 7500 loss 8.5458 mel 0.7343 stft 0.9710 adv 1.997 fm 0.048 d 3.983 harm 0.4591 mod 0.0839 0.26s/step
+step 7550 loss 8.0475 mel 0.6373 stft 0.9320 adv 1.989 fm 0.043 d 3.980 harm 0.4294 mod 0.0810 0.26s/step
+step 7600 loss 8.1154 mel 0.6355 stft 0.8921 adv 2.045 fm 0.046 d 3.967 harm 0.4946 mod 0.0815 0.26s/step
+step 7650 loss 8.2646 mel 0.6864 stft 0.9257 adv 2.046 fm 0.050 d 3.973 harm 0.4299 mod 0.0845 0.26s/step
+step 7700 loss 8.4642 mel 0.6763 stft 0.9519 adv 2.113 fm 0.055 d 3.976 harm 0.4450 mod 0.0932 0.26s/step
+step 7750 loss 8.1835 mel 0.6146 stft 0.9165 adv 2.134 fm 0.046 d 3.979 harm 0.4847 mod 0.0791 0.26s/step
+step 7800 loss 8.6007 mel 0.7338 stft 0.9869 adv 2.038 fm 0.049 d 3.964 harm 0.4550 mod 0.0782 0.26s/step
+step 7850 loss 8.1727 mel 0.6484 stft 0.8961 adv 2.122 fm 0.050 d 3.983 harm 0.4371 mod 0.0884 0.26s/step
+step 7900 loss 7.9465 mel 0.6096 stft 0.9073 adv 2.069 fm 0.050 d 3.990 harm 0.3966 mod 0.0866 0.26s/step
+step 7950 loss 8.5520 mel 0.6867 stft 0.9710 adv 2.038 fm 0.058 d 3.977 harm 0.4402 mod 0.1089 0.26s/step
+step 8000 loss 8.5026 mel 0.6996 stft 0.9789 adv 2.021 fm 0.052 d 3.965 harm 0.4564 mod 0.0858 0.26s/step
+step 8050 loss 8.2737 mel 0.6430 stft 0.9464 adv 2.003 fm 0.051 d 3.976 harm 0.4650 mod 0.0941 0.26s/step
+step 8100 loss 8.4270 mel 0.6927 stft 0.9628 adv 2.052 fm 0.049 d 3.956 harm 0.4655 mod 0.0759 0.26s/step
+step 8150 loss 8.5734 mel 0.6802 stft 1.0020 adv 2.039 fm 0.050 d 3.955 harm 0.4943 mod 0.0797 0.26s/step
+step 8200 loss 8.2772 mel 0.6844 stft 0.9327 adv 2.106 fm 0.042 d 3.970 harm 0.4110 mod 0.0828 0.26s/step
+step 8250 loss 8.2257 mel 0.6869 stft 0.9216 adv 2.092 fm 0.056 d 3.957 harm 0.4040 mod 0.0775 0.26s/step
+step 8300 loss 8.3687 mel 0.6836 stft 0.9557 adv 2.029 fm 0.050 d 3.978 harm 0.4371 mod 0.0896 0.26s/step
+step 8350 loss 8.1582 mel 0.6545 stft 0.9203 adv 2.067 fm 0.062 d 3.982 harm 0.4400 mod 0.0727 0.26s/step
+step 8400 loss 8.1708 mel 0.6324 stft 0.9078 adv 2.080 fm 0.061 d 3.952 harm 0.4515 mod 0.0892 0.26s/step
+step 8450 loss 8.0915 mel 0.6228 stft 0.9239 adv 1.980 fm 0.048 d 3.976 harm 0.4405 mod 0.0987 0.26s/step
+step 8500 loss 8.1254 mel 0.6217 stft 0.9376 adv 2.030 fm 0.046 d 3.982 harm 0.4494 mod 0.0855 0.26s/step
+step 8550 loss 8.3594 mel 0.7104 stft 0.9320 adv 2.059 fm 0.047 d 3.959 harm 0.4452 mod 0.0776 0.26s/step
+step 8600 loss 8.0171 mel 0.6414 stft 0.8889 adv 2.033 fm 0.052 d 3.979 harm 0.4586 mod 0.0744 0.26s/step
+step 8650 loss 8.2769 mel 0.7001 stft 0.9246 adv 2.014 fm 0.047 d 3.972 harm 0.4565 mod 0.0764 0.26s/step
+step 8700 loss 8.0772 mel 0.6701 stft 0.8941 adv 2.010 fm 0.049 d 3.972 harm 0.4667 mod 0.0684 0.26s/step
+step 8750 loss 8.2827 mel 0.6401 stft 0.9225 adv 2.077 fm 0.058 d 3.968 harm 0.4874 mod 0.0854 0.26s/step
+step 8800 loss 8.0552 mel 0.6307 stft 0.8971 adv 2.101 fm 0.059 d 3.961 harm 0.4613 mod 0.0658 0.26s/step
+step 8850 loss 7.9508 mel 0.6198 stft 0.8865 adv 1.992 fm 0.051 d 3.971 harm 0.4686 mod 0.0803 0.26s/step
+step 8900 loss 8.4935 mel 0.6918 stft 1.0020 adv 2.000 fm 0.047 d 3.987 harm 0.4393 mod 0.0878 0.26s/step
+step 8950 loss 8.4708 mel 0.6686 stft 0.9470 adv 2.114 fm 0.049 d 3.971 harm 0.4864 mod 0.0880 0.26s/step
+step 9000 loss 8.4175 mel 0.6768 stft 0.9448 adv 2.025 fm 0.060 d 3.977 harm 0.4848 mod 0.0878 0.26s/step
+step 9050 loss 8.2167 mel 0.6710 stft 0.9362 adv 2.009 fm 0.058 d 3.970 harm 0.4273 mod 0.0832 0.26s/step
+step 9100 loss 8.1620 mel 0.6249 stft 0.9372 adv 2.052 fm 0.054 d 3.982 harm 0.4530 mod 0.0819 0.26s/step
+step 9150 loss 8.1142 mel 0.6507 stft 0.9363 adv 2.047 fm 0.053 d 3.974 harm 0.3936 mod 0.0828 0.26s/step
+step 9200 loss 8.1667 mel 0.6561 stft 0.9139 adv 2.055 fm 0.054 d 3.975 harm 0.4544 mod 0.0768 0.26s/step
+step 9250 loss 8.3062 mel 0.6666 stft 0.9093 adv 2.073 fm 0.053 d 3.976 harm 0.4888 mod 0.0841 0.26s/step
+step 9300 loss 8.5923 mel 0.7156 stft 0.9946 adv 2.028 fm 0.053 d 3.963 harm 0.4650 mod 0.0797 0.26s/step
+step 9350 loss 8.2366 mel 0.6757 stft 0.9195 adv 2.034 fm 0.048 d 3.979 harm 0.4731 mod 0.0749 0.26s/step
+step 9400 loss 8.3686 mel 0.6937 stft 0.9444 adv 1.982 fm 0.050 d 3.973 harm 0.4461 mod 0.0959 0.26s/step
+step 9450 loss 8.7871 mel 0.7174 stft 0.9916 adv 2.062 fm 0.063 d 3.958 harm 0.5006 mod 0.0944 0.26s/step
+step 9500 loss 8.5222 mel 0.7066 stft 0.9407 adv 1.979 fm 0.051 d 3.972 harm 0.5219 mod 0.0909 0.26s/step
+step 9550 loss 7.8709 mel 0.6186 stft 0.8980 adv 2.021 fm 0.053 d 3.972 harm 0.3904 mod 0.0825 0.26s/step
+step 9600 loss 8.2023 mel 0.6438 stft 0.9156 adv 2.012 fm 0.051 d 3.973 harm 0.4603 mod 0.0979 0.26s/step
+step 9650 loss 8.4610 mel 0.6464 stft 1.0002 adv 2.090 fm 0.056 d 3.987 harm 0.4347 mod 0.0899 0.26s/step
+step 9700 loss 8.0788 mel 0.6386 stft 0.8988 adv 2.087 fm 0.060 d 3.966 harm 0.4235 mod 0.0824 0.26s/step
+step 9750 loss 8.2424 mel 0.7022 stft 0.9105 adv 2.023 fm 0.052 d 3.976 harm 0.4611 mod 0.0710 0.26s/step
+step 9800 loss 8.2127 mel 0.6508 stft 0.9272 adv 2.029 fm 0.054 d 3.986 harm 0.4263 mod 0.0979 0.26s/step
+step 9850 loss 8.0602 mel 0.6528 stft 0.9245 adv 2.039 fm 0.052 d 3.982 harm 0.4033 mod 0.0758 0.26s/step
+step 9900 loss 8.0623 mel 0.6342 stft 0.9086 adv 1.981 fm 0.052 d 3.967 harm 0.4282 mod 0.0984 0.26s/step
+step 9950 loss 8.0515 mel 0.6356 stft 0.9122 adv 2.060 fm 0.052 d 3.982 harm 0.4226 mod 0.0796 0.26s/step
+step 10000 loss 8.1440 mel 0.6632 stft 0.9227 adv 2.053 fm 0.060 d 3.970 harm 0.4076 mod 0.0795 0.26s/step
+EVAL {"step": 10000, "dtw_l1": 0.6766, "raw_l1": 0.6977, "per_voice_dtw": {"0": 0.7055, "1": 0.611, "2": 0.6823, "3": 0.6993, "4": 0.6515, "5": 0.621, "6": 0.5538, "7": 0.6854, "8": 0.7678, "9": 0.7553, "10": 0.7659, "11": 0.6214, "12": 0.6021, "13": 0.7496}}
+done
+{
+ "stage": "train_vhead",
+ "tag": "2_ml_fullgan",
+ "gan": true,
+ "checkpoints": {
+  "last.pt": "43.97MB",
+  "log.jsonl": "0.00MB",
+  "held_10_v9_student.wav": "0.17MB",
+  "held_11_v10_student.wav": "0.18MB",
+  "held_12_v11_student.wav": "0.18MB",
+  "held_13_v12_student.wav": "0.17MB",
+  "held_14_v13_student.wav": "0.18MB",
+  "held_1_v0_student.wav": "0.18MB",
+  "held_2_v1_student.wav": "0.18MB",
+  "held_3_v2_student.wav": "0.18MB",
+  "held_4_v3_student.wav": "0.18MB",
+  "held_5_v4_student.wav": "0.18MB",
+  "held_6_v5_student.wav": "0.18MB",
+  "held_7_v6_student.wav": "0.18MB",
+  "held_8_v7_student.wav": "0.18MB",
+  "held_9_v8_student.wav": "0.18MB",
+  "step10000.pt": "14.66MB",
+  "step20000.pt": "14.66MB",
+  "step30000.pt": "14.66MB",
+  "held_2_v10_student.wav": "0.18MB",
+  "step20.pt": "14.65MB"
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-oxs3skb5zLMAO3nJ5ArtsG

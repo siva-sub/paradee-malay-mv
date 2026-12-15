@@ -1,0 +1,324 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-kVZ3nzDcXUQIQc5Vvlq3cd
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train/modal_compact.py
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/g2p
+├── ✓ Uploaded /home/siva/tamil tts/malay_mv/train
+├── ✓ Created Function prepare_init.
+├── ✓ Created Function extract_voice.
+├── ✓ Created Function train_text.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function export_compact.
+└── ✓ Created Function status.
+extracting 28 jobs: [('train', 0), ('train', 1), ('train', 2), ('train', 3), ('train', 4), ('train', 5), ('train', 6), ('train', 7), ('train', 8), ('train', 9), ('train', 10), ('train', 11), ('train', 12), ('train', 13), ('held', 0), ('held', 1), ('held', 2), ('held', 3), ('held', 4), ('held', 5), ('held', 6), ('held', 7), ('held', 8), ('held', 9), ('held', 10), ('held', 11), ('held', 12), ('held', 13)]
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 0 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 1 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 2 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 3 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 4 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 6 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 5 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 7 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 8 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 9 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 10 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 11 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
+++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 13 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
+ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 12 --split train --out-dir /data/malay/teacher/train --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 0 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 2 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 1 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 3 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 4 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 5 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 6 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 7 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 8 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0+ + /usr/local/bin/python /app/train/extract_teacher.py --voice-index 11 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+
+/usr/local/bin/python /app/train/extract_teacher.py --voice-index 9 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 10 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+++ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 13 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+ /usr/local/bin/python /app/train/extract_teacher.py --voice-index 12 --split held --out-dir /data/malay/teacher/held --shard-size 250 --threads 4 --limit 0
+DONE {"voice": "gita", "voice_index": 4, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 28.5}
+DONE {"voice": "arif", "voice_index": 6, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 28.7}
+v02 gary: 200/3239 rows, 0.22h, 31s
+v01 omar: 200/3239 rows, 0.22h, 33s
+v13 sean: 200/3239 rows, 0.20h, 31s
+v03 eda: 200/3239 rows, 0.22h, 33s
+DONE {"voice": "danial", "voice_index": 5, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 31.3}
+DONE {"voice": "eda", "voice_index": 3, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 32.5}
+v04 gita: 200/3239 rows, 0.22h, 35s
+DONE {"voice": "sean", "voice_index": 13, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.166, "seconds": 30.5}
+DONEDONE {"voice": "omar", "voice_index": 1, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 32.4}
+ {"voice": "michael", "voice_index": 8, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 29.1}
+v11 nicole: 200/3239 rows, 0.21h, 35s
+DONE {"voice": "nicole", "voice_index": 11, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.174, "seconds": 29.9}
+DONE {"voice": "gary", "voice_index": 2, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 34.3}
+DONE {"voice": "yati", "voice_index": 9, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.175, "seconds": 30.8}
+v06 arif: 200/3239 rows, 0.22h, 37s
+v07 seri: 200/3239 rows, 0.22h, 37s
+v09 yati: 200/3239 rows, 0.22h, 35s
+v12 firdaus: 200/3239 rows, 0.21h, 37s
+v00 elena: 200/3239 rows, 0.22h, 38s
+DONE {"voice": "seri", "voice_index": 7, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 33.9}
+DONE {"voice": "elena", "voice_index": 0, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 38.0}
+DONE {"voice": "yati_v05", "voice_index": 10, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.175, "seconds": 34.1}
+v08 michael: 200/3239 rows, 0.22h, 40s
+v05 danial: 200/3239 rows, 0.22h, 40s
+DONE {"voice": "firdaus", "voice_index": 12, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.168, "seconds": 35.5}
+v10 yati_v05: 200/3239 rows, 0.22h, 41s
+v13 sean: 400/3239 rows, 0.41h, 62s
+v02 gary: 400/3239 rows, 0.43h, 63s
+v01 omar: 400/3239 rows, 0.43h, 66s
+v03 eda: 400/3239 rows, 0.43h, 66s
+v04 gita: 400/3239 rows, 0.43h, 70s
+v11 nicole: 400/3239 rows, 0.43h, 72s
+v09 yati: 400/3239 rows, 0.43h, 70s
+v06 arif: 400/3239 rows, 0.43h, 74s
+v12 firdaus: 400/3239 rows, 0.41h, 73s
+v07 seri: 400/3239 rows, 0.43h, 78s
+v00 elena: 400/3239 rows, 0.43h, 79s
+v08 michael: 400/3239 rows, 0.43h, 80s
+v10 yati_v05: 400/3239 rows, 0.43h, 84s
+v05 danial: 400/3239 rows, 0.43h, 85s
+v13 sean: 600/3239 rows, 0.62h, 93s
+v02 gary: 600/3239 rows, 0.66h, 96s
+v01 omar: 600/3239 rows, 0.66h, 99s
+v03 eda: 600/3239 rows, 0.66h, 102s
+v04 gita: 600/3239 rows, 0.66h, 108s
+v11 nicole: 600/3239 rows, 0.65h, 106s
+v12 firdaus: 600/3239 rows, 0.63h, 108s
+v09 yati: 600/3239 rows, 0.65h, 108s
+v06 arif: 600/3239 rows, 0.66h, 122s
+v00 elena: 600/3239 rows, 0.66h, 122s
+v08 michael: 600/3239 rows, 0.65h, 122s
+v07 seri: 600/3239 rows, 0.66h, 123s
+v13 sean: 800/3239 rows, 0.82h, 126s
+v02 gary: 800/3239 rows, 0.87h, 128s
+v10 yati_v05: 600/3239 rows, 0.66h, 128s
+v05 danial: 600/3239 rows, 0.66h, 131s
+v01 omar: 800/3239 rows, 0.87h, 133s
+v03 eda: 800/3239 rows, 0.87h, 134s
+v04 gita: 800/3239 rows, 0.87h, 142s
+v12 firdaus: 800/3239 rows, 0.83h, 142s
+v11 nicole: 800/3239 rows, 0.86h, 144s
+v09 yati: 800/3239 rows, 0.86h, 147s
+v06 arif: 800/3239 rows, 0.87h, 157s
+v13 sean: 1000/3239 rows, 1.02h, 158s
+v08 michael: 800/3239 rows, 0.87h, 159s
+v02 gary: 1000/3239 rows, 1.09h, 160s
+v00 elena: 800/3239 rows, 0.87h, 161s
+v07 seri: 800/3239 rows, 0.87h, 162s
+v01 omar: 1000/3239 rows, 1.09h, 167s
+v03 eda: 1000/3239 rows, 1.09h, 170s
+v05 danial: 800/3239 rows, 0.87h, 173s
+v10 yati_v05: 800/3239 rows, 0.87h, 174s
+v04 gita: 1000/3239 rows, 1.09h, 178s
+v11 nicole: 1000/3239 rows, 1.08h, 181s
+v12 firdaus: 1000/3239 rows, 1.04h, 183s
+v09 yati: 1000/3239 rows, 1.08h, 185s
+v02 gary: 1200/3239 rows, 1.32h, 193s
+v13 sean: 1200/3239 rows, 1.24h, 192s
+v08 michael: 1000/3239 rows, 1.09h, 196s
+v01 omar: 1200/3239 rows, 1.32h, 203s
+v07 seri: 1000/3239 rows, 1.09h, 202s
+v03 eda: 1200/3239 rows, 1.32h, 204s
+v00 elena: 1000/3239 rows, 1.09h, 203s
+v04 gita: 1200/3239 rows, 1.32h, 214s
+v10 yati_v05: 1000/3239 rows, 1.09h, 214s
+v11 nicole: 1200/3239 rows, 1.30h, 219s
+v05 danial: 1000/3239 rows, 1.09h, 220s
+v12 firdaus: 1200/3239 rows, 1.26h, 222s
+v02 gary: 1400/3239 rows, 1.55h, 227s
+v13 sean: 1400/3239 rows, 1.46h, 228s
+v09 yati: 1200/3239 rows, 1.31h, 226s
+v01 omar: 1400/3239 rows, 1.55h, 237s
+v08 michael: 1200/3239 rows, 1.31h, 235s
+v03 eda: 1400/3239 rows, 1.55h, 238s
+v07 seri: 1200/3239 rows, 1.32h, 240s
+v06 arif: 1000/3239 rows, 1.09h, 242s
+v00 elena: 1200/3239 rows, 1.32h, 241s
+v04 gita: 1400/3239 rows, 1.55h, 251s
+v11 nicole: 1400/3239 rows, 1.53h, 255s
+v10 yati_v05: 1200/3239 rows, 1.31h, 255s
+v02 gary: 1600/3239 rows, 1.77h, 259s
+v12 firdaus: 1400/3239 rows, 1.48h, 262s
+v13 sean: 1600/3239 rows, 1.67h, 263s
+v05 danial: 1200/3239 rows, 1.32h, 268s
+v03 eda: 1600/3239 rows, 1.77h, 270s
+v01 omar: 1600/3239 rows, 1.77h, 273s
+v08 michael: 1400/3239 rows, 1.54h, 272s
+v09 yati: 1400/3239 rows, 1.54h, 270s
+v00 elena: 1400/3239 rows, 1.55h, 279s
+v04 gita: 1600/3239 rows, 1.77h, 287s
+v07 seri: 1400/3239 rows, 1.55h, 285s
+v11 nicole: 1600/3239 rows, 1.75h, 290s
+v02 gary: 1800/3239 rows, 1.99h, 291s
+v10 yati_v05: 1400/3239 rows, 1.55h, 296s
+v13 sean: 1800/3239 rows, 1.87h, 298s
+v03 eda: 1800/3239 rows, 1.99h, 304s
+v01 omar: 1800/3239 rows, 1.99h, 305s
+v12 firdaus: 1600/3239 rows, 1.70h, 302s
+v08 michael: 1600/3239 rows, 1.77h, 309s
+v06 arif: 1200/3239 rows, 1.32h, 312s
+v00 elena: 1600/3239 rows, 1.77h, 314s
+v09 yati: 1600/3239 rows, 1.76h, 311s
+v05 danial: 1400/3239 rows, 1.55h, 317s
+v04 gita: 1800/3239 rows, 1.99h, 321s
+v02 gary: 2000/3239 rows, 2.20h, 322s
+v11 nicole: 1800/3239 rows, 1.96h, 324s
+v07 seri: 1600/3239 rows, 1.77h, 327s
+v13 sean: 2000/3239 rows, 2.07h, 330s
+v03 eda: 2000/3239 rows, 2.20h, 335s
+v01 omar: 2000/3239 rows, 2.20h, 338s
+v10 yati_v05: 1600/3239 rows, 1.77h, 338s
+v12 firdaus: 1800/3239 rows, 1.90h, 338s
+v08 michael: 1800/3239 rows, 1.98h, 347s
+v09 yati: 1800/3239 rows, 1.98h, 347s
+v00 elena: 1800/3239 rows, 1.99h, 351s
+v02 gary: 2200/3239 rows, 2.42h, 353s
+v04 gita: 2000/3239 rows, 2.20h, 355s
+v11 nicole: 2000/3239 rows, 2.17h, 357s
+v13 sean: 2200/3239 rows, 2.27h, 364s
+v03 eda: 2200/3239 rows, 2.42h, 367s
+v07 seri: 1800/3239 rows, 1.99h, 366s
+v01 omar: 2200/3239 rows, 2.42h, 370s
+v05 danial: 1600/3239 rows, 1.77h, 371s
+v12 firdaus: 2000/3239 rows, 2.10h, 373s
+v10 yati_v05: 1800/3239 rows, 1.99h, 379s
+v06 arif: 1400/3239 rows, 1.55h, 382s
+v08 michael: 2000/3239 rows, 2.19h, 382s
+v02 gary: 2400/3239 rows, 2.64h, 384s
+v04 gita: 2200/3239 rows, 2.42h, 388s
+v09 yati: 2000/3239 rows, 2.19h, 384s
+v00 elena: 2000/3239 rows, 2.20h, 390s
+v11 nicole: 2200/3239 rows, 2.39h, 391s
+v13 sean: 2400/3239 rows, 2.48h, 396s
+v03 eda: 2400/3239 rows, 2.64h, 399s
+v01 omar: 2400/3239 rows, 2.64h, 402s
+v07 seri: 2000/3239 rows, 2.20h, 400s
+v12 firdaus: 2200/3239 rows, 2.31h, 410s
+v02 gary: 2600/3239 rows, 2.84h, 414s
+v10 yati_v05: 2000/3239 rows, 2.20h, 416s
+v08 michael: 2200/3239 rows, 2.41h, 417s
+v06 arif: 1600/3239 rows, 1.77h, 419s
+v05 danial: 1800/3239 rows, 1.99h, 420s
+v04 gita: 2400/3239 rows, 2.64h, 423s
+v11 nicole: 2400/3239 rows, 2.60h, 424s
+v09 yati: 2200/3239 rows, 2.40h, 422s
+v03 eda: 2600/3239 rows, 2.84h, 429s
+v13 sean: 2600/3239 rows, 2.67h, 429s
+v00 elena: 2200/3239 rows, 2.42h, 429s
+v01 omar: 2600/3239 rows, 2.84h, 433s
+v07 seri: 2200/3239 rows, 2.42h, 434s
+v02 gary: 2800/3239 rows, 3.05h, 444s
+v12 firdaus: 2400/3239 rows, 2.52h, 449s
+v06 arif: 1800/3239 rows, 1.99h, 452s
+v04 gita: 2600/3239 rows, 2.84h, 455s
+v08 michael: 2400/3239 rows, 2.63h, 454s
+v10 yati_v05: 2200/3239 rows, 2.42h, 453s
+v11 nicole: 2600/3239 rows, 2.80h, 457s
+v03 eda: 2800/3239 rows, 3.05h, 460s
+v01 omar: 2800/3239 rows, 3.05h, 464s
+v13 sean: 2800/3239 rows, 2.86h, 462s
+v05 danial: 2000/3239 rows, 2.20h, 468s
+v00 elena: 2400/3239 rows, 2.64h, 467s
+v09 yati: 2400/3239 rows, 2.62h, 465s
+v07 seri: 2400/3239 rows, 2.64h, 471s
+v02 gary: 3000/3239 rows, 3.27h, 476s
+v04 gita: 2800/3239 rows, 3.05h, 488s
+v06 arif: 2000/3239 rows, 2.20h, 487s
+v08 michael: 2600/3239 rows, 2.83h, 488s
+v11 nicole: 2800/3239 rows, 3.00h, 489s
+v12 firdaus: 2600/3239 rows, 2.71h, 491s
+v03 eda: 3000/3239 rows, 3.27h, 493s
+v10 yati_v05: 2400/3239 rows, 2.63h, 492s
+v01 omar: 3000/3239 rows, 3.27h, 498s
+v13 sean: 3000/3239 rows, 3.07h, 499s
+v00 elena: 2600/3239 rows, 2.84h, 503s
+v07 seri: 2600/3239 rows, 2.84h, 504s
+v02 gary: 3200/3239 rows, 3.49h, 507s
+v05 danial: 2200/3239 rows, 2.42h, 510s
+v09 yati: 2600/3239 rows, 2.82h, 507s
+DONE {"voice": "gary", "voice_index": 2, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 514.7}
+v04 gita: 3000/3239 rows, 3.27h, 523s
+v11 nicole: 3000/3239 rows, 3.23h, 524s
+v03 eda: 3200/3239 rows, 3.49h, 525sv08 michael: 2800/3239 rows, 3.03h, 524s
+
+v06 arif: 2200/3239 rows, 2.42h, 525s
+v10 yati_v05: 2600/3239 rows, 2.84h, 529s
+v01 omar: 3200/3239 rows, 3.49h, 532s
+v12 firdaus: 2800/3239 rows, 2.91h, 530sDONE {"voice": "eda", "voice_index": 3, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 531.9}
+
+v13 sean: 3200/3239 rows, 3.27h, 533s
+DONE {"voice": "omar", "voice_index": 1, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 539.0}
+v00 elena: 2800/3239 rows, 3.05h, 540s
+DONE {"voice": "sean", "voice_index": 13, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.318, "seconds": 541.1}
+v07 seri: 2800/3239 rows, 3.05h, 543s
+v09 yati: 2800/3239 rows, 3.03h, 544s
+v04 gita: 3200/3239 rows, 3.49h, 557s
+v05 danial: 2400/3239 rows, 2.64h, 556s
+v11 nicole: 3200/3239 rows, 3.44h, 558s
+v06 arif: 2400/3239 rows, 2.64h, 560s
+DONE {"voice": "gita", "voice_index": 4, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 564.2}
+v08 michael: 3000/3239 rows, 3.26h, 563s
+DONE {"voice": "nicole", "voice_index": 11, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.484, "seconds": 566.2}
+v10 yati_v05: 2800/3239 rows, 3.04h, 566s
+v12 firdaus: 3000/3239 rows, 3.12h, 574s
+v07 seri: 3000/3239 rows, 3.27h, 578s
+v00 elena: 3000/3239 rows, 3.27h, 583s
+v09 yati: 3000/3239 rows, 3.25h, 587s
+v06 arif: 2600/3239 rows, 2.84h, 595s
+v05 danial: 2600/3239 rows, 2.84h, 599s
+v08 michael: 3200/3239 rows, 3.47h, 600s
+v10 yati_v05: 3000/3239 rows, 3.26h, 605s
+DONE {"voice": "michael", "voice_index": 8, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.517, "seconds": 608.8}
+v07 seri: 3200/3239 rows, 3.49h, 611s
+v12 firdaus: 3200/3239 rows, 3.33h, 616s
+DONE {"voice": "seri", "voice_index": 7, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 619.3}
+v00 elena: 3200/3239 rows, 3.49h, 622s
+DONE {"voice": "firdaus", "voice_index": 12, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.376, "seconds": 625.2}
+v09 yati: 3200/3239 rows, 3.46h, 626s
+v06 arif: 2800/3239 rows, 3.05h, 631s
+DONE {"voice": "elena", "voice_index": 0, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 631.3}
+{"voice_index": 0, "split": "train", "limit": 0, "info": {"voice": "elena", "voice_index": 0, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 631.3}}
+{"voice_index": 1, "split": "train", "limit": 0, "info": {"voice": "omar", "voice_index": 1, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 539.0}}
+{"voice_index": 2, "split": "train", "limit": 0, "info": {"voice": "gary", "voice_index": 2, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 514.7}}
+{"voice_index": 3, "split": "train", "limit": 0, "info": {"voice": "eda", "voice_index": 3, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 531.9}}
+{"voice_index": 4, "split": "train", "limit": 0, "info": {"voice": "gita", "voice_index": 4, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 564.2}}
+DONE {"voice": "yati", "voice_index": 9, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.511, "seconds": 636.3}
+v10 yati_v05: 3200/3239 rows, 3.48h, 641s
+v05 danial: 2800/3239 rows, 3.05h, 644s
+DONE {"voice": "yati_v05", "voice_index": 10, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.526, "seconds": 649.5}
+v06 arif: 3000/3239 rows, 3.27h, 669s
+v05 danial: 3000/3239 rows, 3.27h, 692s
+v06 arif: 3200/3239 rows, 3.49h, 703s
+DONE {"voice": "arif", "voice_index": 6, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 711.1}
+v05 danial: 3200/3239 rows, 3.49h, 735s
+DONE {"voice": "danial", "voice_index": 5, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 744.5}
+{"voice_index": 5, "split": "train", "limit": 0, "info": {"voice": "danial", "voice_index": 5, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 744.5}}
+{"voice_index": 6, "split": "train", "limit": 0, "info": {"voice": "arif", "voice_index": 6, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 711.1}}
+{"voice_index": 7, "split": "train", "limit": 0, "info": {"voice": "seri", "voice_index": 7, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.534, "seconds": 619.3}}
+{"voice_index": 8, "split": "train", "limit": 0, "info": {"voice": "michael", "voice_index": 8, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.517, "seconds": 608.8}}
+{"voice_index": 9, "split": "train", "limit": 0, "info": {"voice": "yati", "voice_index": 9, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.511, "seconds": 636.3}}
+{"voice_index": 10, "split": "train", "limit": 0, "info": {"voice": "yati_v05", "voice_index": 10, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.526, "seconds": 649.5}}
+{"voice_index": 11, "split": "train", "limit": 0, "info": {"voice": "nicole", "voice_index": 11, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.484, "seconds": 566.2}}
+{"voice_index": 12, "split": "train", "limit": 0, "info": {"voice": "firdaus", "voice_index": 12, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.376, "seconds": 625.2}}
+{"voice_index": 13, "split": "train", "limit": 0, "info": {"voice": "sean", "voice_index": 13, "split": "train", "rows": 3239, "skipped": 0, "shards": 13, "hours": 3.318, "seconds": 541.1}}
+{"voice_index": 0, "split": "held", "limit": 0, "info": {"voice": "elena", "voice_index": 0, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 38.0}}
+{"voice_index": 1, "split": "held", "limit": 0, "info": {"voice": "omar", "voice_index": 1, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 32.4}}
+{"voice_index": 2, "split": "held", "limit": 0, "info": {"voice": "gary", "voice_index": 2, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 34.3}}
+{"voice_index": 3, "split": "held", "limit": 0, "info": {"voice": "eda", "voice_index": 3, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 32.5}}
+{"voice_index": 4, "split": "held", "limit": 0, "info": {"voice": "gita", "voice_index": 4, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 28.5}}
+{"voice_index": 5, "split": "held", "limit": 0, "info": {"voice": "danial", "voice_index": 5, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 31.3}}
+{"voice_index": 6, "split": "held", "limit": 0, "info": {"voice": "arif", "voice_index": 6, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 28.7}}
+{"voice_index": 7, "split": "held", "limit": 0, "info": {"voice": "seri", "voice_index": 7, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 33.9}}
+{"voice_index": 8, "split": "held", "limit": 0, "info": {"voice": "michael", "voice_index": 8, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.176, "seconds": 29.1}}
+{"voice_index": 9, "split": "held", "limit": 0, "info": {"voice": "yati", "voice_index": 9, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.175, "seconds": 30.8}}
+{"voice_index": 10, "split": "held", "limit": 0, "info": {"voice": "yati_v05", "voice_index": 10, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.175, "seconds": 34.1}}
+{"voice_index": 11, "split": "held", "limit": 0, "info": {"voice": "nicole", "voice_index": 11, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.174, "seconds": 29.9}}
+{"voice_index": 12, "split": "held", "limit": 0, "info": {"voice": "firdaus", "voice_index": 12, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.168, "seconds": 35.5}}
+{"voice_index": 13, "split": "held", "limit": 0, "info": {"voice": "sean", "voice_index": 13, "split": "held", "rows": 171, "skipped": 0, "shards": 1, "hours": 0.166, "seconds": 30.5}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-kVZ3nzDcXUQIQc5Vvlq3cd
